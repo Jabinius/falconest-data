@@ -16,7 +16,7 @@
 - The front-end rendered-HTML suite returned 2 passes and 1 failure: the main page response did not contain the expected server-rendered Chinese navigation label. No assertion was weakened to hide the failure.
 - Legacy test roots assumed tests were in the project root. The snapshot corrects project-root calculations for relocated tests and recreates explicit Windows compatibility aliases.
 - GPU environments, all-framework inference, JRE recovery, and a complete data-assisted regression suite have not been validated.
-- Upload to the new private GitHub repository and independent clone verification are pending the repository URL.
+- The owner explicitly authorized public publication to `Jabinius/falconest-data`. Remote push and clone checks are recorded in the local execution report.
 - Independent model/data backup is not configured. Local inventories are not an independent backup.
 
 ## Cleanup gate

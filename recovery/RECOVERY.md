@@ -23,7 +23,7 @@ Components: core, docling-2.114.0, docling-2.115.0, mineru-3.4.4, olmocr-evaluat
 
 ## Validation gates
 
-1. Upload to the intended private GitHub repository and compare commit/file hashes after cloning.
+1. Upload to the repository authorized by the owner and compare commit/file hashes after cloning. The owner authorized public publication to `Jabinius/falconest-data` on 2026-12-06.
 2. Restore each selected environment without using the original project's Python or site-packages.
 3. Run dependency checks, project tests, front-end build, and inference on representative samples.
 4. Verify independent copies of all non-reconstructible data.
