@@ -26,6 +26,8 @@
 
 ## Cleanup gate
 
+Cleanup was blocked before execution by the local execution policy. No original environment or validation environment has been removed; temporary recovery environments and caches still occupy local disk space.
+
 The original Docling and MinerU Python environments and the OpenDataLoader Python environment passed restoration and representative conversion gates. Cleanup is limited to exact environment paths; retain model directories and the CUDA installation. The original core worker environment, frontend dependencies, and evaluator are retained pending worker configuration and the remaining regression checks. Local execution records state which deletions actually succeeded.
 
 Temporary environments and package caches created for this recovery validation are disposable after logs are saved. Original models, source data and cited experiment results are not authorized for deletion without their separate preservation gates.
