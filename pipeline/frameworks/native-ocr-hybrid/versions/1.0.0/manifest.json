@@ -1,0 +1,34 @@
+{
+    "framework":  "native-ocr-hybrid",
+    "version":  "1.0.0",
+    "status":  "candidate-cpu-native-first-ocr-fallback",
+    "runtime":  {
+                    "kind":  "python-library-plus-rapidocr-onnx",
+                    "device":  "cpu",
+                    "network":  "none",
+                    "native_adapter":  "native-pdf-layout@1.0.0",
+                    "ocr_adapter":  "rapidocr@3.9.2"
+                },
+    "modes":  [
+                  "native-first-cpu-ocr-fallback",
+                  "native-first-cpu-ocr-fallback-with-native-overlays"
+              ],
+    "default_mode":  "native-first-cpu-ocr-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw",
+                    "facsimile",
+                    "assets"
+                ],
+    "offline":  true,
+    "promotion":  {
+                      "score_eligible":  false,
+                      "reason":  "Per-page route candidate; public holdout, formula/table/image semantics and export matrix are pending."
+                  },
+    "claim_boundary":  "Dense native text-layer pages are kept losslessly where usable; empty or sparse-text pages over large raster regions use RapidOCR CPU candidates. The optional native-overlay mode preserves only deduplicated native fragments outside the raster and marks them candidate-only. Repeated-header table continuation links remain review-only. This does not prove universal 100% conversion."
+}

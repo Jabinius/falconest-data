@@ -1,0 +1,2043 @@
+{
+  "schema_version": "2.0",
+  "status": "CANDIDATES_COLLECTED_AWAITING_GOLD_SELECTION",
+  "created_at": "2026-08-05T10:12:38.143339+00:00",
+  "score_eligible": false,
+  "promoted": false,
+  "holdout": false,
+  "automatic_selection_performed": false,
+  "gold_or_review_content_loaded": false,
+  "reference_manifest_loaded": false,
+  "claim_boundary": "This label-blind bundle proves aligned candidate collection and provenance only. It contains no accuracy score, consensus claim, Gold, reference, or automatic selection.",
+  "review_protocol": {
+    "stage_1": "reviewers independently transcribe visible content without model candidates",
+    "stage_2": "adjudicate the independent drafts into Human Gold",
+    "stage_3": "score every frozen provider output against that Gold"
+  },
+  "sources": [
+    {
+      "provider": "florence-2",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\florence-2-picture-semantics-fixed20-20260805.json",
+      "sha256": "33757b2b759126253fb2a5cc59ade5d1d81a365f4dbda81b059b6469393de620",
+      "experiment": "florence-2-picture-semantics-fixed20",
+      "runtime": {
+        "python": "3.12.13",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.8.0+cu128",
+        "transformers": "4.57.6",
+        "timm": "0.9.16",
+        "cuda_device": "NVIDIA GeForce RTX 4080 SUPER",
+        "model_load_seconds": 1.182192,
+        "model_gpu_allocated_mib": 1469.479,
+        "experiment_seconds": 32.44229,
+        "task_count": 60
+      },
+      "output_health": {
+        "task_outputs": 60,
+        "nonempty_raw_outputs": 60,
+        "unicode_replacement_characters": 2,
+        "dense_region_items": 20,
+        "dense_region_nonempty_items": 8,
+        "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+      }
+    },
+    {
+      "provider": "glm-ocr",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\glm-ocr-picture-regions-text-fixed20-20260805.json",
+      "sha256": "ebc40c5554087ece9e33210c04b149c4e4b2fdad4753414f679e5889dc12adcf",
+      "experiment": "glm-ocr-picture-regions-text-recognition-fixed20",
+      "runtime": {
+        "python": "3.12.13",
+        "platform": "Windows-11-10.0.26200-SP0",
+        "torch": "2.8.0+cu128",
+        "transformers": "5.14.1",
+        "cuda_device": "NVIDIA GeForce RTX 4080 SUPER",
+        "model_load_seconds": 1.472087,
+        "model_gpu_allocated_mib": 2112.228,
+        "experiment_seconds": 36.529866
+      },
+      "output_health": {
+        "outputs": 20,
+        "nonempty_outputs": 19,
+        "unicode_replacement_characters": 0,
+        "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+      }
+    },
+    {
+      "provider": "paddleocr-vl",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\paddleocr-vl-picture-regions-fixed20-20260805.json",
+      "sha256": "447c70bfdf2909626c856dcf7f9ee3cedc82b776c0094955527dff31944bc93a",
+      "experiment": "paddleocr-vl-picture-regions-fixed20",
+      "runtime": {
+        "served_models": [
+          "PaddlePaddle/PaddleOCR-VL-1.6"
+        ],
+        "experiment_seconds": 6.532206,
+        "task_count": 21
+      },
+      "output_health": {
+        "task_outputs": 21,
+        "nonempty_outputs": 20,
+        "unicode_replacement_characters": 0,
+        "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+      }
+    }
+  ],
+  "item_count": 20,
+  "candidate_provider_count": 3,
+  "items": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A diagram of a triangle is shown. There are two points on the x and a point on the y side of the triangle. There is a line going through the x to the y on the right side. "
+              },
+              "elapsed_seconds": 1.959525
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "X2xTa---aX1"
+              },
+              "elapsed_seconds": 0.134906
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.104927
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "$x_2$\n$x$\n$x^T a$\n$a$\n$x_1$",
+              "elapsed_seconds": 0.958181
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "\\(x_2\\)\n\n\\(x_1\\)",
+              "elapsed_seconds": 0.469017
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "The image is a worksheet for kids to practice writing the letter \"m\" and \"n\". Each worksheet is divided into four squares. Each square has the letter M written on it in a different color.  The first square has a line going through the middle of the first square. The second square has an empty space in the middle. The third square is empty.  Each square is filled with a dotted line going from 1 to 12.  "
+              },
+              "elapsed_seconds": 0.803491
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "Mm"
+              },
+              "elapsed_seconds": 0.083863
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.095445
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "M m\nN n",
+              "elapsed_seconds": 0.166012
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "\\(\\uparrow^{13}\\)\n\n\\(\\uparrow m\\)\n\n\\(\\uparrow^{2}\\)\n\n\\(\\uparrow^{1}\\)",
+              "elapsed_seconds": 0.141196
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185-1",
+      "image_sha256": "957f82d20e01ab146c9e500d1e2f5880427c033f873b883fc7dbb3039d45c1f5",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A pie chart is divided into eight sections. The largest section is green, the smallest section is blue, the middle section is pink, the last section is orange, the next section is light blue, and the third section is dark blue. Each section has a number written in a foreign language. The pie chart shows that the majority of the pie chart has 11.1% of it."
+              },
+              "elapsed_seconds": 0.668499
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "香港地,7.5%首设计,23.9%福讯,6.2%出江,山议,28.9%.17.1%高清游,11.1%.安训,5.3%"
+              },
+              "elapsed_seconds": 0.699738
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      93.17250061035156,
+                      20.29199981689453,
+                      484.5474853515625,
+                      411.9960021972656
+                    ]
+                  ],
+                  "labels": [
+                    "pie chart with Chinese characters"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.139772
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "内蒙古， 7.5%\n陕西， 23.9%\n河南， 6.2%\n山西， 17.1%\n青海， 11.1%\n宁夏， 5.3%",
+              "elapsed_seconds": 0.928375
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "内蒙古，7.5%\n河南，6.2%\n山西，17.1%\n宁夏，5.3%\n陕西，23.9%\n甘肃，28.9%\n青海，11.1%",
+              "elapsed_seconds": 0.196626
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-jiaocaineedrop_42351289.pdf_1-30",
+      "image_sha256": "21b3c4f10bc54dc52bc1656ea172a7d366cd0cb5e4eb977dc46b4024c6f63cf2",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "The image is a diagram of a pentagon. The pentagon is divided into eight sides. Each side of the pentagon has a point labeled A3-C. There are eight sides that are connected by a straight line. "
+              },
+              "elapsed_seconds": 0.572105
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "yBP (A)A3-F-A1DC(A2)E"
+              },
+              "elapsed_seconds": 0.197867
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.088986
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "$A_{(4)}$\n$P$\n$B$\n$C$\n$F$\n$A_{1}$\n$D$ $A_{2}$",
+              "elapsed_seconds": 0.712817
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "A_{1}\nB\nC\nD_{(A_{2})}\nF\nA_{1}\nE",
+              "elapsed_seconds": 0.103649
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2124-21",
+      "image_sha256": "346cd88a2f880e2af9b5a2dbc2a971799c6b35da525674c041c21aba5a219344",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A black and white picture of a cow. There are black letters above the cow. The cow has a long neck and a small head. There is a black border around the picture."
+              },
+              "elapsed_seconds": 0.327318
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "全全三日"
+              },
+              "elapsed_seconds": 0.129406
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      96.95549774169922,
+                      121.30199432373047,
+                      237.23849487304688,
+                      212.93399047851562
+                    ]
+                  ],
+                  "labels": [
+                    "cow line drawing"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.131436
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "八月二日",
+              "elapsed_seconds": 0.108583
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "八月二日",
+              "elapsed_seconds": 0.050499
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2360-28",
+      "image_sha256": "8239a3c1f78d2eeaaed4b047966d97041080f20d075784244fbd6b7fa1ff3ca6",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A picture of a washer and dryer is on the left side. On the right side of the picture there is a fridge. The picture is in black and white. Each of the pictures has something written in a foreign language."
+              },
+              "elapsed_seconds": 0.4326
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "美体 2300元维体 4300克羊体 2000元高体 500元"
+              },
+              "elapsed_seconds": 0.315677
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      11.395000457763672,
+                      16.380001068115234,
+                      73.74500274658203,
+                      94.06800079345703
+                    ]
+                  ],
+                  "labels": [
+                    "washing machine"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.109241
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "原价2300元现价2000元 原价4300元降价500元",
+              "elapsed_seconds": 0.578219
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "原价 2300 元\n现价 2000 元\n原价 4300 元\n降价 500 元",
+              "elapsed_seconds": 0.122007
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_3713-8",
+      "image_sha256": "596530fa710754198289ac271373ea5496a2c96be115b1f39e5a0d26be694cff",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "There are lines drawn on a white background. The lines are intersecting at the top and bottom of the image. Each line is written in a different language. The first line is Chinese. The second line is Asian. The last line is English. The English is not in English. There is a light blue background behind the lines."
+              },
+              "elapsed_seconds": 0.611186
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "品安限分科技持指按挂挅挑挃挍挀拉拍招拡拌拋拓下下"
+              },
+              "elapsed_seconds": 0.568796
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.102001
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "忠实的 事情\n清新的 向导\n有趣的 杯子\n普通的 空气",
+              "elapsed_seconds": 0.429898
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "忠实的 事情  \n清新的 向导  \n有趣的 杯子  \n普通的 空气",
+              "elapsed_seconds": 0.100688
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A graph shows the relationship between countries such as China, Brazil, India, Mexico, Argentina, and Argentina. The x-axis represents the years from 1990 to 2010. The y-axis represent the forecast. The line representing the forecast is represented by a dotted line. "
+              },
+              "elapsed_seconds": 0.551177
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "1China5Brazil10India15Mexico2025Argentina3019902000102230tSources: IMF, S&P Global** terms |Forecast"
+              },
+              "elapsed_seconds": 0.345117
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.098993
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "1\nChina\n5\nBrazil\n10\nIndia\n15\nMexico\n20\n25\nArgentina\n30\n1990 2000 10 22 30†\nSources: IME; S&P Global",
+              "elapsed_seconds": 1.491703
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "China\nIndia\nBrazil\nMexico\nArgentina\n1990 | 10\n2000 | 10\n2010 | 12\n2022 | 10\n30† | 11\n30",
+              "elapsed_seconds": 0.370208
+            },
+            {
+              "role": "chart_structure",
+              "task": "Chart Recognition:",
+              "text_or_structure": "  | China | Brazil | India | Mexico | Argentina\n1990 | 8 | 10 | 17 | 14 | 26\n2000 | 10 | 10 | 16 | 21 | 29\n10 | 11 | 12 | 10 | 14 | 27\n22 | 10 | 11 | 13 | 15 | 26\n30† | 10 | 12 | 14 | 14 | 24",
+              "elapsed_seconds": 0.377636
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.09_page_029-11",
+      "image_sha256": "c0b19d33a83ca971b75f130937050725ea49c3566427719488fc992041086456",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "The image is a bar graph that shows the gross profits from bribes. The graph is divided into three columns. The first column is titled \"Bribes paid to:Angola, Argentina, Brazil, Colombia, Dominican Republic, Ecuador, Guatemala, Mexico, Mozambique, Panama, Peru, Venezuela, United States, Siemens, 1996-2007, 1,400, 1.600, and 1,600. The second column is colored red. The third column is blue. The fourth column is orange. The fifth column is green. The sixth column is red. At the bottom of the image there is a link to source: The ways of corruption in infrastructure: lessons."
+              },
+              "elapsed_seconds": 1.175251
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "Bribes paid, $mGross profits from brushes, SmTotal fine, S'mOdebrecht 2001-167883,3362,600Bribes paid to:Angola, Argentina, Brazil, Colombia,Dominican Republic, Ecuador, Venezuela, Mexico,Mozambique, Panama, Peru, VenezuelaFines paid to; Brazil, Switzerland, United StatesSiemens 1996-20071,4001,1001,6001,1600Bribes paid to : Argentina, Bangladesh, China, Iraq,Israel,Mexico, Nigeria, Russia, Venezuela. VietnamFinespaid to: Germany, United statesSociete Générale and Legg Mason 2004-11915238601Bribe's paid to:-LibyaFines pay to: France, United StatesSource: \"The ways of corruption in infrastructure: lessons"
+              },
+              "elapsed_seconds": 1.49472
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      0.6579999923706055,
+                      1.0130000114440918,
+                      1314.0260009765625,
+                      2022.9610595703125
+                    ]
+                  ],
+                  "labels": [
+                    "bribes paid to:libya"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.20579
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "Bribes paid, $m Gross profits from bribes, $m Total fine, $m\n\nOdebrecht 2001–16\n788\n3,336\n2,600\n\nBribes paid to: Angola, Argentina, Brazil, Colombia, Dominican Republic, Ecuador, Guatemala, Mexico, Mozambique, Panama, Peru, Venezuela\n\nFines paid to: Brazil, Switzerland, United States\n\nSiemens 1996–2007\n1,400\n1,100\n1,600\n\nBribes paid to: Argentina, Bangladesh, China, Iraq, Israel, Mexico, Nigeria, Russia, Venezuela, Vietnam\n\nFines paid to: Germany, United States\n\nSociété Générale and Legg Mason 2004–11\n91\n523\n860\n\nBribes paid to: Libya\n\nFines paid to: France, United States\n\nSource: \"The ways of corruption in infrastructure: lessons",
+              "elapsed_seconds": 9.537985
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "Bribes paid, $m\nGross profits from bribes, $m\nTotal fine, $m\nOdebrecht 2001-16\n788\n3,336\n2,600\nBribes paid to: Angola, Argentina, Brazil, Colombia, Dominican Republic, Ecuador, Guatemala, Mexico, Mozambique, Panama, Peru, Venezuela\nFines paid to: Brazil, Switzerland, United States\nSiemens 1996-2007\n1,400\n1,100\n1,600\nBribes paid to: Argentina, Bangladesh, China, Iraq, Israel, Mexico, Nigeria, Russia, Venezuela, Vietnam\nFines paid to: Germany, United States\nSociété Générale and Legg Mason 2004-11\n91\n523\n860\nBribes paid to: Libya\nFines paid to: France, United States\nSource: \"The ways of corruption in infrastructure: lessons",
+              "elapsed_seconds": 0.818781
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "Two men are playing basketball in a stadium. One of the men is wearing a white and red jersey with the number 0 on it. He has long black hair and tattoos on his arms. The basketball is in the basket that is red and white. There are people in the stands watching the game."
+              },
+              "elapsed_seconds": 0.516679
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "BULLSULTRABulls guard Colby White ducks the ball over Spurs center Victor Webbanyama during the final minute of the game."
+              },
+              "elapsed_seconds": 0.306194
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      0.5995000004768372,
+                      0.8980000019073486,
+                      1197.2015380859375,
+                      1793.3060302734375
+                    ],
+                    [
+                      22.181499481201172,
+                      320.58599853515625,
+                      217.61849975585938,
+                      548.677978515625
+                    ],
+                    [
+                      616.885498046875,
+                      566.6380004882812,
+                      777.551513671875,
+                      740.8499755859375
+                    ],
+                    [
+                      345.9114990234375,
+                      904.2860107421875,
+                      493.38848876953125,
+                      979.718017578125
+                    ]
+                  ],
+                  "labels": [
+                    "Derrick Rose Chicago Bulls basketball game",
+                    "basketball",
+                    "human face",
+                    "human face"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.263364
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "Bulls guard Coby White dunks the ball over Spurs center Victor Wembavamain during the final minute of the",
+              "elapsed_seconds": 3.155338
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "ULTRA\nRULLS\nO\nULTRA",
+              "elapsed_seconds": 0.233082
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-notes_9e951846094758afac08c620144e3a76_9-14",
+      "image_sha256": "b95ad65ee53c5f1869a1d5ddabd834249bdd8ba1bbcaab48177a6cee06031848",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A triangle is drawn on a piece of lined paper. There are several letters written on the paper in black ink. There is a red arrow pointing towards the triangle. "
+              },
+              "elapsed_seconds": 0.309947
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "A金北(北)、香港高度美分高北D1E12C2B"
+              },
+              "elapsed_seconds": 0.333034
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      0.31700000166893005,
+                      0.3005000054836273,
+                      633.0490112304688,
+                      600.0985107421875
+                    ]
+                  ],
+                  "labels": [
+                    "whiteboard"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.104963
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "到比例,就\n反应到相\n比",
+              "elapsed_seconds": 0.272221
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "到比例，就反应到相比D\\(^{2}\\)E",
+              "elapsed_seconds": 0.112565
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9",
+      "image_sha256": "2e12b4aaf3a7a370549abcf2755df31c71ecc73e218452993825d663d6ef4f7b",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A black and white drawing of a person is shown. The person has a bow tie around their neck and two bows on their head. There are Chinese characters written around the drawing of the person."
+              },
+              "elapsed_seconds": 0.435093
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "福经美组结统维绿绘续织给绣绻综绠绑绛络绕绝绢细继绋练绞绳绮绖绗绀绯绨绊绫绍绡绪绒绉绎"
+              },
+              "elapsed_seconds": 1.060259
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      36.07999801635742,
+                      11.020999908447266,
+                      111.5999984741211,
+                      197.86300659179688
+                    ],
+                    [
+                      46.31999969482422,
+                      11.638999938964844,
+                      103.91999816894531,
+                      64.99300384521484
+                    ],
+                    [
+                      51.599998474121094,
+                      38.2130012512207,
+                      88.23999786376953,
+                      63.9630012512207
+                    ]
+                  ],
+                  "labels": [
+                    "girl with bowtie and bow on head line drawing",
+                    "human head",
+                    "human face"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.273318
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "风池\n大椎\n肺俞\n曲池",
+              "elapsed_seconds": 0.271052
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "风池\n大椎\n肺俞\n曲池",
+              "elapsed_seconds": 0.06654
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8",
+      "image_sha256": "1ba42a02f0beaab129851d3e356a75ca86d347717d73bc2111549f6cdf64a55c",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "This is an advertisement for a machine. The machine is green and black in color. The text on the image states that the machine is covered and inspected. "
+              },
+              "elapsed_seconds": 0.422277
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "coverle a inspection.nlFSIPNETZSCHFSIPFULL SERVICEIN PLACE"
+              },
+              "elapsed_seconds": 0.212856
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.099909
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "FSIP\nNETZSCH\nFSIP\nFULL SERVICE\nIN PLACE",
+              "elapsed_seconds": 0.597801
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "FSIP\nNETZSCH\nNETZSCH\nFUL SERVICE IN PLACE",
+              "elapsed_seconds": 0.235429
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "The image is a square with four squares. Each square has an orange border and each square has a black symbol on it. The symbols are written in a foreign language. The background is light blue."
+              },
+              "elapsed_seconds": 0.370855
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "中国有限公司成的有"
+              },
+              "elapsed_seconds": 0.206587
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.091266
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "中国梦我 的梦",
+              "elapsed_seconds": 0.14609
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "中 国 梦\n我 的 梦",
+              "elapsed_seconds": 0.061094
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4",
+      "image_sha256": "feac6e6d940aa23a57dadae7f105167eb78175ddc66a5c984215d12f19d49381",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A x G1 x Go G1 is written on a white sheet of paper.  There are nine lines on the paper. Each line has a number written on it in a different language.  The first line starts with the letter \"g1\" and then ends with the letters \"m\".  There is also an arrow pointing to the first line."
+              },
+              "elapsed_seconds": 0.59033
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "G1 XGo G1mG1(t,idG1)XGoIdG1Id.tG0 X Go G1idGo XGo MGo X GoG1G1aXGoidG2aX Go idG1A XGO G1 XGOG1idAXGo mA XGoG1iXGo idG2iXGOidG12idvG1XGoM> VG1 xGo G11BVG1xGo idg1BV G1XGO G11> VGI"
+              },
+              "elapsed_seconds": 1.01044
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.094833
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "$G_{1} \\times_{G_{0}} G_{1} \\xrightarrow{m} G_{1}$\n$(t,\\mathrm{id}_{G_{1}}) \\times_{G_{0}} \\mathrm{id}_{G_{1}} \\cong \\cong (t,\\mathrm{id}_{G_{1}})$\n$G_{0} \\times_{G_{0}}^{\\mathrm{id},t} G_{1} \\times_{G_{0}} G_{1} \\xrightarrow{\\mathrm{id}_{G_{0}} \\times_{G_{0}} m} G_{0} \\times_{G_{0}}^{\\mathrm{id},t} G_{1}$\n$a \\times_{G_{0}} \\mathrm{id}_{G_{2}} \\downarrow a \\times_{G_{0}} \\mathrm{id}_{G_{1}}$\n$A \\times_{G_{0}} G_{1} \\times_{G_{0}} G_{1} \\xrightarrow{\\mathrm{id}_{A} \\times_{G_{0}} m} A \\times_{G_{0}} G_{1}$\n$i_{A} \\times_{G_{0}} \\mathrm{id}_{G_{2}} \\downarrow i_{A} \\times_{G_{0}} \\mathrm{id}_{G_{1}}$\n$VG_{1} \\times_{G_{0}} G_{1} \\times_{G_{0}} G_{1} \\xrightarrow{\\mathrm{id}_{VG_{1}} \\times_{G_{0}} m} VG_{1} \\times_{G_{0}} G_{1}$\n$\\beta_{VG_{1}} \\times_{G_{0}} \\mathrm{id}_{G_{1}} \\downarrow \\beta_{VG_{1}}$\n$VG_{1} \\times_{G_{0}} G_{1} \\xrightarrow{\\beta_{VG_{1}}} VG_{1}$",
+              "elapsed_seconds": 8.649471
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "$$G_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad m \\quad} G_1$$\n$$(t, \\mathrm{id}_{G_1}) \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\cong \\left. \\right. \\cong \\left| (t, \\mathrm{id}_{G_1}) \\right.$$\n$$G_0 \\times_{G_0}^{\\mathrm{id},t} G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{G_0} \\times G_0 \\, m} G_0 \\times_{G_0}^{\\mathrm{id},t} G_1$$\n$$a \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| a \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$A \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{A} \\times G_0 \\, m} A \\times G_0 \\, G_1$$\n$$i_A \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| i_A \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{VG_1} \\times G_0 \\, m} VG_1 \\times G_0 \\, G_1$$\n$$\\beta_{VG_1} \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| \\beta_{VG_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad \\beta_{VG_1} \\quad} VG_1$$",
+              "elapsed_seconds": 1.419417
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936j645",
+      "image_sha256": "4f5ba8de808f67b7b47bd81c86bee2cc43c92fae31c2e7196fb4ad304a8435c1",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A square icon has an orange outline on a white square. Inside the square is an image of a person standing in front of a three drawer dresser. The person has a round circle above their head. The background of the image is white."
+              },
+              "elapsed_seconds": 0.435164
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "O"
+              },
+              "elapsed_seconds": 0.071326
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [
+                    [
+                      19.607500076293945,
+                      24.207500457763672,
+                      96.19750213623047,
+                      100.10749816894531
+                    ]
+                  ],
+                  "labels": [
+                    "person standing at podium icon"
+                  ]
+                }
+              },
+              "elapsed_seconds": 0.135616
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "Conference",
+              "elapsed_seconds": 0.090347
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "🍎",
+              "elapsed_seconds": 0.047584
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_12",
+      "image_sha256": "b98aafce725f9be91c3d4fcff315d3935e0f1d20727cc6ab8d2d57f84430e58e",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A is a diagram of a triangle with a point at the end of it and a line going through it.  The angle of the triangle is called a right angle.  There are two points on either side of the x and x on the right side.  Y is at the top of the diagram.  A is on the left side and y is at a point on the y.  An arrow is pointing to the right."
+              },
+              "elapsed_seconds": 0.841812
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "yyp0x"
+              },
+              "elapsed_seconds": 0.118504
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.104573
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "$y$ $y$ $P$ $x$ $x$ $O$ $\\theta$ $\\rho$",
+              "elapsed_seconds": 0.511476
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "\\(\\rho\\)\n\n\\(\\theta\\)\n\n\\(\\theta\\)",
+              "elapsed_seconds": 0.082601
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-7",
+      "image_sha256": "fe5952edfa5fcc08c12ad9f1a983e71372675fcebd6e780a4160a4295c344ac2",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "The image is a bar chart in an Asian language. The chart is divided into four sections. The first section is blue. The second section is green. The third section is light blue. Each section has a bar. The fourth section has 5% and 4% and 7% in it. The fifth section has 12% and 14% on it."
+              },
+              "elapsed_seconds": 0.705877
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "自家中国际清活港游温渮渭測渰渶中致防限加渏阳上十名53%渽业十十年十科技渫渦渥渐渡減済渣渴渢渔渹渟渊渉渋渌渙渚指十下十全20%· 2020年年业品60%中英网渵渇渖渨渤渍持渿渘渪渓渂渑按挂挀挍渎渁拉拍招挌挐挃挅拋挑拌拟挈拿挋拼挎拭拾挿拓拹拇挽挊拏择拯拥拈折拡拎把挟拊抹报投括抋抸挏挥放抓挛抈挩振挓抽抔挹挦挢挨挮挧挶挙挴挖挡挞挗挣挜挭挫挘挲挔护挪挤抗抂抢抁挚抮抜択抨抵挝挄挺挬挕挠挾"
+              },
+              "elapsed_seconds": 4.122977
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.088739
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "忠实中超球迷 泛中超球迷\n\n中超官方 58%\n线上平台 53%\n\n赞助商官方 20%\n线上平台 21%\n\n俱乐部官方 12%\n线上平台 14%\n\n线下比赛 5%\n日购买 4%\n\n直播分销 4%\n购买 7%\n\n线下非比 1%\n赛日购买 1%\n\n对于特许产品的销售，中超\n官方平台仍然受到青睐\n• 2020年近60%的中超球迷\n倾向于使用中超官方线上\n平台进行购买\n• 同时受疫情影响，线下相\n关的购买渠道偏好度降低\n• 直播分销的销售方式尚未\n得到中超球迷的关注和认\n可",
+              "elapsed_seconds": 3.474857
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "忠实中超球迷 58%\n\n中超官方线上平台 53%\n\n对于特许产品的销售，中超官方平台仍然受到青睐\n\n赞助商官方线上平台 20%\n\n2020年近60%的中超球迷倾向于使用中超官方线上平台进行购买\n\n俱乐部官方线上平台 12%\n\n14%\n\n同时受疫情影响，线下相关的购买渠道偏好度降低\n\n线下比赛日购买 5%\n\n4%\n\n直播分销购买 4%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可\n\n线下非比赛日购买 1%\n\n1%\n\n直播分销购买 7%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可",
+              "elapsed_seconds": 0.68174
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-yanbaor2_yanbaoPPT_916-7",
+      "image_sha256": "9bed459f188b893e9a1c7d30ac5ecbe090e9e1ab9843a71cb1323b7718528567",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "A large waterfall is on the side of a hill. There is water under the bridge. There are trees surrounding the waterfall. "
+              },
+              "elapsed_seconds": 0.309984
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "0"
+              },
+              "elapsed_seconds": 0.081327
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.09879
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "",
+              "elapsed_seconds": 0.240453
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "",
+              "elapsed_seconds": 0.184475
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-6",
+      "image_sha256": "b9ca60d4e2a0ba6e008616e74ddf379cf694b344ed1d91bd30f93391110e1a72",
+      "candidates": [
+        {
+          "provider": "florence-2",
+          "model": {
+            "repository": "microsoft/Florence-2-large-ft",
+            "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+            "weights": "model.safetensors",
+            "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+            "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+            "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+            "trust_remote_code": true,
+            "attn_implementation": "eager",
+            "dtype": "float16"
+          },
+          "outputs": [
+            {
+              "role": "caption",
+              "task": "<MORE_DETAILED_CAPTION>",
+              "text_or_structure": {
+                "<MORE_DETAILED_CAPTION>": "There is a bar chart on a white background. The chart is divided into four sections. Each section has four bars. The first bar is blue, the second is green, the third is light blue, and the fourth is dark blue. Each of the bars has a percentage in it. There are chinese characters written on the chart."
+              },
+              "elapsed_seconds": 0.575233
+            },
+            {
+              "role": "visible_text",
+              "task": "<OCR>",
+              "text_or_structure": {
+                "<OCR>": "自式中国际清活游过中致限港温过动渮渶70%60%送动山展渽渙渥測渭渡面下午用品车渐指以50%第,減属万午午万万屉万轩万渉渣渢渦拍渫渟渏済渰渔渴渤渌按下万院升卡渪渠渋渊渖渵渇持渍挂渓渹渿渘�</poly>39%39%49%万安全软江挀渁挈挌渎渳渀挍控渂挑挎挿挋挃挐拉招挅挥振挏挽挊拌拋技拼挟拟报把挮挶挩挦挾挹挢挛抹折挞挡挨挭挧挓挲挗挙挴挣挜挖挠挄挔挚挤挫挝挪挻挺挬挕挘投护抔抗抢抓抽抁抂抜抨抵抮抸択抶抭�"
+              },
+              "elapsed_seconds": 3.960101
+            },
+            {
+              "role": "dense_regions",
+              "task": "<DENSE_REGION_CAPTION>",
+              "text_or_structure": {
+                "<DENSE_REGION_CAPTION>": {
+                  "bboxes": [],
+                  "labels": []
+                }
+              },
+              "elapsed_seconds": 0.091139
+            }
+          ]
+        },
+        {
+          "provider": "glm-ocr",
+          "model": {
+            "repository": "zai-org/GLM-OCR",
+            "revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\glm-ocr\\ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+            "weights": "model.safetensors",
+            "weights_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+            "trust_remote_code": false,
+            "dtype": "auto (model config bfloat16)"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "Text Recognition:",
+              "text_or_structure": "忠实中超球迷 泛中超球迷\n\n运动服装 70% 60%\n电子产品及配件 50% 37%\n纪念品及配饰 49% 39%\n球队球衣 48% 37%\n其他服饰 39% 36%\n包袋 36% 31%\n功能性日用品 28% 25%\n\n运动服装是最受欢迎的品\n类，其次与中超元素相关的\n电子配件、纪念品及配饰等\n也受到忠实中超球迷的追捧\n• 相比球队球衣而言，中超\n球迷更加偏好风格更加多\n样、自由的运动服饰\n• 近50%忠实中超球迷愿意\n购买电子产品、纪念品及\n配饰等周边衍生产品",
+              "elapsed_seconds": 3.759386
+            }
+          ]
+        },
+        {
+          "provider": "paddleocr-vl",
+          "model": {
+            "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+            "server": "vLLM 0.12.0 candidate",
+            "endpoint": "http://127.0.0.1:8118/v1",
+            "execution_transport": "container-local OpenAI-compatible HTTP",
+            "trust_remote_code": true,
+            "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+          },
+          "outputs": [
+            {
+              "role": "visible_text",
+              "task": "OCR:",
+              "text_or_structure": "忠实中超球迷 泛中超球迷\n运动服装 70%\n运动服装是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n纪念品及配饰 49%\n球队球衣 39%\n其他服饰 48%\n运动鞋类 70%\n运动鞋类是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n球迷更加偏好风格更加多样、自由的运动服饰\n近50%忠实中超球迷愿意购买电子产品、纪念品及配饰等周边衍生产品\n功能性日用品 28%\n功能性日用品 25%",
+              "elapsed_seconds": 0.646726
+            }
+          ]
+        }
+      ],
+      "selection": null,
+      "selection_status": "AWAITING_INDEPENDENT_HUMAN_GOLD"
+    }
+  ]
+}

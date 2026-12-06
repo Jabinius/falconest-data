@@ -1,0 +1,2983 @@
+{
+  "schema_version": "xfund-ocr-candidate-comparison-v1",
+  "status": "COMPLETED_DEVELOPMENT_ORACLE_NOT_DEPLOYABLE",
+  "created_at": "2026-08-04T00:52:50.957598+00:00",
+  "case": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\xfund-v1.0-multilingual-forms-dev20",
+  "paddle_run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\xfund-v1.0-multilingual-forms-dev20-20260804\\xfund-dev20-resilient-v1.3-scan-aware",
+  "glm_experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\xfund-v1.0-multilingual-forms-dev20-20260804\\xfund-dev20-glm-ocr-0.9b-whole-page",
+  "holdout": false,
+  "gold_used_for_scoring": true,
+  "gold_used_for_generation": false,
+  "overall": {
+    "spans": 1784,
+    "paddle_strict": 1232,
+    "paddle_fuzzy_90": 1305,
+    "glm_strict": 1417,
+    "glm_fuzzy_90": 1485,
+    "strict_oracle_union": 1504,
+    "fuzzy_90_oracle_union": 1577,
+    "paddle_only_strict": 87,
+    "glm_only_strict": 272,
+    "paddle_strict_recall": 0.6905829596412556,
+    "paddle_fuzzy_90_recall": 0.7315022421524664,
+    "glm_strict_recall": 0.7942825112107623,
+    "glm_fuzzy_90_recall": 0.8323991031390134,
+    "strict_oracle_union_recall": 0.8430493273542601,
+    "fuzzy_90_oracle_union_recall": 0.8839686098654709
+  },
+  "groups": {
+    "language:de": {
+      "spans": 259,
+      "paddle_strict": 179,
+      "paddle_fuzzy_90": 196,
+      "glm_strict": 203,
+      "glm_fuzzy_90": 224,
+      "strict_oracle_union": 214,
+      "fuzzy_90_oracle_union": 234,
+      "paddle_only_strict": 11,
+      "glm_only_strict": 35,
+      "paddle_strict_recall": 0.6911196911196911,
+      "paddle_fuzzy_90_recall": 0.7567567567567568,
+      "glm_strict_recall": 0.7837837837837838,
+      "glm_fuzzy_90_recall": 0.8648648648648649,
+      "strict_oracle_union_recall": 0.8262548262548263,
+      "fuzzy_90_oracle_union_recall": 0.9034749034749034
+    },
+    "language:fr": {
+      "spans": 298,
+      "paddle_strict": 228,
+      "paddle_fuzzy_90": 239,
+      "glm_strict": 244,
+      "glm_fuzzy_90": 258,
+      "strict_oracle_union": 255,
+      "fuzzy_90_oracle_union": 269,
+      "paddle_only_strict": 11,
+      "glm_only_strict": 27,
+      "paddle_strict_recall": 0.7651006711409396,
+      "paddle_fuzzy_90_recall": 0.802013422818792,
+      "glm_strict_recall": 0.8187919463087249,
+      "glm_fuzzy_90_recall": 0.8657718120805369,
+      "strict_oracle_union_recall": 0.8557046979865772,
+      "fuzzy_90_oracle_union_recall": 0.9026845637583892
+    },
+    "language:it": {
+      "spans": 530,
+      "paddle_strict": 265,
+      "paddle_fuzzy_90": 284,
+      "glm_strict": 409,
+      "glm_fuzzy_90": 425,
+      "strict_oracle_union": 436,
+      "fuzzy_90_oracle_union": 453,
+      "paddle_only_strict": 27,
+      "glm_only_strict": 171,
+      "paddle_strict_recall": 0.5,
+      "paddle_fuzzy_90_recall": 0.5358490566037736,
+      "glm_strict_recall": 0.7716981132075472,
+      "glm_fuzzy_90_recall": 0.8018867924528302,
+      "strict_oracle_union_recall": 0.8226415094339623,
+      "fuzzy_90_oracle_union_recall": 0.8547169811320755
+    },
+    "language:pt": {
+      "spans": 697,
+      "paddle_strict": 560,
+      "paddle_fuzzy_90": 586,
+      "glm_strict": 561,
+      "glm_fuzzy_90": 578,
+      "strict_oracle_union": 599,
+      "fuzzy_90_oracle_union": 621,
+      "paddle_only_strict": 38,
+      "glm_only_strict": 39,
+      "paddle_strict_recall": 0.8034433285509326,
+      "paddle_fuzzy_90_recall": 0.8407460545193687,
+      "glm_strict_recall": 0.8048780487804879,
+      "glm_fuzzy_90_recall": 0.8292682926829268,
+      "strict_oracle_union_recall": 0.8593974175035868,
+      "fuzzy_90_oracle_union_recall": 0.890961262553802
+    }
+  },
+  "disagreements": [
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "Akademisches Auslandsamt",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "International Office",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "Team Outgoing",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "answer",
+      "text": "66981 Münchweiler, Industriestraße 12",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "AAA 09.10.2018",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "Eingang AAA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "□",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 1,
+      "language": "de",
+      "label": "other",
+      "text": "□",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Schulen für Fachberufe im Gesundheitswesen",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Schule für Medizinisch-Technische Laboratoriumsassistenten",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Prof. Dr. Ralf Lichtinghagen, Christiane Maschek",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Medizinische Hochschule",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "Realschule ☑",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "Fachabitur□",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "Sonstige □",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "☑beglaubigte Abschrift des letzten Zeugnisses",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "□Lichtbild",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "zertifiziert nach DIN EN ISO 9001:2015, Zertifikat Nr. 44 100 121407 vom 07.12.2015",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "SCHL-ED-QM-b65192a2-9e57-413e-bbf1-3b423d81853b - Version: 1.0 vom 25.01.2019",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Seite 1 / 1",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "INSTITUT FÜR",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "ÜBERSETZEN UND DOLMETSCHEN",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "UNIVERSITÄT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "HEIDELBERG",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "ZUKUNFT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "SEIT 1386",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "Die Bewerbungsfrist endet am vorletzten Freitag im Januar eines jeden Jahres.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "other",
+      "text": "(Hinweis: Aufenthaltsrechtliche Fragen, Visabedingungen etc. sind vor Antritt des Auslandsaufenthaltes mit der zuständigen",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "MAKD □",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "zur Zeit im 3 Fach-Semester",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "zur Zeit im 6 Fach-Semester",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "Englisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "question",
+      "text": "WS 1,5 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "question",
+      "text": "SS 2,4 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "question",
+      "text": "WS 2,2 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "question",
+      "text": "SS 1,4 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "Englisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 3,
+      "language": "de",
+      "label": "answer",
+      "text": "Chinesisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "header",
+      "text": "SPITEX",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "header",
+      "text": "Hilfe und Pflege zu Hause",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "header",
+      "text": "Spitex Knonaueramt",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "* Das Bewerbungsschreiben oder der Lebenslauf müssen handgeschrieben sein.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 5,
+      "language": "de",
+      "label": "other",
+      "text": "16)",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 5,
+      "language": "de",
+      "label": "other",
+      "text": "Unterschrift/en (bei Anmeldergemeinschaften die Unterschriften aller Anmelder),",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 5,
+      "language": "de",
+      "label": "other",
+      "text": "ggf. Firmenstempel",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 5,
+      "language": "de",
+      "label": "other",
+      "text": "Funktion/en der/des Unterzeichner/s",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "fr",
+      "label": "other",
+      "text": "les partenaires et sympathisants à vérifier leur engagement à l'égard de la solution",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 6,
+      "language": "fr",
+      "label": "answer",
+      "text": "Santé",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "header",
+      "text": "FORMULAIRE D'INSCRIPTION AUTOMNE 2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "answer",
+      "text": "Féminin",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "question",
+      "text": "Numéro d'assurance-maladie",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "header",
+      "text": "FORMULAIRE D'INSCRIPTION AUTOMNE 2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "answer",
+      "text": "Rue Alain",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "question",
+      "text": "Numéro d'assurance-maladie",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 7,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "other",
+      "text": "Erasmus+",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "other",
+      "text": "HAUTE ÉCOLE ROBERT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "other",
+      "text": "SCHU",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "question",
+      "text": "DOMAINE D'ETUDES :",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "question",
+      "text": "Choix du programme :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "answer",
+      "text": "○Année entière",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 8,
+      "language": "fr",
+      "label": "answer",
+      "text": "○Autres",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 9,
+      "language": "fr",
+      "label": "answer",
+      "text": "- Cabinets et représentants - Cabinets, sociétés autonomes et représentants autonomes ».",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 9,
+      "language": "fr",
+      "label": "answer",
+      "text": "2. Veuillez nous transmettre votre demande de maintien d'inscription accompagnée des pièces justificatives",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 9,
+      "language": "fr",
+      "label": "question",
+      "text": "Si vous ne pouvez pas utiliser les SEL, veuillez remplir le présent formulaire de maintien d'inscription et nous le faire parvenir, accompagné des pièces justificatives requises et de votre paiement, à l'adresse suivante :",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 9,
+      "language": "fr",
+      "label": "answer",
+      "text": "paris",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "PROTOCOLE D'ENTENTE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "ENTRE LE GOUVERNEMENT DU QUÉBEC",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "ET LE GOUVERNEMENT DE LA RÉPUBLIQUE FRANÇAISE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "RELATIF À LA PROTECTION SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "FORMULAIRE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "SE 401-Q-102",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "other",
+      "text": "ET DES PARTICIPANTS À LA COOPÉRATION",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "answer",
+      "text": "□ F",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "answer",
+      "text": "1211011970",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "answer",
+      "text": "□ M",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "answer",
+      "text": "236982",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "fr",
+      "label": "answer",
+      "text": "Marié",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "other",
+      "text": "residenti all'estero) con provenienza dall'estero. Indicare lo Stato estero di",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "answer",
+      "text": "Dirigente",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "answer",
+      "text": "Operaio",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "answer",
+      "text": "Libero professionista X1",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "other",
+      "text": "artt. 75 e 76 DPR 445/2000 che prevedono la decadenza dai benefici e l'obbligo di",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 11,
+      "language": "it",
+      "label": "other",
+      "text": "denuncia all'autorità competente",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "MOD. 69",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SERIE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NUMERO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "TRIBUTI",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "MPORTI",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "RETTIFICHE AI CODICI DI TRIBUTO e/o RELATIVI IMPORT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SERIE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NUMERO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N.8937",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "12/12/2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "REGISTRO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "ALTRO ERARIO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N.37864",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N.382",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "12/12/2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "IMPORTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "ALTRE AZIENDE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "MARIA MIMOSA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "DA 20/12/2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N.7832",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOTALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "IMPORTO VERSATO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N.98326",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE UFFICIO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "324",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "Si convalidano, sulla base",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "del contenuto dell'atto,",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "i dati risultanti dai",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "Quadri A, B, C e D (E e F)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "3245",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "QUADRO A DATI GENERALI",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "ALL'UFFICIO DI",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "PERSONALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "N. DI REPERTORIO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "348975",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "RICHIEDENTE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "LA REGISTRAZIONE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "TIPOLOGIA DELL'ATTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI STIPULA/ADEMPIMENTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA FINE PROROGA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "ADEMPIMENTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "USO ABITATIVO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "Si",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "QUADRO B SOGGETTI DESTINATARI DEGLI EFFETTI GIURIDICI DELL'ATTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": ".ORD",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "CONTINO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "SIMONA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "N. CIVICO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "N. ORD",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "34",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "CONTINO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "LUCREZIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "234",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "MINONE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "LUCA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "N. CIVICO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "74",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "LAUGERO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "MARIO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "324",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "N. OR",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "ANNI",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "N. CIVICO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COGNOME O DENOMINAZIONE O RAGIONE SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "COMUNE O STATO ESTERO DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DATA DI NASCITA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "SESSO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "LAURA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "DOMICILIO FISCALE: C.A.P. E COMUNE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "N. CIVICO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA SAN PAOLO 587 TOSCANA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA CARLO SIVINA 644",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "A 30/12/2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "answer",
+      "text": "2455",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "CODICE FISCALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "N.CIVICO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "NOME",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "VIA O PIAZZA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "other",
+      "text": "N. ORD",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "it",
+      "label": "question",
+      "text": "PROVINCIA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "header",
+      "text": "MODULO RICHIESTA VISTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "other",
+      "text": "informazione mendace può portare al rifiuto del rilascio del visto o ad annullamento del visto già rilasciato, nonché alle altre azioni",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "question",
+      "text": "7. Motivo dell'ingresso",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "question",
+      "text": "11. Data dell'uscita dalla Russia",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "other",
+      "text": "Spazio per foto",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "question",
+      "text": "21. Ha attualmente dei parenti sul territorio russo?(nome completo, grado di parentela, data di nascita, domicilio)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "answer",
+      "text": "221020",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 13,
+      "language": "it",
+      "label": "answer",
+      "text": "011220",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "header",
+      "text": "MINISTERO DELL'ECONOMIA E DELLE FINANZE",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "Fondo di solidarietà per i mutui per l'acquisto della prima casa ai sensi dell'art. 2, commi 475 e",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "giugno 2010, n. 132 come integrato dal DM 22 febbraio 2013, n.37 (di seguito: \"Regolamento\"),",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "Da presentare alla Banca che ha erogato il mutuo1.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "Il/La sottoscritto/a",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "question",
+      "text": "Residente in (indirizzo) [Resident in (Address)] _",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "question",
+      "text": "Documento d'identità[Type of Identity Document]",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "Il/La sottoscritto/a",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "question",
+      "text": "Residente in (indirizzo) [Resident in (Address)] _",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "answer",
+      "text": "VIA PIGAFETTA 19",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "question",
+      "text": "Documento d'identità[Type of Identity Document]",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "it",
+      "label": "other",
+      "text": "Consapevole/i delle sanzioni penali richiamate dall'art.76 del D.P.R. 28.12.2000 n.445, in caso di false",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "question",
+      "text": "Recapito telefonico:",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro B",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "DOCUMENTO DI IDENTITA' DEL RICHIEDENTE",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "answer",
+      "text": "•Libretto pensione INPS con foto e firme autenticate",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "answer",
+      "text": "•Libretto per ciechi ed invalidi rilasciato dalla Prefetture",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "answer",
+      "text": "•Permesso di soggiorno unitamente al Passaporto per cittadini stranieri",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro C",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "FOTO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "(opzionale)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "La parte successiva del presente Quadro C dovrà essere compilata nel solo caso di richiesta di certificato in funzione di un ruolo ai sensi dell'art. 9 del DPR n. 513/1997 e dell'art. 11 del DPCM 19 febbraio 1999.",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "question",
+      "text": "Tipo di documentazione comprovante il titolo o la carica rivestita presso una Organizzazione o i poteri conferiti o eventuali abilitazioni professionali o eventuali limitazioni nell'uso della coppia di chiavi.",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro D",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "Il sottoscritto richiedente consapevole che chiunque rilascia dichiarazioni mendaci è punito ai sensi del codice penale e delle leggi speciali in",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "materia, ai sensi e per gli effetti di cui all'art. 46 D.P.R. n. 445/2000",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro E",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "Il sottoscritto richiedente consapevole che chiunque rilascia dichiarazioni mendaci è punito ai sensi del codice penale e delle leggi speciali in",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "materia, ai sensi e per gli effetti di cui all'art. 46 D.P.R. n. 445/2000",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro F",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "MODALITA' DI PAGAMENTO",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "question",
+      "text": "Prima della emissione del Certificato il richiedente dovrà aver già pagato l'importo indicato nel Quadro G nel seguente modo:",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "NB: L'emissione ed il rinnovo del Certificato sono subordinati al preventivo pagamento del prezzo per il servizio",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "quadro G",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "Il Sottoscritto richiedente, consapevole delle sanzioni penali, nel caso di dichiarazioni non veritiere, di formazione o uso di atti falsi, richiamate",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 15,
+      "language": "it",
+      "label": "other",
+      "text": "perfettamente corrette. Dichiara, altresì, di aver preso visione dei Manuali Operativi che disciplinano l'erogazione dei Servizi (disponibili al link",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Município",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "7899 São Paulo",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Ciclo/ano",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Data final",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Atividade",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "3-PE-Ponto Estratégico",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "other",
+      "text": "RESUMO DO TRABALHO DE CAMPO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Pendência",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "tb",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "69",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Nº depósitos inspecionados por tipo",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "de tempo",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "à vista",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Larvicida (2)",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Adulticida",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "other",
+      "text": "RESUMO DO LABORATORIO",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "other",
+      "text": "46",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Nº de imóveis com espécimes, por tipo",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Nº de exemplares",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "66 D",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "66 D",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10 b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "10b",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "answer",
+      "text": "1/12、2019",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "other",
+      "text": "08",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "other",
+      "text": "06",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Sem. Epidem.",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "13 Total quart. concl",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "20 Trat Focal",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "21 Trat Perifocal",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "23 Amostra Coletadas",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "pt",
+      "label": "question",
+      "text": "Qtde.(Gramas)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 17,
+      "language": "pt",
+      "label": "question",
+      "text": "9. Município/UF",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 17,
+      "language": "pt",
+      "label": "question",
+      "text": "(Assinatura ou digital trabalhador)",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 17,
+      "language": "pt",
+      "label": "answer",
+      "text": "com apenas uma letra ou trabalhador falecido).",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 17,
+      "language": "pt",
+      "label": "answer",
+      "text": "trabalhador era menor de 14 anos).",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "other",
+      "text": "FOTO",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "other",
+      "text": "Especifique",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "answer",
+      "text": "abrigodostmailsvelhos1@hotmail.com",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "answer",
+      "text": "a minha amiga indicou",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "answer",
+      "text": "( v) Amigdalite ( ) Sonambulismo",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "answer",
+      "text": "R$100 12/6/2020 medicimento dep",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 18,
+      "language": "pt",
+      "label": "other",
+      "text": "Autorizo Isabelle M Souza a participar da temporada do",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "header",
+      "text": "PLANO INDIVIDUAL DE TRABALHO- PIT",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "answer",
+      "text": "Ana Costa",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "CATEGORIA FUNCIONAL:",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "DISCIPLINA/ CÓDIGO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "NÍVEL (*)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "answer",
+      "text": "história de música oritental",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "other",
+      "text": "(*) C: Coordenador; O: Outros níveis de participação",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "answer",
+      "text": "ensino de música oritental",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "other",
+      "text": "3. EXTENSÃO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "CARÁTER(*)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "NÍVEL DE PARTICIPAÇÃO( ** )",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "SITUAÇÃO DO PROJETO (***)",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "answer",
+      "text": "ensino de música oritental",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "other",
+      "text": "4. ADMINISTRAÇÃO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "PERÍODO/MANDATO",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "PERIODO",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "CARGA HORARIA",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "CARGA HORARIA",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "CARGA HORARIA",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 19,
+      "language": "pt",
+      "label": "question",
+      "text": "DOCENTE:",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": "Veterinário detentor da carteira de identidade nº  4353290 , CPF",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": "Embraer.S.A.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": "Rua Ariovaldo Vieira de Aguiar 1779",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": "Canoas (RS) , 12 de 12 de 2019",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "question",
+      "text": "Cidade:",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": ", CNP nº 08.106.714/0001-90 , nscrição",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "pt",
+      "label": "other",
+      "text": "município Canoas (RS), CEP 70.675-628 , Telefone nº",
+      "paddle_strict": false,
+      "glm_strict": true
+    }
+  ],
+  "glm_runtime": {
+    "pages": 20,
+    "inference_seconds": 427.3280897000004,
+    "model_load_seconds": 1.5385090999989188,
+    "total_seconds": 428.86659879999934,
+    "extrapolated_total_seconds_per_100_pages": 2138.178957600001,
+    "within_1800_second_budget_by_linear_extrapolation": false,
+    "peak_vram_bytes": 8517966848
+  },
+  "oracle_deployable": false,
+  "claim_boundary": "Oracle union reads Gold and is only an upper bound on complementarity. It cannot select output spans in production. Runtime is a ten-page linear extrapolation, not a measured 100-page conversion."
+}

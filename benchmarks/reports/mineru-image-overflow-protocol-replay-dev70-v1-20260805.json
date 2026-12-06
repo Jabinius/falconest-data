@@ -1,0 +1,585 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "split": "dev",
+  "frozen_holdout_used": false,
+  "gold_loaded": false,
+  "experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\merged-experiment-short-root.json",
+  "experiment_sha256": "3b928d8b92c8c480f6534f54338ede9526e21e9b851fa3c8ea5e68abb6c84dd7",
+  "started_at": "2026-08-05T05:06:20.616040+00:00",
+  "finished_at": "2026-08-05T05:06:22.471111+00:00",
+  "elapsed_seconds": 1.855071,
+  "documents_expected": 70,
+  "documents_passed": 70,
+  "documents_failed": 0,
+  "blocks": 1124,
+  "images": 54,
+  "guarded_images": 0,
+  "max_alt_length": 359,
+  "max_caption_length": 212,
+  "records": [
+    {
+      "id": "PPT_linear-algebra primer_page_007",
+      "status": "PASSED",
+      "blocks": 5,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "89e005d3b142d242886e9e31dfe245e162fe0a29096a4b55ca159929e5a5e52a"
+    },
+    {
+      "id": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100",
+      "status": "PASSED",
+      "blocks": 20,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "9b31261cf9944741954489ec5364a5073837a78fd890296b1e5e463219b7c0e2"
+    },
+    {
+      "id": "book_zh_CNASGL082006_extracted_page_50",
+      "status": "PASSED",
+      "blocks": 11,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "869b2848b061208cd7919be06a1ff4c64e2f3bc3a4daaea7a19eda384da5ee4d"
+    },
+    {
+      "id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "status": "PASSED",
+      "blocks": 23,
+      "images": 4,
+      "guarded_images": 0,
+      "structured_sha256": "8e4df4dc73cd13f7dff73ff4198a001d4eef34e4e28e485a513c518529e92d5c"
+    },
+    {
+      "id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "status": "PASSED",
+      "blocks": 7,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "4385e1f55546889ac85cf04155ae9eb692d59791f410ee1f7f2dc4716be41649"
+    },
+    {
+      "id": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4",
+      "status": "PASSED",
+      "blocks": 8,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "4cb0653691b62e78e90228a845e08c3c6e6ef271bf7c7bcc0189ca12e38cb3a5"
+    },
+    {
+      "id": "docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2",
+      "status": "PASSED",
+      "blocks": 6,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "b5d8dc6e47593d7a5012190c590e5378a2069f4ad7e63af81b4c4c85cfa60706"
+    },
+    {
+      "id": "jiaocai_71434495.pdf_0",
+      "status": "PASSED",
+      "blocks": 46,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "a14b84cf04c3f301dc7bbbbc69bf4d4389cc2850c57e9393b833d28bc698d48c"
+    },
+    {
+      "id": "jiaocaineedrop_42351289.pdf_1",
+      "status": "PASSED",
+      "blocks": 35,
+      "images": 5,
+      "guarded_images": 0,
+      "structured_sha256": "e9568bd1d464edce48b30cbc181f7fe565c0be2afaba208abe76507b83fe6d94"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_1776",
+      "status": "PASSED",
+      "blocks": 2,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "4dc830334d9fdb8022665c68ddc9de54a1f421c7d22e3adc9c865b7dff48a43a"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "status": "PASSED",
+      "blocks": 50,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "ad8833a7cda0a00431eb45d2bf578896e571267d457621a68c796e832be64345"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "status": "PASSED",
+      "blocks": 38,
+      "images": 5,
+      "guarded_images": 0,
+      "structured_sha256": "c27fd5cde3dbc4b71a2735057345b86d3b75ce9270d4c8524d5f3d9089b5afe9"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2509",
+      "status": "PASSED",
+      "blocks": 22,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "27223f8b2aa7032aef6578a2fbd0fadcd96af847bd49391a5ca2ef72bcc897fe"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "status": "PASSED",
+      "blocks": 31,
+      "images": 2,
+      "guarded_images": 0,
+      "structured_sha256": "08803271c5d00ee14b4fe0048aecdf78cbb6c5dae3d79b7e9c705aea75ce054f"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_397",
+      "status": "PASSED",
+      "blocks": 42,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "b6bdcdb32b4b2dc79cf850e869298d711735e470d131d75671ba7f429517be38"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_439",
+      "status": "PASSED",
+      "blocks": 4,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "cca993a87e18212dbaa42326e4b7f45d1d4ea8063666e8775c0f1a1a6a39f2d6"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_673",
+      "status": "PASSED",
+      "blocks": 6,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "db1246c7eb0925414299f543d4766d975977110cb7401e8e9c3508e0a319cb08"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_85",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "0ab138daaa7b2c96469658d8122ecdcbb4ad6ff935c7d7a7ae1ba8153bf204ef"
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_854",
+      "status": "PASSED",
+      "blocks": 23,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "1b073805242e21371c40a290e7c64dc0811de675133137ec8d877df229407aeb"
+    },
+    {
+      "id": "magazine_TheEconomist.2024.02.24_page_076",
+      "status": "PASSED",
+      "blocks": 5,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "e8ed789d3648a8559994d64d43eeb9c9ef617f635cb228e6917ef2d05507abde"
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.02_page_028",
+      "status": "PASSED",
+      "blocks": 24,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "80625615bbf896de9aaab1ed6ed116dd0b29118665d0552fb620b1099e39ab3b"
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.09_page_029",
+      "status": "PASSED",
+      "blocks": 17,
+      "images": 2,
+      "guarded_images": 0,
+      "structured_sha256": "055981dfa5fce8d0255f8d287833477dcef66dfc90da55cc070d4e497a122e79"
+    },
+    {
+      "id": "newspaper_5e266dfd9c498cab274e12a7b4a75755_1",
+      "status": "PASSED",
+      "blocks": 63,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "16d9f2a10b71ee3df5552416f53664ad0c1003124abd597f784ceb3ba10ec686"
+    },
+    {
+      "id": "newspaper_7d8b25729455f1d061a95ec4269d72dc_1",
+      "status": "PASSED",
+      "blocks": 65,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "af153468e5b227385e823c15f5c3890c23e9717512b0404e6d94f5ff724c55e6"
+    },
+    {
+      "id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "status": "PASSED",
+      "blocks": 54,
+      "images": 4,
+      "guarded_images": 0,
+      "structured_sha256": "e2a2a4ec31579a4850f98e0707967bbf56028d43625845710c2817bcdc6277d5"
+    },
+    {
+      "id": "newspaper_fe5ed29024932fad071afc53807b16ba_1",
+      "status": "PASSED",
+      "blocks": 30,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "8b97ee7fd7b64939cbf697ed05e0cd4dcb2d41cfb40746de90e1588a9a926874"
+    },
+    {
+      "id": "notes_9e951846094758afac08c620144e3a76_9",
+      "status": "PASSED",
+      "blocks": 12,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "a14188a64ac606a9cd6112130861e270d2b3e5fb52069e45da1dbaf596d41891"
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_50",
+      "status": "PASSED",
+      "blocks": 12,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "c44f16aa70acd43491d9c448acc93c48dc10db81cbe5a52977c0e64a3098eeb2"
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+      "status": "PASSED",
+      "blocks": 3,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "43e0d0687aa873a5c7d3a1908b55a229a4b36c42c497b161e283e3cbc64f2af0"
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "2b2743fc0ba6fc2bb168e2c040eeb51577a523bec3b7c72927474d3aa9010b92"
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "ebaaeffbcf8540f73b9dd1e1e85e732c20f8ee8a9a92e211b0f825c8e2f189b8"
+    },
+    {
+      "id": "page-014dee5d-dfce-406b-925e-4ec8ffe4ac16",
+      "status": "PASSED",
+      "blocks": 23,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "43c79ac9eeaccc4000a4c84ef1a42f6e4c4e6230ca4760dccaa2db9bb71c69a3"
+    },
+    {
+      "id": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2",
+      "status": "PASSED",
+      "blocks": 3,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "829b3d08b7ba7d84ab093532dd5191e5a84278a1f6f7d9a9c88035970231ce08"
+    },
+    {
+      "id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "status": "PASSED",
+      "blocks": 17,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "570c1f158422bf107bf6683260946ca68b5e753dc78ea5a5b5f39db097f18b06"
+    },
+    {
+      "id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "status": "PASSED",
+      "blocks": 9,
+      "images": 2,
+      "guarded_images": 0,
+      "structured_sha256": "43682acde84c0ce42e0ab7eaeca9f211bd0b512b5990831a9f4c3397f0db774a"
+    },
+    {
+      "id": "page-205e4273-5b94-43e5-bfaf-dc882416b067",
+      "status": "PASSED",
+      "blocks": 13,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "681893911c2ce62a7adc6ac6bd7cc5a7de5501210fc22853d5932f24dca0a1fd"
+    },
+    {
+      "id": "page-21967f5d-667d-488e-a5b3-76b9d6f53656",
+      "status": "PASSED",
+      "blocks": 9,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "be6e17579b786da04bd62f93fe537e1cbb222db69b356e5193b1e924f3fe3618"
+    },
+    {
+      "id": "page-219a47e5-3b78-4fa4-9066-3b95bb342a87",
+      "status": "PASSED",
+      "blocks": 6,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "c199c127534a780c82b8e69c8b64f0c086b8aa7d9951d5b2455c723c80484d26"
+    },
+    {
+      "id": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+      "status": "PASSED",
+      "blocks": 10,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "4557c95a5c1ad0d1d50dc26a2f0d40f3ed7672554840631637e6127d46c73b2b"
+    },
+    {
+      "id": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40",
+      "status": "PASSED",
+      "blocks": 19,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "bbed3380b7dc205cfb24760bca91cd0928c7c269a8a55a94dc34e87b988ba19f"
+    },
+    {
+      "id": "page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53",
+      "status": "PASSED",
+      "blocks": 5,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "20f42a0e846bed342f03ae8fee643206e6235f500f9923a03de66587ff2579d1"
+    },
+    {
+      "id": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099",
+      "status": "PASSED",
+      "blocks": 21,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "a604624f4c4148b5cebb9f7729c0ada27be84454358bf663bb99c911cc48b75d"
+    },
+    {
+      "id": "page-617783f8-bbd6-4faf-bca6-a05222c29314",
+      "status": "PASSED",
+      "blocks": 12,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "5b1c7603b7c5d4eb00a0439115916f14d3a49e31f9b677bdbd552b43a39f0903"
+    },
+    {
+      "id": "page-8524b54d-6372-4f9e-a662-5254349cfda3",
+      "status": "PASSED",
+      "blocks": 25,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "3642023c6b4df1cc3dc8ab3c236763062c1b3a9b98a5cc03a74723fc1ab90b74"
+    },
+    {
+      "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "83f448b9f26849c4b5c729cd641a229e4b0c26aadc6b1839e93d5e707b29a831"
+    },
+    {
+      "id": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64",
+      "status": "PASSED",
+      "blocks": 26,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "299aa8c71fd18b55c5264bf32274f3cc78f90f85d07fc12fc8912313981034e6"
+    },
+    {
+      "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "ddd769bdaacdbb960d8296074e853409601636073bea2587eea53498ba21ccb9"
+    },
+    {
+      "id": "page-942ac90d-4704-43f3-9286-719c7be9e655",
+      "status": "PASSED",
+      "blocks": 6,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "8e2570b04d7aa87ad5052f3bb2841b08c3d9bba7ced98b833459bcadfac6bb18"
+    },
+    {
+      "id": "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77",
+      "status": "PASSED",
+      "blocks": 11,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "7b90c61f85382e59f9383ae209a13da3ac324cca62132bd496fb2851be840499"
+    },
+    {
+      "id": "page-a6d06208-475c-4c6e-9d84-858f7e2ecf72",
+      "status": "PASSED",
+      "blocks": 18,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "47aed442e3e9e35834955f51116e515286c093376c504dfb24cfd7fdef49e2d0"
+    },
+    {
+      "id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "status": "PASSED",
+      "blocks": 32,
+      "images": 16,
+      "guarded_images": 0,
+      "structured_sha256": "0acf6a00a4aa5e9c11fc0bf367d56db4ed1eda365a72857bd1d09f3bc2f06656"
+    },
+    {
+      "id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "status": "PASSED",
+      "blocks": 7,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "7d85d178d460fe61d5a46719fec3a13893c9b8be88a9dbd12b6566da0d8272d6"
+    },
+    {
+      "id": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8",
+      "status": "PASSED",
+      "blocks": 2,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "e597b9152ea34d4ce14117ed034d2f97311e5dc083bd74d3825c203791ad13fb"
+    },
+    {
+      "id": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9",
+      "status": "PASSED",
+      "blocks": 7,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "6de0f06aca79c024c7129c565e02db9d2279eac48e28484d34500ab3241b9e39"
+    },
+    {
+      "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+      "status": "PASSED",
+      "blocks": 10,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "f3057c21901bbeb4568cdbc74952bef627a5de0e7185c126e316d158649fac48"
+    },
+    {
+      "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+      "status": "PASSED",
+      "blocks": 1,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "a8fa018d55d9c8afcda7b549d8ad17bfdb4ef400adfbfeea679a72c62c4c9024"
+    },
+    {
+      "id": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834",
+      "status": "PASSED",
+      "blocks": 14,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "c9ca806975b8878de2bbe9a7db643c94d69866aedd13ff35de022b977006a0fa"
+    },
+    {
+      "id": "page-d271a2ab-4523-44c4-94b5-303bf54b69e9",
+      "status": "PASSED",
+      "blocks": 3,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "3c648341afa6e3bdc33de3437a3cbf9cdf12bdfd1e4b5e0cbc649abb78c0d55d"
+    },
+    {
+      "id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "status": "PASSED",
+      "blocks": 3,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "bab4a448c07baeffb883287cc1c7fe7c917f036ece3238f9ee3472fe51b20ae9"
+    },
+    {
+      "id": "page-d8376ede-3935-4a80-8acb-525b14796774",
+      "status": "PASSED",
+      "blocks": 15,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "0a04112d6067b9ab81a63f63a9fce35fe9d2566f4903481a057c940a3f20e0c0"
+    },
+    {
+      "id": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89",
+      "status": "PASSED",
+      "blocks": 34,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "a748840101808e0c235f7a9452c80e878d0436bc3e8d07891cae9d4c8e54ef6f"
+    },
+    {
+      "id": "page-e6c5454d-90ad-495c-85db-a416b7cd6452",
+      "status": "PASSED",
+      "blocks": 7,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "096b5c40ff827a5bd7072a86f5d51731cac684113f104cf63ba2af7aee993441"
+    },
+    {
+      "id": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309",
+      "status": "PASSED",
+      "blocks": 29,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "0bab849207ed2c44d838ad603ab3af702c8f77b4b200f8a7647634832ccc617d"
+    },
+    {
+      "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+      "status": "PASSED",
+      "blocks": 4,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "838677f4bd3c5cbbc9a68f19959a7c0e0223f7b62c202c1c291dee875f9edf32"
+    },
+    {
+      "id": "page-f9583127-1277-4424-be9d-35430e0aedd6",
+      "status": "PASSED",
+      "blocks": 13,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "67816210fce480e645775f1526f429f074930b90ef50b322928f4de6cbd44a40"
+    },
+    {
+      "id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "status": "PASSED",
+      "blocks": 17,
+      "images": 2,
+      "guarded_images": 0,
+      "structured_sha256": "bcbf541972cfa600fad22d29182cd7f48be9da391739cd5e4530517ac38f6ea1"
+    },
+    {
+      "id": "page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474",
+      "status": "PASSED",
+      "blocks": 10,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "241da93a6abab1456cfbf7d80e3068c929c2889200b7969d8166cb3f0c0fdc71"
+    },
+    {
+      "id": "yanbaopptmerge_yanbaoPPT_1695",
+      "status": "PASSED",
+      "blocks": 2,
+      "images": 0,
+      "guarded_images": 0,
+      "structured_sha256": "009ea07420dbe3a147f144e0334fa62e0962d8a844253cbbbd6107e1e96d97f5"
+    },
+    {
+      "id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "status": "PASSED",
+      "blocks": 8,
+      "images": 2,
+      "guarded_images": 0,
+      "structured_sha256": "a573bccb38191fc641e3f4128cc6a8ba3e477604cf91484e5fb56a84d43ba521"
+    },
+    {
+      "id": "yanbaor2_yanbaoPPT_916",
+      "status": "PASSED",
+      "blocks": 4,
+      "images": 1,
+      "guarded_images": 0,
+      "structured_sha256": "dc41637bdda14d6c831c0998e8e1ec421288fed3e961d1b2f4d86498d9c1bcd5"
+    }
+  ],
+  "promotion_eligible": false,
+  "holdout_round1_rescored": false,
+  "claim_boundary": "Development-only protocol replay over previously generated MinerU artifacts. No Gold or holdout content is loaded, no inference is rerun, and protocol validity does not establish semantic correctness or change any sealed score."
+}

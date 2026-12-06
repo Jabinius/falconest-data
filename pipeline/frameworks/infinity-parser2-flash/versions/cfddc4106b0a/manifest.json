@@ -1,0 +1,59 @@
+{
+    "framework":  "infinity-parser2-flash",
+    "version":  "cfddc4106b0a",
+    "status":  "candidate",
+    "runtime":  {
+                    "kind":  "windows-transformers-overlay",
+                    "base_python":  "MinerU/.venv/Scripts/python.exe",
+                    "overlay":  "pipeline/frameworks/infinity-parser2-flash/overlay",
+                    "requirements_lock":  "pipeline/frameworks/infinity-parser2-flash/requirements-lock.txt",
+                    "python":  "3.12.13",
+                    "cuda":  "12.8",
+                    "torch":  "2.8.0+cu128",
+                    "transformers":  "5.14.1"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA",
+                     "validation_target":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validation_vram_mib":  16376
+                 },
+    "model":  {
+                  "name":  "infly/Infinity-Parser2-Flash",
+                  "revision":  "cfddc4106b0abc4706f05575a164f7dd35d09c46",
+                  "path":  "pipeline/models/infinity-parser2-flash",
+                  "expected_weight_bytes":  4426558832,
+                  "expected_weight_sha256":  "761cb9295e05047bc8628effd7381023458f193955b804098dd332c464f26150",
+                  "integrity_manifest":  "pipeline/models/infinity-parser2-flash/download-manifest.json"
+              },
+    "upstream":  {
+                     "repository":  "https://github.com/infly-ai/INF-MLLM",
+                     "commit":  "06e7a8b880379c5087fbc311048161007a832806",
+                     "path":  "pipeline/frameworks/infinity-parser2-flash/runtime/upstream/Infinity-Parser2"
+                 },
+    "modes":  [
+                  "transformers-doc2json-fp16",
+                  "transformers-doc2md-fp16"
+              ],
+    "default_mode":  "transformers-doc2json-fp16",
+    "experimental_evidence":  {
+                                  "picture_regions_fixed5":  "benchmarks/reports/infinity-parser2-flash-picture-regions-fixed5-20260804.json",
+                                  "picture_regions_visual_diagnostic":  "benchmarks/reports/infinity-parser2-flash-picture-regions-fixed5-qualitative-audit-20260804.json",
+                                  "picture_region_profile_decision":  "rejected",
+                                  "score_eligible":  false,
+                                  "promoted_by_experiment":  false,
+                                  "note":  "The official doc2json prompt emitted a figure with empty text for all five crops; this does not revoke its separate whole-page candidate evidence."
+                              },
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg"
+               ],
+    "outputs":  [
+                    "structured-json",
+                    "markdown",
+                    "raw"
+                ],
+    "offline":  true,
+    "promotion_gate":  "Do not add to the stable registry until the full 14-page development run completes with zero missing outputs and the frozen holdout remains locked."
+}

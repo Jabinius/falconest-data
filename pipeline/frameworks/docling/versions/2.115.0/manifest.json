@@ -1,0 +1,52 @@
+{
+    "framework":  "docling",
+    "version":  "2.115.0",
+    "status":  "candidate",
+    "runtime":  {
+                    "kind":  "windows-venv",
+                    "path":  "pipeline/frameworks/docling/versions/2.115.0/.venv",
+                    "python":  "3.12.13",
+                    "cuda":  "12.8",
+                    "torch":  "2.8.0+cu128",
+                    "observed_driver":  "591.86"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA",
+                     "validated_gpu":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validated_vram_mib":  16376
+                 },
+    "models":  [
+                   {
+                       "name":  "docling-core-models",
+                       "revision":  "layout-heron@8f39ad3; docling-models@fc0f2d4; CodeFormulaV2@ecedbe1; RapidOCR bundled",
+                       "path":  "pipeline/models/docling/2.115.0"
+                   }
+               ],
+    "model_integrity":  {
+                            "path":  "pipeline/frameworks/docling/versions/2.115.0/model-integrity.json",
+                            "sha256":  "cb53b04109f190f209faa7b7cdb2addd9379aafdb93d5a8e10b17b5a3d395e8a"
+                        },
+    "modes":  [
+                  "standard-accurate",
+                  "standard-fast",
+                  "standard-accurate-cpu",
+                  "standard-fast-cpu",
+                  "standard-accurate-cuda",
+                  "standard-fast-cuda"
+              ],
+    "default_mode":  "standard-accurate",
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg",
+                   "tiff"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw"
+                ],
+    "offline":  true
+}

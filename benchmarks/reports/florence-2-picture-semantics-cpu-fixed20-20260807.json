@@ -1,0 +1,1361 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_AWAITING_HUMAN_GOLD",
+  "experiment": "florence-2-picture-semantics-fixed20",
+  "created_at": "2026-08-06T23:52:31.361562+00:00",
+  "score_eligible": false,
+  "promoted": false,
+  "holdout": false,
+  "claim_boundary": "Exploratory runtime/output evidence only. This report is not an accuracy score, does not prove image-semantic quality, and cannot promote a routing policy before two-reviewer Gold consensus.",
+  "selection_leakage_guard": "Only id, page_id, image path/hash, and attributes are loaded; reference_candidate and reviewer drafts are excluded.",
+  "gold_dependency": {
+    "manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-candidates-20-20260804.json",
+    "human_verified": false,
+    "required_independent_reviewers": 2
+  },
+  "model": {
+    "repository": "microsoft/Florence-2-large-ft",
+    "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "weights": "model.safetensors",
+    "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+    "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+    "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+    "trust_remote_code": true,
+    "attn_implementation": "eager",
+    "dtype": "float32"
+  },
+  "generation": {
+    "tasks": [
+      "<MORE_DETAILED_CAPTION>",
+      "<OCR>",
+      "<DENSE_REGION_CAPTION>"
+    ],
+    "max_new_tokens": 256,
+    "num_beams": 1,
+    "do_sample": false
+  },
+  "input_count": 20,
+  "inputs": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-PPT_linear-algebra-primer_page_007-2-2757a8205a782a98.jpg",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-color_textbook_-1-1-_page_067-6-8da674d069766016.jpg",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_with_img",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185-1",
+      "page_id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520-6636d364f309f2b1.jpg",
+      "image_sha256": "957f82d20e01ab146c9e500d1e2f5880427c033f873b883fc7dbb3039d45c1f5",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_omission_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_42351289.pdf_1-30",
+      "page_id": "jiaocaineedrop_42351289.pdf_1",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-jiaocaineedrop_42351289.pdf_1-30-6b21215823d03921.jpg",
+      "image_sha256": "21b3c4f10bc54dc52bc1656ea172a7d366cd0cb5e4eb977dc46b4024c6f63cf2",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2124-21",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-jiaocaineedrop_jiaocai_needrop_en_2124-21-34454432ecaea675.jpg",
+      "image_sha256": "346cd88a2f880e2af9b5a2dbc2a971799c6b35da525674c041c21aba5a219344",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2360-28",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-jiaocaineedrop_jiaocai_needrop_en_2360-28-816cb652c6be0e87.jpg",
+      "image_sha256": "8239a3c1f78d2eeaaed4b047966d97041080f20d075784244fbd6b7fa1ff3ca6",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_3713-8",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-jiaocaineedrop_jiaocai_needrop_en_3713-8-5ceb024bc25ccfd9.jpg",
+      "image_sha256": "596530fa710754198289ac271373ea5496a2c96be115b1f39e5a0d26be694cff",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "watermark"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-magazine_TheEconomist.2024.03.02_page_028-11-3884c3f7d4e50a0a.jpg",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.09_page_029-11",
+      "page_id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-magazine_TheEconomist.2024.03.09_page_029-11-97e84d88328dd292.jpg",
+      "image_sha256": "c0b19d33a83ca971b75f130937050725ea49c3566427719488fc992041086456",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-newspaper_Chicago-Tribune_0801-magazinesclubnew_pa-ec4f196dbd4e0b3a.jpg",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-notes_9e951846094758afac08c620144e3a76_9-14",
+      "page_id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-notes_9e951846094758afac08c620144e3a76_9-14-c17c0f467253e7ec.jpg",
+      "image_sha256": "b95ad65ee53c5f1869a1d5ddabd834249bdd8ba1bbcaab48177a6cee06031848",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9",
+      "page_id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9-98e46647b658edb9.jpg",
+      "image_sha256": "2e12b4aaf3a7a370549abcf2755df31c71ecc73e218452993825d663d6ef4f7b",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8",
+      "page_id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8-e36592cbb468a4f2.jpg",
+      "image_sha256": "1ba42a02f0beaab129851d3e356a75ca86d347717d73bc2111549f6cdf64a55c",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "other",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6-26bc8b376dbf8cbf.jpg",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4",
+      "page_id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4-a231adb7b933c75c.jpg",
+      "image_sha256": "feac6e6d940aa23a57dadae7f105167eb78175ddc66a5c984215d12f19d49381",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      }
+    },
+    {
+      "id": "image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936j645",
+      "page_id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936-0102be7a2baf0765.jpg",
+      "image_sha256": "4f5ba8de808f67b7b47bd81c86bee2cc43c92fae31c2e7196fb4ad304a8435c1",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      }
+    },
+    {
+      "id": "image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_12",
+      "page_id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_1-d3ed09f7aa8baaea.jpg",
+      "image_sha256": "b98aafce725f9be91c3d4fcff315d3935e0f1d20727cc6ab8d2d57f84430e58e",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-7",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f44-edc0a27d2cecc4c2.jpg",
+      "image_sha256": "fe5952edfa5fcc08c12ad9f1a983e71372675fcebd6e780a4160a4295c344ac2",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-yanbaor2_yanbaoPPT_916-7",
+      "page_id": "yanbaor2_yanbaoPPT_916",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-yanbaor2_yanbaoPPT_916-7-599c0bd34a45bdf7.jpg",
+      "image_sha256": "9bed459f188b893e9a1c7d30ac5ecbe090e9e1ab9843a71cb1323b7718528567",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-6",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\image-semantics-assets-20-20260804-v2\\image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f44-d9e0279dc6ace7c6.jpg",
+      "image_sha256": "b9ca60d4e2a0ba6e008616e74ddf379cf694b344ed1d91bd30f93391110e1a72",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      }
+    }
+  ],
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "requested_device": "cpu",
+    "cpu_threads": 4,
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "timm": "0.9.16",
+    "device": "cpu",
+    "model_load_seconds": 1.381857,
+    "model_gpu_allocated_mib": 0.0,
+    "experiment_seconds": 611.797307,
+    "task_count": 60,
+    "seconds_per_100_images": 3058.986535
+  },
+  "results": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "image_size": [
+        903,
+        644
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 10.995038,
+          "generated_tokens": 60,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A diagram of a triangle is shown. The x is at the top of the triangle and the y is at a point. There are two points pointing towards the x and the point towards the right. There is a line going through the x at the bottom of the x.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A diagram of a triangle is shown. The x is at the top of the triangle and the y is at a point. There are two points pointing towards the x and the point towards the right. There is a line going through the x at the bottom of the x."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 7.948677,
+          "generated_tokens": 11,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s>X2XxTaaX1</s>",
+          "parsed": {
+            "<OCR>": "X2XxTaaX1"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.023331,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "image_size": [
+        525,
+        230
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.840249,
+          "generated_tokens": 79,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>Four square boxes are outlined with dotted lines. Each box has the letter M inside of it. The first box has a letter M in red. The second box has an M inside it. There is a line going through the middle of the boxes. The lines going through both the boxes are dotted. The last box has N inside it and the last box is empty.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "Four square boxes are outlined with dotted lines. Each box has the letter M inside of it. The first box has a letter M in red. The second box has an M inside it. There is a line going through the middle of the boxes. The lines going through both the boxes are dotted. The last box has N inside it and the last box is empty."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 7.697912,
+          "generated_tokens": 7,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>Mm</s>",
+          "parsed": {
+            "<OCR>": "Mm"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.73169,
+          "generated_tokens": 6,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>n</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185-1",
+      "page_id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image_sha256": "957f82d20e01ab146c9e500d1e2f5880427c033f873b883fc7dbb3039d45c1f5",
+      "image_size": [
+        505,
+        456
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.12335,
+          "generated_tokens": 64,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A pie chart is shown that shows the percentage of people who have been consumed in Chinese. The pie chart has different colors and the majority of the pie chart shows that the majority are orange, blue, green, pink, and light blue. There are also chinese characters on the pie charts.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A pie chart is shown that shows the percentage of people who have been consumed in Chinese. The pie chart has different colors and the majority of the pie chart shows that the majority are orange, blue, green, pink, and light blue. There are also chinese characters on the pie charts."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 12.430012,
+          "generated_tokens": 87,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>质贴贵货,7.5%高高山,23.9%长長,6.2%政高,展镶,28.9%.17.1%限镰,11.1%.安镜,5.3%</s>",
+          "parsed": {
+            "<OCR>": "质贴贵货,7.5%高高山,23.9%长長,6.2%政高,展镶,28.9%.17.1%限镰,11.1%.安镜,5.3%"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.051876,
+          "generated_tokens": 14,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>pie chart with Chinese characters<loc_185><loc_44><loc_959><loc_903></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  93.67749786376953,
+                  20.29199981689453,
+                  484.5474853515625,
+                  411.9960021972656
+                ]
+              ],
+              "labels": [
+                "pie chart with Chinese characters"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_42351289.pdf_1-30",
+      "page_id": "jiaocaineedrop_42351289.pdf_1",
+      "image_sha256": "21b3c4f10bc54dc52bc1656ea172a7d366cd0cb5e4eb977dc46b4024c6f63cf2",
+      "image_size": [
+        348,
+        342
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.594378,
+          "generated_tokens": 78,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A is a diagram of an eight sided circle.  The eight sides of the circle are represented by a triangle.  A3 - A4 is the only point at the top of the diagram.  B is the first point at a point at an angle.  P is the third point at another point.  F is the fourth point at first angle.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A is a diagram of an eight sided circle.  The eight sides of the circle are represented by a triangle.  A3 - A4 is the only point at the top of the diagram.  B is the first point at a point at an angle.  P is the third point at another point.  F is the fourth point at first angle."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 8.908721,
+          "generated_tokens": 27,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>yBP (A)B-A3-C-F-A1D(A2)E</s>",
+          "parsed": {
+            "<OCR>": "yBP (A)B-A3-C-F-A1D(A2)E"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.829135,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2124-21",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image_sha256": "346cd88a2f880e2af9b5a2dbc2a971799c6b35da525674c041c21aba5a219344",
+      "image_size": [
+        327,
+        276
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 9.836793,
+          "generated_tokens": 43,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A picture of a cow is outlined in black. The cow is drawn in a square. There are several lines going around the cow. There is writing above the cow in a line. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A picture of a cow is outlined in black. The cow is drawn in a square. There are several lines going around the cow. There is writing above the cow in a line. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 8.176726,
+          "generated_tokens": 12,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>全全三日</s>",
+          "parsed": {
+            "<OCR>": "全全三日"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.100939,
+          "generated_tokens": 12,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>cow line drawing<loc_296><loc_439><loc_725><loc_771></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  96.95549774169922,
+                  121.30199432373047,
+                  237.23849487304688,
+                  212.93399047851562
+                ]
+              ],
+              "labels": [
+                "cow line drawing"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2360-28",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image_sha256": "8239a3c1f78d2eeaaed4b047966d97041080f20d075784244fbd6b7fa1ff3ca6",
+      "image_size": [
+        430,
+        104
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 12.107518,
+          "generated_tokens": 83,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A picture of a washer and dryer is shown. There are three pictures of the washer on the left side. The washer is on the right side. There is a fridge on the middle. The fridge is on on the bottom right. There washer has a door on the front. There's a circle on the door. There were two pictures on the side. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A picture of a washer and dryer is shown. There are three pictures of the washer on the left side. The washer is on the right side. There is a fridge on the middle. The fridge is on on the bottom right. There washer has a door on the front. There's a circle on the door. There were two pictures on the side. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 9.356238,
+          "generated_tokens": 39,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>美体 2300元羊体 4300入羅体 2000元收体 500元</s>",
+          "parsed": {
+            "<OCR>": "美体 2300元羊体 4300入羅体 2000元收体 500元"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.01749,
+          "generated_tokens": 11,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>washing machine<loc_26><loc_157><loc_171><loc_904></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  11.395000457763672,
+                  16.380001068115234,
+                  73.74500274658203,
+                  94.06800079345703
+                ]
+              ],
+              "labels": [
+                "washing machine"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_3713-8",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image_sha256": "596530fa710754198289ac271373ea5496a2c96be115b1f39e5a0d26be694cff",
+      "image_size": [
+        447,
+        236
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 9.580572,
+          "generated_tokens": 41,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>There are lines on a white background. The lines are crossed out in a diagonal direction. There are black characters on the image. The characters are written in a chinese language.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "There are lines on a white background. The lines are crossed out in a diagonal direction. There are black characters on the image. The characters are written in a chinese language."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 12.196292,
+          "generated_tokens": 84,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>自安限分款次欧际附陆陙陈院除降陀陭险陕陹陶陸陒陼陮陳陥</s>",
+          "parsed": {
+            "<OCR>": "自安限分款次欧际附陆陙陈院除降陀陭险陕陹陶陸陒陼陮陳陥"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.764515,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "image_size": [
+        1307,
+        965
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.458081,
+          "generated_tokens": 75,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A graph shows the relationship between countries such as China, Brazil, India, Mexico, Argentina, and the country of origin. The x-axis represents the years from 1990 to 2000. The y-axis indicates the forecast. The line representing the country's forecast is represented by a dotted line. The lines represent the country that is in the country.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A graph shows the relationship between countries such as China, Brazil, India, Mexico, Argentina, and the country of origin. The x-axis represents the years from 1990 to 2000. The y-axis indicates the forecast. The line representing the country's forecast is represented by a dotted line. The lines represent the country that is in the country."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 9.400553,
+          "generated_tokens": 39,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>1China5Brazil10India15Mexico2025Argentina3019902000102230tSources: IMF, S&P Global* terms |Forecast</s>",
+          "parsed": {
+            "<OCR>": "1China5Brazil10India15Mexico2025Argentina3019902000102230tSources: IMF, S&P Global* terms |Forecast"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.829986,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.09_page_029-11",
+      "page_id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image_sha256": "c0b19d33a83ca971b75f130937050725ea49c3566427719488fc992041086456",
+      "image_size": [
+        1316,
+        2026
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 13.561957,
+          "generated_tokens": 112,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A list of countries that have paid to various countries.  The list is titled \"Bribes paid to:Libya\" and has a bar graph at the bottom of the list.  There are three bars in the list, each representing a different country.  Each bar represents a different number of countries. The first bar is red, the second bar is blue, the third bar is green, and the fourth bar is orange.    The bar graph shows that the country has the highest gross profits from bribes.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A list of countries that have paid to various countries.  The list is titled \"Bribes paid to:Libya\" and has a bar graph at the bottom of the list.  There are three bars in the list, each representing a different country.  Each bar represents a different number of countries. The first bar is red, the second bar is blue, the third bar is green, and the fourth bar is orange.    The bar graph shows that the country has the highest gross profits from bribes."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 17.586186,
+          "generated_tokens": 180,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>Bribes paid, $mGross profits from brushes, $mtotal fine, $mnOdebrecht 2001-167883,3362,600Bribespaid to:Angola, Argentina, Brazil, Colombia,Dominican Republic, Ecuador, Ecuador; Guatemala, Mexico,Mozambique, Panama, Peru, VenezuelaFines paid to: Brazil, Switzerland, United StatesSiemens 1996-20071,4001,1001,600Brides paid to; Argentina, Bangladesh, China, Iraq,Israel, Mexico; Nigeria, Russia, Venezuela, VietnamFinespaid to; Germany, United statesSociete Générale and Legg Mason 2004-11915238601Bribes Paid to: LibyaFines pay to: France, United STATESSource: \"The ways of corruption in infrastructure: lessons</s>",
+          "parsed": {
+            "<OCR>": "Bribes paid, $mGross profits from brushes, $mtotal fine, $mnOdebrecht 2001-167883,3362,600Bribespaid to:Angola, Argentina, Brazil, Colombia,Dominican Republic, Ecuador, Ecuador; Guatemala, Mexico,Mozambique, Panama, Peru, VenezuelaFines paid to: Brazil, Switzerland, United StatesSiemens 1996-20071,4001,1001,600Brides paid to; Argentina, Bangladesh, China, Iraq,Israel, Mexico; Nigeria, Russia, Venezuela, VietnamFinespaid to; Germany, United statesSociete Générale and Legg Mason 2004-11915238601Bribes Paid to: LibyaFines pay to: France, United STATESSource: \"The ways of corruption in infrastructure: lessons"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.341761,
+          "generated_tokens": 17,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>bribes paid to:Libya<loc_0><loc_0><loc_998><loc_998></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  0.6579999923706055,
+                  1.0130000114440918,
+                  1314.0260009765625,
+                  2022.9610595703125
+                ]
+              ],
+              "labels": [
+                "bribes paid to:Libya"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "image_size": [
+        1199,
+        1796
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 9.598833,
+          "generated_tokens": 42,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>Two men are playing basketball. One of the men is wearing a white and red jersey. The basketball is in the basket. There are people sitting in the stands watching the game. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "Two men are playing basketball. One of the men is wearing a white and red jersey. The basketball is in the basket. There are people sitting in the stands watching the game. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 9.344839,
+          "generated_tokens": 38,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>ULLS0ULTRABulls guard Colby White ducks the ball over Spurs center Victor Wemhamhamain during the final minute of the game.</s>",
+          "parsed": {
+            "<OCR>": "ULLS0ULTRABulls guard Colby White ducks the ball over Spurs center Victor Wemhamhamain during the final minute of the game."
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 9.142457,
+          "generated_tokens": 31,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>Derrick Rose Chicago Bulls basketball game<loc_221><loc_173><loc_981><loc_991>basketball<loc_18><loc_178><loc_181><loc_305>human face<loc_514><loc_315><loc_648><loc_411><loc_287><loc_502><loc_410><loc_545></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  265.5784912109375,
+                  311.6059875488281,
+                  1176.8184814453125,
+                  1780.7340087890625
+                ],
+                [
+                  22.181499481201172,
+                  320.58599853515625,
+                  217.61849975585938,
+                  548.677978515625
+                ],
+                [
+                  616.885498046875,
+                  566.6380004882812,
+                  777.551513671875,
+                  739.0540161132812
+                ],
+                [
+                  344.7124938964844,
+                  902.489990234375,
+                  492.18951416015625,
+                  979.718017578125
+                ]
+              ],
+              "labels": [
+                "Derrick Rose Chicago Bulls basketball game",
+                "basketball",
+                "human face",
+                "human face"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-notes_9e951846094758afac08c620144e3a76_9-14",
+      "page_id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image_sha256": "b95ad65ee53c5f1869a1d5ddabd834249bdd8ba1bbcaab48177a6cee06031848",
+      "image_size": [
+        634,
+        601
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 12.263288,
+          "generated_tokens": 89,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A triangle is drawn on a piece of lined paper.  There are Chinese writing on the paper. A is written at the top of the paper in black.  A is the letter A.  The other letters are written in black as well.  D is written in the middle of the triangle.  E is written on the right side of the triangles.  B is written as well as C.  </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A triangle is drawn on a piece of lined paper.  There are Chinese writing on the paper. A is written at the top of the paper in black.  A is the letter A.  The other letters are written in black as well.  D is written in the middle of the triangle.  E is written on the right side of the triangles.  B is written as well as C.  "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 9.815745,
+          "generated_tokens": 45,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A金北(13),面色青艺福禁禦禮禋D1E12C</s>",
+          "parsed": {
+            "<OCR>": "A金北(13),面色青艺福禁禦禮禋D1E12C"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.398295,
+          "generated_tokens": 11,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>whiteboard<loc_0><loc_0><loc_998><loc_998></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  0.31700000166893005,
+                  0.3005000054836273,
+                  633.0490112304688,
+                  600.0985107421875
+                ]
+              ],
+              "labels": [
+                "whiteboard"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9",
+      "page_id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image_sha256": "2e12b4aaf3a7a370549abcf2755df31c71ecc73e218452993825d663d6ef4f7b",
+      "image_size": [
+        160,
+        206
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 10.830969,
+          "generated_tokens": 63,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A black and white drawing of a girl is shown. She has a bow tie around her neck and two bows on her head. Her hair is short and straight. She is standing with one hand on her hip and the other holding a cane. There are Chinese characters written around the drawing.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A black and white drawing of a girl is shown. She has a bow tie around her neck and two bows on her head. Her hair is short and straight. She is standing with one hand on her hip and the other holding a cane. There are Chinese characters written around the drawing."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 11.399725,
+          "generated_tokens": 71,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>每比毛毯母毎毒毫毮毭毂毀毅毁毐毆毾毉毑毕毈毌</s>",
+          "parsed": {
+            "<OCR>": "每比毛毯母毎毒毫毮毭毂毀毅毁毐毆毾毉毑毕毈毌"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.98118,
+          "generated_tokens": 29,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>girl with bowtie and bowtie diagram<loc_218><loc_52><loc_708><loc_961>human head<loc_287><loc_56><loc_649><loc_316>human face<loc_322><loc_185><loc_551><loc_310></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  34.959999084472656,
+                  10.8149995803833,
+                  113.36000061035156,
+                  198.06900024414062
+                ],
+                [
+                  46.0,
+                  11.638999938964844,
+                  103.91999816894531,
+                  65.1989974975586
+                ],
+                [
+                  51.599998474121094,
+                  38.2130012512207,
+                  88.23999786376953,
+                  63.9630012512207
+                ]
+              ],
+              "labels": [
+                "girl with bowtie and bowtie diagram",
+                "human head",
+                "human face"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8",
+      "page_id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image_sha256": "1ba42a02f0beaab129851d3e356a75ca86d347717d73bc2111549f6cdf64a55c",
+      "image_size": [
+        1547,
+        720
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 10.226424,
+          "generated_tokens": 51,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A machine is shown that is cut into various parts. The machine is green and black in color. There is a green logo on the left side that says FSIP. The words coverle a inspection. The background is white.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A machine is shown that is cut into various parts. The machine is green and black in color. There is a green logo on the left side that says FSIP. The words coverle a inspection. The background is white."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 8.850287,
+          "generated_tokens": 29,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>coverle a inspection.nlFSIP1NETZSCHNETZSCHSIPFULL SERVICEIN PLACE</s>",
+          "parsed": {
+            "<OCR>": "coverle a inspection.nlFSIP1NETZSCHNETZSCHSIPFULL SERVICEIN PLACE"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.945727,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "image_size": [
+        445,
+        197
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.598432,
+          "generated_tokens": 72,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>The image is a graphic design. It has six squares. Each square has a different symbol on it. The first square has an Asian character on it, the second square has Asian characters on it and the third square has another Asian character. The background is light blue. The squares are square. The lines on the squares are orange.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "The image is a graphic design. It has six squares. Each square has a different symbol on it. The first square has an Asian character on it, the second square has Asian characters on it and the third square has another Asian character. The background is light blue. The squares are square. The lines on the squares are orange."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 8.579251,
+          "generated_tokens": 23,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>中国福禁禦禖禧</s>",
+          "parsed": {
+            "<OCR>": "中国福禁禦禖禧"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.864457,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4",
+      "page_id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image_sha256": "feac6e6d940aa23a57dadae7f105167eb78175ddc66a5c984215d12f19d49381",
+      "image_size": [
+        784,
+        719
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 10.637518,
+          "generated_tokens": 59,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A diagram is showing the relationship between the number \"G1\" and \"G2\" in relation to the number of the given numbers.  The diagram also shows the relationship of the number and the number as \"x\" and the relationship as \"g1\". </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A diagram is showing the relationship between the number \"G1\" and \"G2\" in relation to the number of the given numbers.  The diagram also shows the relationship of the number and the number as \"x\" and the relationship as \"g1\". "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 18.427323,
+          "generated_tokens": 196,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>G1 XGo G1mG1m> G1(t,idG1)(t,IDG1)2(t.idG)2=(t ,idG11idG0 XGo MIdG1idG2 Go XGoG1 G1 XGO G1idGo XGoM Go Go G1G1G0X GoidGiaXGoidG12aXGoIDG2aX GoIDG12A XGo GI XGoGIidA XGO MIDA X Go G11aXGOidG21aX GO idG12iXGO idG1iXGo idG2idVG1 xGo G11 XGo Gi1idVg1 XG1XGo G12vG1xGo idg1BVG12vVG11 XGO g1> VG1>VG1</s>",
+          "parsed": {
+            "<OCR>": "G1 XGo G1mG1m> G1(t,idG1)(t,IDG1)2(t.idG)2=(t ,idG11idG0 XGo MIdG1idG2 Go XGoG1 G1 XGO G1idGo XGoM Go Go G1G1G0X GoidGiaXGoidG12aXGoIDG2aX GoIDG12A XGo GI XGoGIidA XGO MIDA X Go G11aXGOidG21aX GO idG12iXGO idG1iXGo idG2idVG1 xGo G11 XGo Gi1idVg1 XG1XGo G12vG1xGo idg1BVG12vVG11 XGO g1> VG1>VG1"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.949149,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936j645",
+      "page_id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image_sha256": "4f5ba8de808f67b7b47bd81c86bee2cc43c92fae31c2e7196fb4ad304a8435c1",
+      "image_size": [
+        115,
+        115
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 9.490659,
+          "generated_tokens": 33,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A square is outlined in orange. Inside the square is a person standing on top of a three tiered box. The background is white.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A square is outlined in orange. Inside the square is a person standing on top of a three tiered box. The background is white."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 7.718913,
+          "generated_tokens": 6,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>O</s>",
+          "parsed": {
+            "<OCR>": "O"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.116355,
+          "generated_tokens": 14,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>person standing at podium icon<loc_170><loc_210><loc_836><loc_870></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  19.607500076293945,
+                  24.207500457763672,
+                  96.19750213623047,
+                  100.10749816894531
+                ]
+              ],
+              "labels": [
+                "person standing at podium icon"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_12",
+      "page_id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image_sha256": "b98aafce725f9be91c3d4fcff315d3935e0f1d20727cc6ab8d2d57f84430e58e",
+      "image_size": [
+        388,
+        306
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 10.768367,
+          "generated_tokens": 62,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A is a diagram of a triangle with a point at the end of it.  The angle of the triangle is called a right angle.  There are two points on the right side of the x and the y side of it, which are perpendicular to the point at an angle.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A is a diagram of a triangle with a point at the end of it.  The angle of the triangle is called a right angle.  There are two points on the right side of the x and the y side of it, which are perpendicular to the point at an angle."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 7.953007,
+          "generated_tokens": 10,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>yypP0x</s>",
+          "parsed": {
+            "<OCR>": "yypP0x"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 8.054721,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-7",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_sha256": "fe5952edfa5fcc08c12ad9f1a983e71372675fcebd6e780a4160a4295c344ac2",
+      "image_size": [
+        1234,
+        822
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 12.035218,
+          "generated_tokens": 83,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A chart is in a foreign language. The chart has three bars. The first bar is blue and the other three bars are green. The blue bar is for 20% and the green bar is 21%. The green bar has 5% and 4% and 7% on it. The white bar has 1% and 1% on the bottom. The background of the chart is white.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A chart is in a foreign language. The chart has three bars. The first bar is blue and the other three bars are green. The blue bar is for 20% and the green bar is 21%. The green bar has 5% and 4% and 7% on it. The white bar has 1% and 1% on the bottom. The background of the chart is white."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 21.864139,
+          "generated_tokens": 257,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>自家中国放政支收造改攻攴攼攰收支造中图活派指攽按攸攝攭攙攥攮攨攜攔攦攩攬攐攪攑攲攇持攤攗攂攛攣攱攷攍攀攳�ging攢攉挂洋攟攋挑洗洁挀洲洴洑挅攁洇洢挐津洛洹洿洅洂挌攅挍洀挃攡攏攌洍挈�</s>",
+          "parsed": {
+            "<OCR>": "自家中国放政支收造改攻攴攼攰收支造中图活派指攽按攸攝攭攙攥攮攨攜攔攦攩攬攐攪攑攲攇持攤攗攂攛攣攱攷攍攀攳�ging攢攉挂洋攟攋挑洗洁挀洲洴洑挅攁洇洢挐津洛洹洿洅洂挌攅挍洀挃攡攏攌洍挈�"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.761626,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_yanbaoPPT_916-7",
+      "page_id": "yanbaor2_yanbaoPPT_916",
+      "image_sha256": "9bed459f188b893e9a1c7d30ac5ecbe090e9e1ab9843a71cb1323b7718528567",
+      "image_size": [
+        1305,
+        879
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 9.142418,
+          "generated_tokens": 32,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s>A large waterfall is coming down a hill. There is water under the waterfall. There are large mountains behind the waterfall with trees on them. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A large waterfall is coming down a hill. There is water under the waterfall. There are large mountains behind the waterfall with trees on them. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 7.810515,
+          "generated_tokens": 6,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>C</s>",
+          "parsed": {
+            "<OCR>": "C"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.794109,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-6",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_sha256": "b9ca60d4e2a0ba6e008616e74ddf379cf694b344ed1d91bd30f93391110e1a72",
+      "image_size": [
+        1229,
+        820
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 11.81946,
+          "generated_tokens": 80,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>A chart is in a foreign language. The chart has five bars. The first bar is blue and the other three bars are green. The bars are divided into four sections. Each section has a different color. The blue section has the number of percentage. The green section has 31% and 28% and 25% on it. The other three sections have the same color.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A chart is in a foreign language. The chart has five bars. The first bar is blue and the other three bars are green. The bars are divided into four sections. Each section has a different color. The blue section has the number of percentage. The green section has 31% and 28% and 25% on it. The other three sections have the same color."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 22.028054,
+          "generated_tokens": 257,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>款安中次欧欢欬欦欩欣欹欖欇權中活欥欜欨欉欞欛欏70%60%欲欔欒欕欸欘欙欑欚欂欠欱欆欗欴欫欻油沙河欟欽欯欌欝欭欓欪欵欿欁欮欎欅欍欐欰欺欀欃欳沲沿治派�</poly>37%50%洲洋欼欋沭沢没沉沖沒沾沥沫沬</s>",
+          "parsed": {
+            "<OCR>": "款安中次欧欢欬欦欩欣欹欖欇權中活欥欜欨欉欞欛欏70%60%欲欔欒欕欸欘欙欑欚欂欠欱欆欗欴欫欻油沙河欟欽欯欌欝欭欓欪欵欿欁欮欎欅欍欐欰欺欀欃欳沲沿治派�</poly>37%50%洲洋欼欋沭沢没沉沖沒沾沥沫沬"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 7.915894,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 0.0,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "output_health": {
+    "task_outputs": 60,
+    "nonempty_raw_outputs": 60,
+    "unicode_replacement_characters": 3,
+    "dense_region_items": 20,
+    "dense_region_nonempty_items": 8,
+    "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+  }
+}

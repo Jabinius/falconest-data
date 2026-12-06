@@ -1,0 +1,77 @@
+{
+  "schema_version": "falconest-linux-native-actual100-1.0",
+  "status": "COMPLETED_NEEDS_REVIEW",
+  "created_at": "2026-08-04T13:08:32.718320+00:00",
+  "execution": {
+    "platform": "linux-x86_64-container",
+    "network_mode": "none",
+    "workspace_mount": "read-only",
+    "image_digest": "sha256:a9f6b4b08fc4b448c6415aff65156aa950908d39600f0f90e3a33ae66523f0de",
+    "source_run": ".work/linux-native100-20260804/linux-native-pdf-object-100p-rerun1-20260804",
+    "source_sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "adapter_seconds": 15.224593257000379,
+    "end_to_end_seconds": 30.00675,
+    "hard_budget_seconds": 1800,
+    "within_1800_seconds": true,
+    "central_archive": {
+      "status": "SKIPPED_UNWRITABLE_DEFAULT",
+      "path": "/workspace/validation/reports/linux-native-pdf-object-100p-rerun1-20260804/source",
+      "required_for_run": false,
+      "error": "OSError: [Errno 30] Read-only file system: '/workspace/validation/reports/linux-native-pdf-object-100p-rerun1-20260804'"
+    }
+  },
+  "coverage": {
+    "source_pages": 100,
+    "represented_pages": 100,
+    "blocks": 100,
+    "facsimile_pages": 100,
+    "formats": [
+      "json",
+      "markdown",
+      "html",
+      "text"
+    ],
+    "replacement_characters": 0
+  },
+  "validation": {
+    "summary": {
+      "pass": 20,
+      "warn": 1,
+      "fail": 1
+    },
+    "semantic_critical": 3,
+    "semantic_warnings": 0,
+    "run_status": "NEEDS_REVIEW",
+    "quality_passed": false
+  },
+  "artifacts": {
+    "document.json": {
+      "bytes": 686755,
+      "sha256": "6c53c8d83ca10bfa203a0db61db3f97f980e9c6a1ac54b7458234723f02a2ce4"
+    },
+    "document.md": {
+      "bytes": 194724,
+      "sha256": "ff89ce8ad8c43b1cff4d17c1160642cd104e4133ff808f1484a63c7bab77ea1d"
+    },
+    "document.html": {
+      "bytes": 47994352,
+      "sha256": "96df201529be090dc4b997a857c24c254a4920dc4ac0a47e966283a0cc56ee7e"
+    },
+    "document.txt": {
+      "bytes": 191837,
+      "sha256": "797f70abe14312142866257f275cb79d39df380cd61e701cafe5281bfb4f1291"
+    }
+  },
+  "facsimile_manifest_sha256": "22fac973a63ad0820ebffe0d126813bbe04c05631596a0cf4715bfaa0ef6dd22",
+  "preserved_failed_attempt": {
+    "run": ".work/linux-native100-20260804/linux-native-pdf-object-100p-20260804",
+    "status": "FAILED",
+    "error": "OSError: [Errno 30] Read-only file system: '/workspace/validation/reports/linux-native-pdf-object-100p-20260804'"
+  },
+  "promotion": {
+    "promoted": false,
+    "holdout": false,
+    "semantic_accuracy_proved": false
+  },
+  "claim_boundary": "This proves a complete offline Linux execution of the deterministic native-object core on one fixed 100-page development PDF. It completed within budget and preserved all pages and formats, but the Gold-free semantic probe failed; it is not a quality pass, resilient-router parity result, holdout score, or proof of macOS compatibility."
+}

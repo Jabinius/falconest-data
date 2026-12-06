@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "framework": "composite-agent",
+  "version": "1.0.0",
+  "status": "experimental",
+  "modes": ["configured"],
+  "default_mode": "configured",
+  "inputs": ["pdf", "png", "jpg", "jpeg", "tiff"],
+  "outputs": ["document-json", "markdown", "html", "raw"],
+  "offline": true,
+  "stages": [
+    "native-pdf-object",
+    "native-pdf-layout",
+    "resilient-local-pdf"
+  ],
+  "capability_boundary": "Stages are recorded and the primary local adapter is executed; semantic arbitration is not silently promoted.",
+  "promotion_gate": "Require an explicit composition config and unified OmniDocBench evidence before promotion."
+}

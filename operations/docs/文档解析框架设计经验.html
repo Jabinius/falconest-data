@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PDF 文档解析与高保真富文本转换经验（精炼版）</title>
+<style>
+:root{color-scheme:light;--ink:#172033;--muted:#5b667b;--line:#dbe3ef;--paper:#fff;--wash:#f5f8fc;--blue:#2563eb;--green:#059669;--amber:#d97706;--red:#b42318}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#eef5ff,#f8fafc 35%,#effcf7);color:var(--ink);font:15px/1.72 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.shell{max-width:1420px;margin:auto;display:grid;grid-template-columns:260px minmax(0,1fr);gap:26px;padding:22px}.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:#ffffffdf;border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 14px 40px #31517b14}.toc h2{font-size:15px;margin:0 0 10px}.toc a{display:block;color:#526078;text-decoration:none;padding:4px 7px;border-radius:7px}.toc a:hover{background:#e8f0ff;color:#1748a8}.toc .l3{padding-left:18px;font-size:13px}.document{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,54px);box-shadow:0 18px 60px #31517b18}.document>h1{font-size:clamp(29px,4vw,48px);line-height:1.16;margin-top:0;letter-spacing:-.04em}.document h2{margin-top:2.1em;padding-top:.2em;border-top:1px solid var(--line);font-size:24px}.document h3{margin-top:1.6em;font-size:18px;color:#243a64}.document p,.document li{max-width:94ch}.document code{background:#edf2f8;border-radius:5px;padding:.08em .32em}.document pre{overflow:auto;background:#101827;color:#dbeafe;border-radius:12px;padding:14px}.document table{display:block;overflow:auto;border-collapse:collapse;margin:16px 0}.document th,.document td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}.document th{background:#edf4ff}.document blockquote{margin:16px 0;border-left:4px solid var(--blue);background:#eff6ff;padding:9px 16px;color:#334155}.executive{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}.executive article{border:1px solid var(--line);border-radius:14px;padding:14px;background:linear-gradient(150deg,#fff,#f5f9ff)}.executive strong{display:block;font-size:24px;color:#1748a8}.executive span,.executive small{display:block}.executive small{color:var(--muted);font-size:11px;margin-top:4px}.architecture{margin:22px 0;background:#f7faff;border:1px solid var(--line);border-radius:18px;padding:10px}.architecture svg{width:100%;height:auto}.architecture .node{fill:#fff;stroke:#b8c7dc;stroke-width:1.5}.architecture .source{fill:#eef6ff;stroke:#60a5fa}.architecture .good{fill:#ecfdf5;stroke:#34d399}.architecture .warn{fill:#fff7ed;stroke:#fb923c}.architecture .output{fill:#eff6ff;stroke:#3b82f6}.architecture text{font-size:15px;font-weight:700;text-anchor:middle;fill:#172033}.architecture .sub{font-size:11px;font-weight:500;fill:#64748b}.architecture .edge{fill:none;stroke:#64748b;stroke-width:2;marker-end:url(#arrow)}.architecture figcaption{color:var(--muted);font-size:13px;padding:4px 10px 7px}.stamp{display:inline-flex;gap:8px;align-items:center;color:#42526b;background:#edf2f8;border-radius:999px;padding:5px 10px;font-size:12px}.good-note{border-left-color:var(--green);background:#ecfdf5}.warn-note{border-left-color:var(--amber);background:#fff7ed}.bad-note{border-left-color:var(--red);background:#fff1f2}
+@media(max-width:940px){.shell{grid-template-columns:1fr}.toc{position:relative;max-height:none}.executive{grid-template-columns:repeat(2,1fr)}}@media(max-width:600px){.shell{padding:8px}.document{border-radius:14px;padding:18px}.executive{grid-template-columns:1fr}.toc{display:none}}@media print{body{background:#fff}.shell{display:block;padding:0}.toc{display:none}.document{border:0;box-shadow:none;padding:0}.architecture{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="shell">
+<nav class="toc" aria-label="目录">
+<h2>文档目录</h2>
+<a class="l2" href="#结论先行">结论先行</a>
+<a class="l2" href="#目标与边界">1. 目标与边界</a>
+<a class="l2" href="#已验证的正向经验">2. 已验证的正向经验</a>
+<a class="l3" href="#当前能力证据">2.1 当前能力证据</a>
+<a class="l3" href="#推荐主路径">2.2 推荐主路径</a>
+<a class="l3" href="#各类内容的处理原则">2.3 各类内容的处理原则</a>
+<a class="l2" href="#样本与指标">3. 样本与指标</a>
+<a class="l3" href="#样本是否足够">3.1 样本是否足够</a>
+<a class="l3" href="#建议的样本矩阵">3.2 建议的样本矩阵</a>
+<a class="l3" href="#工具能力对比">3.3 工具能力对比</a>
+<a class="l2" href="#失败边界与补救">4. 失败边界与补救</a>
+<a class="l2" href="#目标和方法的反思">5. 目标和方法的反思</a>
+<a class="l2" href="#推荐框架与验收">6. 推荐框架与验收</a>
+<a class="l2" href="#运维与命令规范">7. 运维与命令规范</a>
+<a class="l2" href="#下一阶段计划">8. 下一阶段计划</a>
+<a class="l2" href="#主要证据入口">9. 主要证据入口</a>
+</nav>
+
+<main class="document">
+<h1 id="pdf-文档解析与高保真富文本转换经验精炼版">PDF 文档解析与高保真富文本转换经验（精炼版）</h1>
+<p class="stamp">范围：标准印刷 PDF · 本地运行 · 严格证据 · 可弃权</p>
+
+<section id="结论先行" aria-label="结论先行">
+<div class="executive">
+<article><strong>720/720</strong><span>合成开发 Gold</span><small>17 页、同源、非 holdout；只证明确定性规则在该套件有效</small></article>
+<article><strong>86.754</strong><span>OmniDocBench 开发基线</span><small>MinerU 3.4.4；表格和阅读顺序仍是主要短板</small></article>
+<article><strong>16.1 s/100页</strong><span>原生对象快路径</span><small>400 页压力审计；无语义 Gold，不能当准确率</small></article>
+<article><strong>NOT READY</strong><span>当前发布结论</span><small>最新就绪审计仍有 6 个前置阻塞，不能宣称通用 100%</small></article>
+</div>
+<blockquote class="good-note"><strong>最可靠的方向：</strong>先读 PDF 原生对象层，再按页/区域选择 OCR、公式、表格和图片专家；所有候选保留来源、坐标和冲突；语义富文本与逐页原貌并行输出；无法证明时明确弃权。</blockquote>
+</section>
+
+<figure class="architecture" aria-labelledby="architecture-caption">
+<svg viewBox="0 0 1160 370" role="img" aria-label="本地 PDF 转换框架">
+<defs><linearGradient id="flow" x1="0" x2="1"><stop stop-color="#22c55e"/><stop offset="1" stop-color="#38bdf8"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker></defs>
+<rect x="18" y="30" width="155" height="70" rx="15" class="node source"/><text x="95" y="60">输入审计</text><text x="95" y="82" class="sub">页数 · 字体 · 对象 · 哈希</text>
+<rect x="220" y="30" width="170" height="70" rx="15" class="node"/><text x="305" y="60">页面/区域路由</text><text x="305" y="82" class="sub">原生 · 扫描 · 混合 · 高风险</text>
+<rect x="445" y="8" width="210" height="70" rx="15" class="node good"/><text x="550" y="38">确定性快路径</text><text x="550" y="60" class="sub">文字 · 链接 · 表单 · 样式</text>
+<rect x="445" y="108" width="210" height="70" rx="15" class="node warn"/><text x="550" y="138">局部专家候选</text><text x="550" y="160" class="sub">OCR · 公式 · 表格 · 图片</text>
+<rect x="720" y="55" width="190" height="70" rx="15" class="node"/><text x="815" y="85">候选文档图</text><text x="815" y="107" class="sub">坐标 · 来源 · 置信度 · 冲突</text>
+<rect x="966" y="55" width="176" height="70" rx="15" class="node"/><text x="1054" y="85">验收与弃权</text><text x="1054" y="107" class="sub">Unicode · 结构 · 资源 · Gold</text>
+<rect x="692" y="248" width="210" height="78" rx="17" class="node output"/><text x="797" y="280">可编辑富文本</text><text x="797" y="302" class="sub">HTML · JSON · Markdown · DOCX</text>
+<rect x="932" y="248" width="210" height="78" rx="17" class="node output"/><text x="1037" y="280">原貌与审计</text><text x="1037" y="302" class="sub">PNG/PDF · hash · review queue</text>
+<path d="M173 65H220M390 65H445M390 65C425 65 420 143 445 143M655 43C688 43 685 90 720 90M655 143C688 143 685 90 720 90M910 90H966M1054 125V210H797V248M1054 125V248" class="edge"/>
+</svg>
+<figcaption id="architecture-caption">把“识别语义”和“保留原貌”拆成两条可审计的输出链，昂贵模型只处理确定性层无法回答的区域。</figcaption>
+</figure>
+
+<p>更新时间：2026-08-07。本文只讨论标准印刷内容；手写、笔迹理解和作者源文件恢复不在范围内。</p>
+
+<h2 id="目标与边界">1. 目标与边界</h2>
+<p>目标不是生成一段“看起来像文本”的 Markdown，而是在本地、可控资源和明确时间预算下，尽可能同时保留：</p>
+<ul>
+<li>可见字符、Unicode 身份、段落和阅读顺序；</li>
+<li>公式字符、二维结构、可渲染 LaTeX 及源图证据；</li>
+<li>表格单元格、行列关系、跨行跨列和表头；</li>
+<li>图片、图注、位置、链接、表单和样式；</li>
+<li>可编辑富文本、分段复制、来源追踪和复核状态。</li>
+</ul>
+<p>“100%”必须拆成合同：字符事实、结构事实、视觉原貌、复制操作、编码健康、资源预算、跨平台行为和可判定性分别验收。对于复杂扫描公式或缺少结构信息的 PDF，恢复原作者的 LaTeX、表格源文件或阅读意图可能不可判定；此时保留原貌并标记 <code>requires_review</code>，比猜测一个错误答案更符合目标。</p>
+
+<h2 id="已验证的正向经验">2. 已验证的正向经验</h2>
+<h3 id="当前能力证据">2.1 当前能力证据</h3>
+<table>
+<thead><tr><th>证据</th><th>结果</th><th>可以说明什么</th><th>不能说明什么</th></tr></thead>
+<tbody>
+<tr><td>native-pdf-layout v1.0.0</td><td>v1.2 合成开发集 720/720；400 页压力约 16.1 s/100页</td><td>原生文字、坐标、样式、链接、表单和部分公式可用；速度适合主路径</td><td>不代表扫描页、复杂二维公式或任意 PDF 100%</td></tr>
+<tr><td>真实 100 页解码韧性探针</td><td>100/100 页保留文本；27 页图片对象枚举因缺少 jbig2dec 失败；页级原貌 100/100、PDFium、15.281 s/100页</td><td>可选图片解码异常不会拖垮文本主路径，且仍有原貌证据</td><td>27 页图片对象需复核；不代表图片语义或编辑资源完整</td></tr>
+<tr><td>MinerU 3.4.4 hybrid-high</td><td>OmniDocBench 开发集总分 86.754；公式 CDM 97.065；表格 TEDS 77.264；阅读顺序 Edit 0.205</td><td>视觉基线的分项能力可比较，公式明显强于表格/顺序</td><td>是开发集，不是冻结留出；不覆盖图片语义和完整富文本契约</td></tr>
+<tr><td>RapidOCR CPU</td><td>公共 23 页候选约 625 s/100页；文本 Edit 0.268；表格 TEDS 0</td><td>共享 GPU 忙时有离线文字回退</td><td>公共候选不是 Gold；公式、表格拓扑和图片语义仍不够</td></tr>
+<tr><td>native-ocr-hybrid</td><td>逐页原生优先；稀疏文本+大图会回退并保留原生叠加候选</td><td>可减少整页 OCR，避免稀疏 OCR 层遮蔽主体图像</td><td>路由通过不等于语义准确；阈值需独立 Gold 校准</td></tr>
+<tr><td>公式/图片专家</td><td>复杂公式仍有结构残差；图片候选非空但未完成人工 Gold</td><td>能产生待复核候选和源裁剪</td><td>不能把可渲染、非空或多模型共识当作正确</td></tr>
+</tbody></table>
+<p>因此目前应把 <code>native-pdf-layout</code> 作为 born-digital 主路由，把 <code>native-ocr-hybrid</code> 作为逐页补偿，把 MinerU/Docling/PaddleOCR-VL 等作为按区域或按页面触发的候选，而不是让单一重模型覆盖全部页面。</p>
+
+<h3 id="推荐主路径">2.2 推荐主路径</h3>
+<ol>
+<li><strong>输入审计：</strong>记录源文件 SHA-256、页数、尺寸、旋转、加密、字体、文本对象、图像对象和损坏风险。</li>
+<li><strong>原生层优先：</strong>使用 pypdf 等确定性对象访问保存文字片段、字体、颜色、链接、表单、图片对象和 PDF 坐标。</li>
+<li><strong>页面路由：</strong>区分 born-digital、扫描、混合、公式密集、表格密集和稀疏文本+大图页面。</li>
+<li><strong>局部候选：</strong>只把缺字、低覆盖、公式区域、表格区域和图片语义区域交给专用模型。</li>
+<li><strong>候选融合：</strong>中间表示保留候选、来源、坐标、置信度、冲突和修复记录；默认不静默覆盖原文。</li>
+<li><strong>验收：</strong>检查 Unicode、替换字符、KaTeX、行列拓扑、链接目标、页数、资源 hash 和复制行为。</li>
+<li><strong>双层输出：</strong>输出可编辑 HTML/JSON/Markdown/DOCX，同时保留逐页 PNG/PDF 原貌层；两者不能互相冒充。</li>
+</ol>
+
+<h3 id="各类内容的处理原则">2.3 各类内容的处理原则</h3>
+<ul>
+<li><strong>文本：</strong>先使用原生 Unicode 和字体映射；保留原始 glyph/坐标以便处理 RTL、字形映射和阅读顺序。</li>
+<li><strong>公式：</strong>先利用原生层和窄规则，再调用区域公式模型；必须同时检查字符身份、二维边界和渲染结果。孤立括号可做极窄修复，复杂矩阵不可靠时回退源图。</li>
+<li><strong>表格：</strong>识别文字与拓扑分开评分；跨行跨列必须在 HTML、DOCX、Markdown 三种投影中逐项对账。Markdown 不能静默把合并单元格展平。</li>
+<li><strong>图片：</strong>拆成“图片对象/位置”和“图片语义/描述”两层。对象可确定提取时直接保留；描述模型只能生成候选，必须经过图级 Gold。</li>
+<li><strong>扫描/混合页：</strong>先检测可见文本覆盖和图像面积；仅有页码或 OCR 残片的稀疏层不能阻止整页视觉回退。PDFium 失败时可尝试 Poppler，但渲染降级只能补原貌证据，不等于补回编辑语义。</li>
+</ul>
+
+<h2 id="样本与指标">3. 样本与指标</h2>
+<h3 id="样本是否足够">3.1 样本是否足够</h3>
+<p>现有样本足以发现对象层、公式、表格、阅读顺序、混合页、长路径、资源争用和导出丢失等工程问题；不足以证明通用能力。最新就绪审计仍标记 <code>BLOCKED_PREREQUISITES</code>：混合脚本、繁体中文、数学密集页、跨页表格和跨平台渲染/粘贴等轴仍未形成完整、独立、可审计的证据链。</p>
+<p>主要缺口不是单纯“页数不够”，而是分布和 Gold 不够：不同字体和编码、扫描退化程度、公式二维结构、跨页表格、图片类型、真实长文档以及 Windows/Linux/Chromium/Firefox/WebKit 的行为都需要独立样本。</p>
+
+<h3 id="建议的样本矩阵">3.2 建议的样本矩阵</h3>
+<table>
+<thead><tr><th>轴</th><th>最低建议</th><th>必须记录</th></tr></thead>
+<tbody>
+<tr><td>文本与版面</td><td>单栏/双栏/多栏、页眉页脚、脚注、列表各 ≥10 页</td><td>字符、顺序、bbox、样式、隐藏对象</td></tr>
+<tr><td>语言与编码</td><td>简中、繁中、英、混合脚本、RTL 各 ≥10 页；多字体/Type3/CID 单独分层</td><td>Unicode 身份、BiDi 顺序、乱码和字体映射</td></tr>
+<tr><td>公式</td><td>行内、上下标、分式、矩阵、分段、行列式、化学式各 ≥10 页</td><td>字符、结构、LaTeX、渲染、源裁剪</td></tr>
+<tr><td>表格</td><td>普通、合并、无边框、跨页、表格内公式各 ≥10 页</td><td>单元格、span、表头、续接、三种导出对账</td></tr>
+<tr><td>图像与混合页</td><td>照片、流程图、图表、界面截图、含文字图片各 ≥5 图；混合页 ≥10 页</td><td>对象位置、题注、OCR、描述、去重</td></tr>
+<tr><td>规模与平台</td><td>真实 100 页和 300–500 页长文档；三类浏览器和两种操作系统</td><td>页连续性、耗时、p50/p95、RAM/VRAM、复制和截图差异</td></tr>
+</tbody></table>
+<p>每个轴至少保留四份：开发集（可调参）、独立验证集（选路由）、冻结 holdout（一次评分）、真实盲测集（外部有效性）。同源派生页只能做诊断，不能冒充新增独立样本。</p>
+
+<h3 id="工具能力对比">3.3 工具能力对比</h3>
+<table>
+<thead><tr><th>工具/路线</th><th>强项</th><th>已知短板</th><th>当前角色</th></tr></thead>
+<tbody>
+<tr><td>原生 PDF 对象层</td><td>文字、字体、链接、表单、坐标、可复制性、速度</td><td>扫描、字体映射歧义、二维公式和复杂表格</td><td>主路径</td></tr>
+<tr><td>RapidOCR CPU</td><td>离线、低资源、扫描文字回退</td><td>小字、公式、表格拓扑、图片语义</td><td>保底候选</td></tr>
+<tr><td>MinerU</td><td>整页视觉解析；公式分项较强</td><td>表格/顺序仍有损失；重模型成本高</td><td>视觉基线/高风险页</td></tr>
+<tr><td>Docling</td><td>结构化文档对象和导出生态</td><td>部分版本 CPU 成本高；公式残差实验可超时</td><td>候选，不自动晋级</td></tr>
+<tr><td>PaddleOCR-VL/GLM-OCR 等</td><td>可探索复杂页面和局部区域</td><td>需要固定模型 revision、资源门和人工 Gold；非空不等于正确</td><td>实验性区域专家</td></tr>
+<tr><td>PDFium + Poppler 原貌</td><td>逐页可重复渲染、保留视觉证据</td><td>不是语义识别；解码器差异可能导致失败</td><td>原貌层与降级证据</td></tr>
+</tbody></table>
+
+<h2 id="失败边界与补救">4. 失败边界与补救</h2>
+<p>下列状态必须进入失败分母或 <code>UNMEASURED</code>，不能被“输出非空”掩盖：</p>
+<ul>
+<li>缺页、空页、超时、OOM、进程异常、评估器异常；</li>
+<li>U+FFFD、NUL、非法 Unicode、乱码或内容被静默删除；</li>
+<li>表格/公式只有可渲染外观，没有可证明字符或结构；</li>
+<li>只补跑失败页、只挑容易页、看 Gold 选模型或人工挑候选后拼成总分；</li>
+<li>输出缺少来源、坐标、版本、输入 hash 或复核状态。</li>
+</ul>
+<table>
+<thead><tr><th>缺陷</th><th>补救</th><th>仍不能承诺</th></tr></thead>
+<tbody>
+<tr><td>原生层为空或稀疏</td><td>按面积/覆盖率切到 OCR；保留图外原生叠加候选</td><td>OCR 一定正确</td></tr>
+<tr><td>公式残差</td><td>原生层 → 局部公式模型 → 语法/渲染/视觉检查 → 源裁剪+人工 Gold</td><td>复杂二维公式可自动重建</td></tr>
+<tr><td>跨页表格</td><td>显式续接 ID、重复表头、单元格逐项对账</td><td>没有独立 Gold 时的语义正确</td></tr>
+<tr><td>图片语义</td><td>保存原图和去污染副本；描述/OCR 只作候选</td><td>非空描述就是事实</td></tr>
+<tr><td>JBIG2/渲染器失败</td><td>固定命令尝试 Poppler 等离线后端；记录 renderer/status/error</td><td>渲染成功等于可编辑转换成功</td></tr>
+</tbody></table>
+
+<h2 id="目标和方法的反思">5. 目标和方法的反思</h2>
+<h3>5.1 目标应从“任意 PDF 100%”改为“双合同”</h3>
+<p>过去把“自然语言完美转录、富文本可编辑、原文件还原、30 分钟内完成”放在一个目标里，容易让视觉原貌和可编辑语义互相替代。更专业的定义是：</p>
+<ol>
+<li><strong>原貌合同：</strong>对每页保留可重复渲染的视觉证据，源文件 hash、页数、图像和位置不丢失。</li>
+<li><strong>语义合同：</strong>在预先定义的样本和字段上，字符、结构、顺序、复制和编码逐项达到门槛；无法判定的块明确进入人工复核。</li>
+</ol>
+<p>这样既能对标准印刷 PDF 做高质量工程优化，也不把信息论上不可恢复的内容伪装成“100%”。</p>
+
+<h3>5.2 方法应从“工具竞赛”改为“风险分流”</h3>
+<ul>
+<li>比较工具时必须同输入、同 Gold、同预算、同版本、同输出协议；不能用一个工具的开发集分数和另一个工具的候选实验混排。</li>
+<li>路由器的第一职责是限制改写权限，而不是制造置信度；模型只能提交候选，确定性证据和约束层决定是否写回。</li>
+<li>先分析最差页的失败簇，再决定下一轮样本和模型；不要凭“模型更大”或少量成功页选路线。</li>
+<li>“可渲染”“非空”“多模型一致”只能作为探针，不能替代字符级、结构级或人工 Gold。</li>
+<li>每条后处理规则都要满足单调门：不读 Gold、触发可解释、改动最小、全量重跑、旧通过项零损失、异常为零。</li>
+</ul>
+
+<h3>5.3 过去命令和记录中不够专业的地方</h3>
+<p>历史实验中最容易造成误判的不是模型本身，而是执行边界不够精确：</p>
+<ul>
+<li>没有固定绝对输入/输出路径、工作目录、Python/Node 解释器和超时，导致“命令找不到”“长路径”“环境差异”被误认为模型失败。</li>
+<li>把单页或失败页补跑结果线性外推到 100 页，把“候选生成”写成“正式评分”。</li>
+<li>只看进程退出码或非空文件，未同时检查页数、结构化块数、替换字符、输入/输出 hash、日志和评估器状态。</li>
+<li>共享 GPU 利用率、模型加载时间、后台 API 耗时和转换耗时没有始终分开记账。</li>
+<li>样本套件版本和报告路径曾有错配风险；报告必须绑定 <code>suite_id</code>、manifest SHA、tool revision 和 run id。</li>
+</ul>
+<p>今后每次实验都应生成一份不可歧义的 run manifest：命令、参数、解释器、容器/模型版本、输入 hash、输出路径、资源快照、退出状态、页数、质量门和 <code>score_eligible</code>。失败报告保留，不能为“好看”而删除。</p>
+
+<h2 id="推荐框架与验收">6. 推荐框架与验收</h2>
+<ol>
+<li><strong>审计层：</strong>校验输入、依赖、资源和样本绑定。</li>
+<li><strong>解析层：</strong>原生对象提取、页面路由、区域候选。</li>
+<li><strong>规范化层：</strong>统一块协议，保留 <code>source_route</code>、bbox、候选和冲突。</li>
+<li><strong>验证层：</strong>字符、结构、渲染、复制、资源和跨平台检查。</li>
+<li><strong>导出层：</strong>HTML 为主语义投影，JSON 为审计协议，Markdown/DOCX 为受约束投影，原貌 PNG/PDF 独立保存。</li>
+<li><strong>人工层：</strong>按风险队列复核公式、图片、跨页表格和冲突块，权威写回与候选生成分离。</li>
+</ol>
+<p>发布门至少包括：完整页数、零乱码、零非法 Unicode、必需块有来源、公式/表格未测不通过、图片语义未 Gold 不通过、复制测试通过、资源和平台预算通过。后台显示 <code>PASS</code>、<code>FAIL</code>、<code>UNMEASURED</code> 三态，不把未测折算为通过。</p>
+
+<h2 id="运维与命令规范">7. 运维与命令规范</h2>
+<ul>
+<li>所有命令显式写绝对路径、工作目录、输入/输出、超时和版本；优先使用项目锁定的解释器和脚本。</li>
+<li>命令结束后同时读取退出码、<code>run.json</code>、日志尾部、进程状态、页数、hash 和质量报告。</li>
+<li>渲染器和模型必须有健康检查；后台 API 健康不代表转换质量通过。</li>
+<li>GPU 实验先做独占/低干扰门；资源不满足时状态为 <code>BLOCKED_SHARED_GPU_LOAD</code>，不绕过测试。</li>
+<li>运维控制台按工具、版本、模式、样本套件、资源和 <code>score_eligible</code> 分组展示指标，避免把不同证据混成一个排行榜。</li>
+</ul>
+<pre><code>run manifest = command + tool revision + suite/hash + budget + resource snapshot
+result = status + pages + blocks + quality gates + artifacts + claim boundary</code></pre>
+
+<h2 id="下一阶段计划">8. 下一阶段计划</h2>
+<ol>
+<li>冻结分层样本和独立 Gold，先补混合脚本、繁中、公式、跨页表格、图片语义和跨平台复制。</li>
+<li>在低干扰 GPU 条件下只测试选定高风险页；CPU 原生/OCR 路线继续作为可运行基线。</li>
+<li>完成 24 页 Human Gold 双人独立审阅和裁决，先形成区域真值，再评估公式/图片专家。</li>
+<li>完成 Windows/Linux、Chromium/Firefox/WebKit、PDFium/Poppler 的实际渲染和分段复制矩阵。</li>
+<li>所有阈值冻结后只运行一次 holdout；任一必需轴失败，发布状态保持未就绪。</li>
+</ol>
+<blockquote class="warn-note"><strong>当前判断：</strong>不需要推翻总体架构，但需要重新规划“证明路径”：减少无 Gold 的模型探索，把样本、人工真值、资源门和跨平台契约前置。当前最值得投入的是覆盖和验收闭环，而不是继续堆叠未经验证的整页模型。</blockquote>
+
+<h2 id="主要证据入口">9. 主要证据入口</h2>
+<ul>
+<li><code>benchmarks/reports/pdf-richtext-evaluation-readiness-20260807.json</code></li>
+<li><code>benchmarks/reports/omnidocbench-dev-mineru-3.4.4-hybrid-high-official-20260803.json</code></li>
+<li><code>benchmarks/reports/native-pdf-layout-dev-20260807-v09.json</code></li>
+<li><code>benchmarks/reports/native-pdf-layout-performance-20260807-v2.json</code></li>
+<li><code>benchmarks/reports/native-pdf-layout-decoder-resilience-20260807.json</code></li>
+<li><code>benchmarks/reports/pdf-public-sample-gap-rapidocr-official-20260807.json</code></li>
+<li><code>benchmarks/reports/pdf-public-sample-gap-native-ocr-hybrid-official-20260807-v6.json</code></li>
+<li><code>benchmarks/reports/paddle-vllm-045-100p-formula-orphan-parenthesis-v7-visual-fallback-coverage-20260807.json</code></li>
+<li><code>benchmarks/reports/docling-formula-residual-probe-20260807.json</code></li>
+<li><code>benchmarks/policies/pdf-richtext-acceptance-contract-v1.json</code></li>
+<li><code>scripts/audit_pdf_evaluation_readiness.py</code>、<code>scripts/audit_richtext_exports.py</code>、<code>scripts/audit_segmented_copy_browser.mjs</code></li>
+</ul>
+<p class="stamp">发布状态：持续开发，未达到通用 100%；所有未闭合维度必须在运维后台单独显示。</p>
+</main>
+</div>
+</body>
+</html>

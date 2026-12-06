@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED_NON_SCORING_VISUAL_DIAGNOSTIC",
+  "created_at": "2026-08-04T04:10:00+08:00",
+  "score_eligible": false,
+  "gold_used": false,
+  "holdout_used": false,
+  "automatic_recognition_replacement_performed": false,
+  "inputs": [
+    "benchmarks/reports/paddle-100p-formula-residual-glm-ocr-candidates-20260804.json",
+    "benchmarks/reports/paddle-100p-formula-residual-unimernet-small-candidates-20260804.json",
+    "benchmarks/reports/paddle-100p-formula-residual-pp-formulanet-plus-m-candidates-20260804.json",
+    "benchmarks/diagnostics/paddle-100p-formula-residual-audit-20260804/formula-failure-region-audit.json"
+  ],
+  "providers": [
+    {
+      "name": "GLM-OCR",
+      "version": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+      "completed": 5,
+      "model_load_seconds": 1.5154123999964213,
+      "inference_seconds": 19.81662669999787,
+      "peak_vram_mib": 2246.7001953125
+    },
+    {
+      "name": "UniMERNet small 2503",
+      "version": "MinerU 3.4.4 pinned model",
+      "completed": 5,
+      "model_load_seconds": 2.960011499999382,
+      "inference_seconds": 10.119800399999804,
+      "peak_vram_mib": 792.16845703125
+    },
+    {
+      "name": "PP-FormulaNet+M",
+      "version": "MinerU 3.4.4 pinned model",
+      "completed": 5,
+      "model_load_seconds": 8.446280299998762,
+      "inference_seconds": 13.518182100000558,
+      "peak_vram_mib": 679.79296875
+    }
+  ],
+  "summary": {
+    "regions": 5,
+    "providers": 3,
+    "candidates": 15,
+    "nonempty_candidates": 15,
+    "safe_recognition_replacements": 0,
+    "safe_delimiter_only_repairs": 1,
+    "complex_2d_regions": 2,
+    "complex_2d_regions_safe": 0,
+    "providers_with_material_complex_2d_error": 3,
+    "provider_completion_rate": 1.0
+  },
+  "items": [
+    {
+      "formula_id": "f28",
+      "page": 8,
+      "decision": "REJECT_ALL_RECOGNITION_CANDIDATES",
+      "reason": "All providers retain missing or substituted visible factors in the determinant expansion."
+    },
+    {
+      "formula_id": "f65",
+      "page": 17,
+      "decision": "REJECT_ALL_RECOGNITION_CANDIDATES",
+      "reason": "All providers misplace entries in the six-term two-dimensional determinant layout; PP-FormulaNet+M also degenerates into repeated array tokens."
+    },
+    {
+      "formula_id": "f118",
+      "page": 30,
+      "decision": "REJECT_ALL_DIRECT_REPLACEMENTS",
+      "reason": "GLM-OCR and UniMERNet recover much of the three determinants but fuse the left prose label into math; exact fidelity remains unproved."
+    },
+    {
+      "formula_id": "f2477",
+      "page": 70,
+      "decision": "REVIEW_ONLY",
+      "reason": "Providers agree that the primary inline payload has an extra closing parenthesis, but accepting deletion would change recognized content and requires exact Gold."
+    },
+    {
+      "formula_id": "f3231",
+      "page": 89,
+      "decision": "DELIMITER_ONLY_REPAIR_ELIGIBLE",
+      "reason": "The visible opening and closing parenthesis surround prose across the math boundary; moving delimiters preserves every recognized non-delimiter character."
+    }
+  ],
+  "routing_decision": "TIGHTEN_SEGMENTATION_BEFORE_SPECIALIST_MFR_AND_KEEP_COMPLEX_2D_IMAGE_FALLBACK",
+  "claim_boundary": "Fifteen nonempty candidates are not fifteen correct formulas. This audit supports one character-order-preserving delimiter repair and zero recognizer replacements."
+}

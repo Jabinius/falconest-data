@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+  "created_at": "2026-08-04T10:47:26.072823+00:00",
+  "framework": "paddleocr-vl",
+  "version": "1.6",
+  "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "mode": "isolated-vllm-residual-elements",
+  "endpoint": "http://paddle-vllm:8118/v1",
+  "input_count": 3,
+  "inputs": [
+    {
+      "job_id": "p0003-residual-formula-002",
+      "block_id": "p3-b17",
+      "page": 3,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v9-tight-formula-20260804/crops/p0003-residual-formula-002.png",
+      "sha256": "19d4feb3fcbe69e87de1e7697d2ca2cc18cddae99eeab983a76c7703d35eb7ea"
+    },
+    {
+      "job_id": "p0013-residual-formula-032",
+      "block_id": "p13-b14",
+      "page": 13,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v9-tight-formula-20260804/crops/p0013-residual-formula-032.png",
+      "sha256": "8797bcdcb022312c6c12109c60433a525590ad67bcf4c1da634f5e5b65f5eca0"
+    },
+    {
+      "job_id": "p0057-residual-formula-083",
+      "block_id": "p57-b1",
+      "page": 57,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v9-tight-formula-20260804/crops/p0057-residual-formula-083.png",
+      "sha256": "7c02572de5739058d92e011ecfc833edfd1692e573638932090502c1b6beabaf"
+    }
+  ],
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "automatic_replacement_performed": false,
+  "results": [
+    {
+      "job_id": "p0003-residual-formula-002",
+      "block_id": "p3-b17",
+      "page": 3,
+      "role": "residual-formula",
+      "sha256": "19d4feb3fcbe69e87de1e7697d2ca2cc18cddae99eeab983a76c7703d35eb7ea",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.38842435300011857,
+          "content": "\\[\\begin{aligned}& 标准不确定度值 \\quad&c_{i}=\\tilde{c}f/\\tilde{c}x_{i}\\quad&|c|\\\\&0.2\\%\\quad&1\\quad&0.\\end{aligned}\\]",
+          "usage": {
+            "prompt_tokens": 173,
+            "total_tokens": 229,
+            "completion_tokens": 56,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0013-residual-formula-032",
+      "block_id": "p13-b14",
+      "page": 13,
+      "role": "residual-formula",
+      "sha256": "8797bcdcb022312c6c12109c60433a525590ad67bcf4c1da634f5e5b65f5eca0",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.09652869500041561,
+          "content": "\\[\\text{Teschler's desh}=\\frac{1}{2}\\]",
+          "usage": {
+            "prompt_tokens": 160,
+            "total_tokens": 180,
+            "completion_tokens": 20,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0057-residual-formula-083",
+      "block_id": "p57-b1",
+      "page": 57,
+      "role": "residual-formula",
+      "sha256": "7c02572de5739058d92e011ecfc833edfd1692e573638932090502c1b6beabaf",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.13511223499972402,
+          "content": "\\[\\operatorname{hat}\\left(\\mathcal{L},[\\cdot_{\\lambda^{\\cdot}}],\\alpha\\right)\\text{is a H}\\]",
+          "usage": {
+            "prompt_tokens": 175,
+            "total_tokens": 207,
+            "completion_tokens": 32,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Element outputs are independent review candidates. OCR/chart/formula syntax does not prove semantic equivalence and cannot automatically replace rich text.",
+  "elapsed_seconds": 0.6281920310002533,
+  "output_health": {
+    "tasks": 3,
+    "completed": 3,
+    "failed": 0,
+    "empty": 0,
+    "replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_ADJUDICATION"
+  }
+}

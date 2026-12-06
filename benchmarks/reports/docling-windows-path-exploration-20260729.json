@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "candidate": {
+    "framework": "docling",
+    "package_version": "2.114.0",
+    "model": "standard pipeline with formula enrichment"
+  },
+  "experiments": [
+    {
+      "run_id": "olmocr-dev-docling-long-path-first-attempt-20260729",
+      "backend": "cuda / Windows external-image export",
+      "input_pages": 11,
+      "status": "FAILED",
+      "elapsed_seconds": 183.018562399995,
+      "metrics_available": false,
+      "reason": "All 11 attempted pages reached recognition but failed during external-image export because generated Windows paths exceeded the traditional 260-character limit; the first failing path was 277 characters.",
+      "failure_class": "benchmark-harness-path-length",
+      "disposition": "Retain all failed run metadata and logs, shorten deterministic run IDs, then rerun the same 14-page development split without excluding any page.",
+      "evidence": "benchmarks/runs/olmocr-dev-20260729/docling-standard-accurate/runs"
+    },
+    {
+      "run_id": "olmocr-dev-docling-short-id-second-attempt-20260729",
+      "backend": "cuda / Windows external-image export",
+      "input_pages": 14,
+      "status": "PARTIAL_FAILURE",
+      "elapsed_seconds": 284.12726290000137,
+      "metrics_available": false,
+      "completed_pages": 8,
+      "failed_pages": 6,
+      "reason": "Shortening only the run ID was insufficient for PDFs with long source filenames: 8 pages completed and 6 still exceeded the Windows path limit during external-image export.",
+      "failure_class": "benchmark-harness-path-length",
+      "disposition": "Move temporary converter runs to a dedicated short work root while retaining outputs and reports under the normal suite path; rerun all 14 pages.",
+      "evidence": "benchmarks/runs/olmocr-dev-20260729/docling-standard-accurate/experiment.json"
+    },
+    {
+      "run_id": "olmocr-dev-docling-short-work-root-third-attempt-20260729",
+      "backend": "cuda / Windows external-image export",
+      "input_pages": 14,
+      "status": "COMPLETED",
+      "elapsed_seconds": 290.8066891999988,
+      "metrics_available": false,
+      "completed_pages": 14,
+      "failed_pages": 0,
+      "reason": "A dedicated short temporary work root reduced every generated image path below the Windows legacy limit. All 14 original development pages completed; no sample was removed.",
+      "failure_class": null,
+      "disposition": "Adopt a short temporary converter work root on Windows and collect immutable outputs back into the normal benchmark suite.",
+      "evidence": "benchmarks/runs/olmocr-dev-20260729/docling-standard-accurate/experiment.json"
+    }
+  ]
+}

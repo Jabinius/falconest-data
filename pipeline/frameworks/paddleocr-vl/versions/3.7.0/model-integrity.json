@@ -1,0 +1,221 @@
+﻿{
+    "schema_version":  "1.0",
+    "generated_at":  "2026-07-29T05:06:08.2294263Z",
+    "framework":  "paddleocr-vl",
+    "version":  "3.7.0",
+    "models":  [
+                   {
+                       "name":  "PaddleOCR-VL-1.6",
+                       "revision":  "66317acc4c9fc17bd154591ce650735cd2855f3e",
+                       "storage":  "local",
+                       "path":  "models/paddleocr-vl/1.6/PaddleOCR-VL-1.6",
+                       "files":  [
+                                     {
+                                         "path":  ".cache/huggingface/.gitignore",
+                                         "bytes":  1,
+                                         "sha256":  "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/CACHEDIR.TAG",
+                                         "bytes":  195,
+                                         "sha256":  "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/.gitattributes.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "0837c4da2e5e4d910ce318591bda772786709399019fd37678c7ff8dbebfa964"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/added_tokens.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "1dced40b113400ad388b713474e261492ecba1b9c47208e43b222b044bea8261"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/chat_template.jinja.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "283c840d7e79c9f867dfa867729ed950861e2a2a6e5d1537ee75546367aca60a"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/config.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "b6fa7ea869691b9f9ba08aefd4d1ce04a5097b2205db29669dfd0aba43c9c6db"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/configuration_paddleocr_vl.py.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "16158c082edd2aaad98def17672b2c7c3e1813781e2e25eb1fb0a40c01e66472"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/generation_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "b5405b97e28562b8756ed12f547fec3358fe11c15b83a23035f213cd01842b17"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/image_processing_paddleocr_vl.py.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "223eef01cda934a1568bc1a206b900ccade8f9b9f0303dda6d55721f1aa54ba3"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/inference.yml.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "f0d1cfc191b6973433646bc4ae34f5b7d4c8281ead14d9a1a369f02fabcb0092"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/LICENSE.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "ec5073679cf71e0546129554e23aafa1afdfbbafe85fb32e9bacd441810d703e"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/model.safetensors.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "d481b61c37311ae276168b9d7e3cb1abe5e352977b93309d02c6598fff7b0b43"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/modeling_paddleocr_vl.py.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "108a5fc360e2d98cb280cc0b77457596105f9696c24268199878af92f07b06ac"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/preprocessor_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "2e5f1e64b5f8cdf406cb0704df2be6967d081353f1bfbc40db77ed1bf28950fd"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/processing_paddleocr_vl.py.metadata",
+                                         "bytes":  102,
+                                         "sha256":  "caa96f49057e6d40589884489ae735762a20866207bb3dd801ad9b4ba2a31e8c"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/processor_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "c0a47346fd7d50f9a498aef81b51dd9d9f713475a4d3b83d43709b173d5d42e4"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/README.md.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "3330bcf72d9ab853132cfc77ec584ba8d380f57e121f2e2bfea6136427e57a2f"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/special_tokens_map.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "b38776b92ec875cfeb0eda9d612a2dc106271b56fd5b9377590aad7130bf6b3d"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/tokenizer.json.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "521807d110c05619c12c49778c4a7e89b9e5a280ade26f418015963c68edc046"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/tokenizer.model.metadata",
+                                         "bytes":  127,
+                                         "sha256":  "827bfa36d3836d9b2980c3ca4699802238b61d95a5bcfe7ed3b25dd51500326e"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/download/tokenizer_config.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "45e38d00a3996f83d51a28ae80f05e15682e94da5a7275ee581bed626a1e41e4"
+                                     },
+                                     {
+                                         "path":  ".cache/huggingface/trees/66317acc4c9fc17bd154591ce650735cd2855f3e.json",
+                                         "bytes":  2736,
+                                         "sha256":  "f6a50911eb258a66831d11aaf8396333d6368cb32b78417c46085fd552ad1431"
+                                     },
+                                     {
+                                         "path":  ".gitattributes",
+                                         "bytes":  1570,
+                                         "sha256":  "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930"
+                                     },
+                                     {
+                                         "path":  "added_tokens.json",
+                                         "bytes":  25381,
+                                         "sha256":  "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644"
+                                     },
+                                     {
+                                         "path":  "chat_template.jinja",
+                                         "bytes":  1474,
+                                         "sha256":  "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8"
+                                     },
+                                     {
+                                         "path":  "config.json",
+                                         "bytes":  2059,
+                                         "sha256":  "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171"
+                                     },
+                                     {
+                                         "path":  "configuration_paddleocr_vl.py",
+                                         "bytes":  8104,
+                                         "sha256":  "753dd93654c3a9c8c85a3eaee1e3092dd12591b0f2dce0305e1abfb7a41ff160"
+                                     },
+                                     {
+                                         "path":  "generation_config.json",
+                                         "bytes":  133,
+                                         "sha256":  "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94"
+                                     },
+                                     {
+                                         "path":  "image_processing_paddleocr_vl.py",
+                                         "bytes":  25032,
+                                         "sha256":  "a4fa521b9cb16e207f94b7f2d16427771776dfc634420d319fc4916ee58049ec"
+                                     },
+                                     {
+                                         "path":  "inference.yml",
+                                         "bytes":  43,
+                                         "sha256":  "1587aece2d6442366efce34161d5f7d5f67f09ebfbf043168e5fade892c2780e"
+                                     },
+                                     {
+                                         "path":  "LICENSE",
+                                         "bytes":  11376,
+                                         "sha256":  "b8c4d7deccd236af023af1c88c4d4e8f0fc2f41914e0fb23a3ec9678fb5a8456"
+                                     },
+                                     {
+                                         "path":  "model.safetensors",
+                                         "bytes":  1917255968,
+                                         "sha256":  "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db"
+                                     },
+                                     {
+                                         "path":  "modeling_paddleocr_vl.py",
+                                         "bytes":  103889,
+                                         "sha256":  "c5013dff57ca8b87dc1de64d0fd839a44313de09d230a4fb2d08289d2cad5111"
+                                     },
+                                     {
+                                         "path":  "preprocessor_config.json",
+                                         "bytes":  641,
+                                         "sha256":  "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e"
+                                     },
+                                     {
+                                         "path":  "processing_paddleocr_vl.py",
+                                         "bytes":  12253,
+                                         "sha256":  "e29cb1e5f275f2bd3ce051bd5c9983a33894e693b2823a0e13d4c07c8c4f9e13"
+                                     },
+                                     {
+                                         "path":  "processor_config.json",
+                                         "bytes":  137,
+                                         "sha256":  "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0"
+                                     },
+                                     {
+                                         "path":  "README.md",
+                                         "bytes":  21466,
+                                         "sha256":  "72a5e7993e08bd616e9b3aa91b196fdb92952117aabada77788286b33bb3f11c"
+                                     },
+                                     {
+                                         "path":  "special_tokens_map.json",
+                                         "bytes":  1151,
+                                         "sha256":  "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab"
+                                     },
+                                     {
+                                         "path":  "tokenizer.json",
+                                         "bytes":  11189060,
+                                         "sha256":  "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d"
+                                     },
+                                     {
+                                         "path":  "tokenizer.model",
+                                         "bytes":  1614363,
+                                         "sha256":  "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df"
+                                     },
+                                     {
+                                         "path":  "tokenizer_config.json",
+                                         "bytes":  186947,
+                                         "sha256":  "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5"
+                                     }
+                                 ]
+                   }
+               ]
+}

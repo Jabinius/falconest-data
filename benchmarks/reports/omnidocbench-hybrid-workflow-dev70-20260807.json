@@ -1,0 +1,63 @@
+{
+  "schema_version": "falconest-omnidocbench-hybrid-workflow-report-v1",
+  "status": "COMPLETED",
+  "claim_boundary": "This is a 70-page OmniDocBench v1.7 development measurement. It is not a frozen-holdout result and does not prove perfect PDF transcription.",
+  "benchmark": {
+    "name": "opendatalab/OmniDocBench",
+    "release": "v1.7",
+    "split": "dev-70",
+    "page_count": 70,
+    "ground_truth_sha256": "7cfb429de003e42754917af3cda731ca70299e3f1b4dc1686e7800a13e3b559a",
+    "text_page_denominator": 66,
+    "formula_page_denominator": 19,
+    "table_page_denominator": 31,
+    "reading_order_page_denominator": 70,
+    "formula_case_count": 205,
+    "table_case_count": 54
+  },
+  "workflow": {
+    "framework": "hybrid-workflow",
+    "version": "1.0.0",
+    "mode": "offline-routed",
+    "execution_profile": "local",
+    "network_policy": "none",
+    "primary_framework": "resilient-local-pdf@1.8.0",
+    "primary_route": "paddleocr-vl",
+    "scan_specialist_completed": true,
+    "automatic_crop_replacement": false,
+    "source_pdf_sha256": "726c5651ebcf423d2afc0a1e06edbc1c9df9fc1acd39b3ca1e94b3e6987f43ca",
+    "conversion_elapsed_seconds": 225.85038180003176
+  },
+  "official_metrics": {
+    "overall_notebook": 92.39540363743599,
+    "text_edit_distance": 0.09600765125775321,
+    "formula_edit_distance": 0.0994805057598417,
+    "formula_cdm_percent": 95.46759581405867,
+    "table_teds_percent": 91.31938022402457,
+    "table_teds_structure_only_percent": 93.54141022080597,
+    "table_edit_distance": 0.2990484967417987,
+    "reading_order_edit_distance": 0.1868058027098844
+  },
+  "integrity": {
+    "expected_predictions": 70,
+    "present_predictions": 70,
+    "empty_predictions": 0,
+    "missing_predictions": [],
+    "unexpected_predictions": [],
+    "invalid_utf8": [],
+    "invalid_unicode_sentinels": [],
+    "evaluator_network": "none",
+    "evaluator_image": "ghcr.io/zeng-weijun/omnidocbench-eval@sha256:6116ad72172e763b5c43e963d5efebf2093f2362b975f58156ce4f6c9142e617",
+    "evaluator_config_sha256": "d46e6728ecffff1988b12a911ace3e78512c33153fd01455a3e8b3188d0e5219",
+    "evaluator_elapsed_seconds": 354.05201109999325,
+    "page_match_timeouts": 0,
+    "formula_timeouts": 0,
+    "table_timeouts": 0
+  },
+  "evidence": {
+    "workflow_run": ".work/hybrid-omni-dev70-docker/workflow-run.json",
+    "official_report": ".work/hybrid-omni-dev70-docker/official-report3b.json",
+    "predictions": ".work/hybrid-omni-dev70-docker/predictions",
+    "conversion_experiment_sha256": "4bb1c885e1e57ab8b736f83701c1f7b8cf2ea0301f3df2b8812e741140e75925"
+  }
+}

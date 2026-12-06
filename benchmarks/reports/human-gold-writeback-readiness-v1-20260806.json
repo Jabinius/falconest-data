@@ -1,0 +1,42 @@
+{
+  "schema_version": "falconest-human-gold-writeback-readiness-1.0",
+  "status": "IMPLEMENTATION_READY_AWAITING_VERIFIED_GOLD_AND_BOUND_PLAN",
+  "created_at": "2026-08-05T17:18:13.449108+00:00",
+  "implementation_ready": true,
+  "supported_axes": [
+    "formula",
+    "table",
+    "reading_order",
+    "image_semantics"
+  ],
+  "outputs": [
+    "document.json",
+    "document.html",
+    "document.md",
+    "document.txt"
+  ],
+  "gates": {
+    "source_pdf_sha256_bound": true,
+    "input_document_sha256_bound": true,
+    "authority_sha256_bound": true,
+    "complete_verified_gold_required": true,
+    "partial_gold_rejected": true,
+    "cross_model_consensus_is_authority": false,
+    "duplicate_target_rejected": true,
+    "reading_order_mapping_exact_coverage": true,
+    "input_document_mutated_on_rejection": false
+  },
+  "evidence": {
+    "module": "pipeline/fusion/human_gold.py",
+    "module_sha256": "9c49dcc4323e6d710096a1df500fa23fab237f27ac7f6dfbf62fd61e4a81ccf2",
+    "cli": "scripts/apply_human_gold_writeback.py",
+    "cli_sha256": "8e5765ffd68a13a10b9031b9a8aeaac26e1af8f6b252faf099a2dca67ee2b06a",
+    "tests": "tests/test_human_gold_writeback.py",
+    "tested_paths": 6
+  },
+  "production_writeback_executed": false,
+  "actual_applied_items": 0,
+  "holdout": false,
+  "universal_accuracy_proof": false,
+  "claim_boundary": "The writeback implementation and rejection gates are tested, but no production item has been written back because real Human Gold is still incomplete. Test fixtures prove protocol behavior only and are not semantic evidence. Development Gold is not holdout."
+}

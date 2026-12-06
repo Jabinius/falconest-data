@@ -1,0 +1,30 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.0.0",
+    "status":  "candidate-not-promoted",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "none"
+                },
+    "hardware":  {
+                     "gpu":  "not required"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback"
+              ],
+    "default_mode":  "semantic-first-safe-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile"
+                ],
+    "offline":  true,
+    "compatibility_note":  "OpenDataLoader is selected on process success. Native PDF object extraction is selected only on primary process failure. Every route and primary error is retained."
+}

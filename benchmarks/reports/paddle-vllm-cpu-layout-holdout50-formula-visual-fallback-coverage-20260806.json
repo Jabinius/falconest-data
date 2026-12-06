@@ -1,0 +1,49 @@
+{
+  "schema_version": "falconest-formula-visual-fallback-coverage-1.0",
+  "status": "PASS_DISPLAY_RESIDUAL_FALLBACK_COVERAGE",
+  "created_at": "2026-08-06T13:54:25.208010+00:00",
+  "run_dir": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806",
+  "display_formula_residual_blocks": 3,
+  "display_formula_fallback_blocks": 3,
+  "display_formula_fallback_coverage": 1.0,
+  "residuals": [
+    {
+      "block_id": "p4-b1",
+      "risks": [
+        "unsupported_katex_command:boldmath"
+      ],
+      "fallback_declared": true,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\raw\\formula-visual-fallback\\p4-b1-source.png",
+      "asset_exists": true,
+      "asset_sha256_matches": true,
+      "html_fallback_present": true
+    },
+    {
+      "block_id": "p19-b18",
+      "risks": [
+        "unbalanced_parentheses"
+      ],
+      "fallback_declared": true,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\raw\\formula-visual-fallback\\p19-b18-source.png",
+      "asset_exists": true,
+      "asset_sha256_matches": true,
+      "html_fallback_present": true
+    },
+    {
+      "block_id": "p31-b4",
+      "risks": [
+        "unbalanced_braces",
+        "environment_mismatch"
+      ],
+      "fallback_declared": true,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\raw\\formula-visual-fallback\\p31-b4-source.png",
+      "asset_exists": true,
+      "asset_sha256_matches": true,
+      "html_fallback_present": true
+    }
+  ],
+  "validation_formula_count": 592,
+  "validation_katex_failures": 6,
+  "score_eligible": false,
+  "claim_boundary": "This audit proves only that display-formula blocks already marked as renderability risks have an integrity-checked source-PDF visual fallback in HTML. It does not prove LaTeX semantics, inline-formula coverage, Human Gold accuracy, or a new runtime measurement."
+}

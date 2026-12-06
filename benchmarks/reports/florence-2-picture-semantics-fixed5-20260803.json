@@ -1,0 +1,392 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_AWAITING_HUMAN_GOLD",
+  "experiment": "florence-2-picture-semantics-fixed5",
+  "created_at": "2026-08-03T14:08:11.398695+00:00",
+  "score_eligible": false,
+  "promoted": false,
+  "holdout": false,
+  "claim_boundary": "Exploratory runtime/output evidence only. This report is not an accuracy score, does not prove image-semantic quality, and cannot promote a routing policy before two-reviewer Gold consensus.",
+  "selection_leakage_guard": "Only id, page_id, image path/hash, and attributes are loaded; reference_candidate and reviewer drafts are excluded.",
+  "gold_dependency": {
+    "manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-candidates-15-20260803.json",
+    "human_verified": false,
+    "required_independent_reviewers": 2
+  },
+  "model": {
+    "repository": "microsoft/Florence-2-large-ft",
+    "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "weights": "model.safetensors",
+    "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+    "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+    "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+    "trust_remote_code": true,
+    "attn_implementation": "eager",
+    "dtype": "float16"
+  },
+  "generation": {
+    "tasks": [
+      "<MORE_DETAILED_CAPTION>",
+      "<OCR>",
+      "<DENSE_REGION_CAPTION>"
+    ],
+    "max_new_tokens": 512,
+    "num_beams": 3,
+    "do_sample": false
+  },
+  "input_count": 5,
+  "inputs": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-assets-20260803\\image-PPT_linear-algebra-primer_page_007-2.jpg",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-assets-20260803\\image-color_textbook_-1-1-_page_067-6.jpg",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_with_img",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-assets-20260803\\image-magazine_TheEconomist.2024.03.02_page_028-11.jpg",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-assets-20260803\\image-newspaper_Chicago-Tribune_0801-magazinesclubnew_page_032-2.jpg",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\gold-candidates\\region-gold-assets-20260803\\image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6.jpg",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      }
+    }
+  ],
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "timm": "0.9.16",
+    "cuda_device": "NVIDIA GeForce RTX 4080 SUPER",
+    "model_load_seconds": 1.180065,
+    "model_gpu_allocated_mib": 1469.479,
+    "experiment_seconds": 6.783114,
+    "task_count": 15
+  },
+  "results": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "image_size": [
+        903,
+        644
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 1.938143,
+          "generated_tokens": 48,
+          "peak_gpu_allocated_mib": 1789.007,
+          "raw_text": "</s><s><s><s>A diagram of a triangle is shown. There are two points on the x and a point on the y side of the triangle. There is a line going through the x to the y on the right side. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A diagram of a triangle is shown. There are two points on the x and a point on the y side of the triangle. There is a line going through the x to the y on the right side. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 0.146983,
+          "generated_tokens": 11,
+          "peak_gpu_allocated_mib": 1789.83,
+          "raw_text": "</s><s>X2xTa---aX1</s>",
+          "parsed": {
+            "<OCR>": "X2xTa---aX1"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 0.126336,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 1789.02,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "image_size": [
+        525,
+        230
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 0.823386,
+          "generated_tokens": 98,
+          "peak_gpu_allocated_mib": 1789.838,
+          "raw_text": "</s><s><s><s>The image is a worksheet for kids to practice writing the letter \"m\" and \"n\". Each worksheet is divided into four squares. Each square has the letter M written on it in a different color.  The first square has a line going through the middle of the first square. The second square has an empty space in the middle. The third square is empty.  Each square is filled with a dotted line going from 1 to 12.  </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "The image is a worksheet for kids to practice writing the letter \"m\" and \"n\". Each worksheet is divided into four squares. Each square has the letter M written on it in a different color.  The first square has a line going through the middle of the first square. The second square has an empty space in the middle. The third square is empty.  Each square is filled with a dotted line going from 1 to 12.  "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 0.090567,
+          "generated_tokens": 7,
+          "peak_gpu_allocated_mib": 1789.012,
+          "raw_text": "</s><s><s><s>Mm</s>",
+          "parsed": {
+            "<OCR>": "Mm"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 0.100342,
+          "generated_tokens": 9,
+          "peak_gpu_allocated_mib": 1789.838,
+          "raw_text": "</s><s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "image_size": [
+        1307,
+        965
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 0.624295,
+          "generated_tokens": 60,
+          "peak_gpu_allocated_mib": 1789.02,
+          "raw_text": "</s><s><s><s>A graph shows the relationship between countries such as China, Brazil, India, Mexico, Argentina, and Argentina. The x-axis represents the years from 1990 to 2010. The y-axis represent the forecast. The line representing the forecast is represented by a dotted line. </s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "A graph shows the relationship between countries such as China, Brazil, India, Mexico, Argentina, and Argentina. The x-axis represents the years from 1990 to 2010. The y-axis represent the forecast. The line representing the forecast is represented by a dotted line. "
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 0.366083,
+          "generated_tokens": 40,
+          "peak_gpu_allocated_mib": 1789.83,
+          "raw_text": "</s><s><s><s>1China5Brazil10India15Mexico2025Argentina3019902000102230tSources: IMF, S&P Global** terms |Forecast</s>",
+          "parsed": {
+            "<OCR>": "1China5Brazil10India15Mexico2025Argentina3019902000102230tSources: IMF, S&P Global** terms |Forecast"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 0.094793,
+          "generated_tokens": 8,
+          "peak_gpu_allocated_mib": 1789.02,
+          "raw_text": "</s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "image_size": [
+        1199,
+        1796
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 0.548809,
+          "generated_tokens": 63,
+          "peak_gpu_allocated_mib": 1789.838,
+          "raw_text": "</s><s>Two men are playing basketball in a stadium. One of the men is wearing a white and red jersey with the number 0 on it. He has long black hair and tattoos on his arms. The basketball is in the basket that is red and white. There are people in the stands watching the game.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "Two men are playing basketball in a stadium. One of the men is wearing a white and red jersey with the number 0 on it. He has long black hair and tattoos on his arms. The basketball is in the basket that is red and white. There are people in the stands watching the game."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 0.328109,
+          "generated_tokens": 37,
+          "peak_gpu_allocated_mib": 1789.012,
+          "raw_text": "</s><s><s><s>BULLSULTRABulls guard Colby White ducks the ball over Spurs center Victor Webbanyama during the final minute of the game.</s>",
+          "parsed": {
+            "<OCR>": "BULLSULTRABulls guard Colby White ducks the ball over Spurs center Victor Webbanyama during the final minute of the game."
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 0.290944,
+          "generated_tokens": 30,
+          "peak_gpu_allocated_mib": 1789.838,
+          "raw_text": "</s><s><s>Derrick Rose Chicago Bulls basketball game<loc_0><loc_0><loc_998><loc_998>basketball<loc_18><loc_178><loc_181><loc_305>human face<loc_514><loc_315><loc_648><loc_412><loc_288><loc_503><loc_411><loc_545></s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [
+                [
+                  0.5995000004768372,
+                  0.8980000019073486,
+                  1197.2015380859375,
+                  1793.3060302734375
+                ],
+                [
+                  22.181499481201172,
+                  320.58599853515625,
+                  217.61849975585938,
+                  548.677978515625
+                ],
+                [
+                  616.885498046875,
+                  566.6380004882812,
+                  777.551513671875,
+                  740.8499755859375
+                ],
+                [
+                  345.9114990234375,
+                  904.2860107421875,
+                  493.38848876953125,
+                  979.718017578125
+                ]
+              ],
+              "labels": [
+                "Derrick Rose Chicago Bulls basketball game",
+                "basketball",
+                "human face",
+                "human face"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "image_size": [
+        445,
+        197
+      ],
+      "tasks": [
+        {
+          "task": "<MORE_DETAILED_CAPTION>",
+          "elapsed_seconds": 0.437273,
+          "generated_tokens": 45,
+          "peak_gpu_allocated_mib": 1789.02,
+          "raw_text": "</s><s><s><s>The image is a square with four squares. Each square has an orange border and each square has a black symbol on it. The symbols are written in a foreign language. The background is light blue.</s>",
+          "parsed": {
+            "<MORE_DETAILED_CAPTION>": "The image is a square with four squares. Each square has an orange border and each square has a black symbol on it. The symbols are written in a foreign language. The background is light blue."
+          }
+        },
+        {
+          "task": "<OCR>",
+          "elapsed_seconds": 0.218676,
+          "generated_tokens": 22,
+          "peak_gpu_allocated_mib": 1789.83,
+          "raw_text": "</s><s><s><s>中国有限公司成的有</s>",
+          "parsed": {
+            "<OCR>": "中国有限公司成的有"
+          }
+        },
+        {
+          "task": "<DENSE_REGION_CAPTION>",
+          "elapsed_seconds": 0.097661,
+          "generated_tokens": 8,
+          "peak_gpu_allocated_mib": 1789.02,
+          "raw_text": "</s><s><s>No object detected.</s>",
+          "parsed": {
+            "<DENSE_REGION_CAPTION>": {
+              "bboxes": [],
+              "labels": []
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "output_health": {
+    "task_outputs": 15,
+    "nonempty_raw_outputs": 15,
+    "unicode_replacement_characters": 0,
+    "dense_region_items": 5,
+    "dense_region_nonempty_items": 1,
+    "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+  }
+}

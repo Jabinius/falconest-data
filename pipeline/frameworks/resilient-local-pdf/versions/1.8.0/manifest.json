@@ -1,0 +1,50 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.8.0",
+    "status":  "development-scan-paddle-primary-not-promoted",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "disabled-during-measured-inference"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA for Paddle scan primary; Docling is a local failure closure"
+                 },
+    "modes":  [
+                  "adaptive-document-type-route"
+              ],
+    "default_mode":  "adaptive-document-type-route",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "pdf-object-layer"
+                ],
+    "offline":  true,
+    "selection_contract":  {
+                               "probe":  "pypdf native non-space character count per page",
+                               "scan_candidate_threshold_characters":  20,
+                               "scan_or_mixed_route":  "paddleocr-vl@3.7.0/paddle-vl-vllm for scan-like pages; Docling 2.115 is invoked only if Paddle fails",
+                               "born_digital_route":  "opendataloader-pdf@2.5.0/local-fast plus Paddle only on Gold-free risk pages",
+                               "probe_failure_route":  "docling@2.115.0/standard-accurate",
+                               "hard_budget_seconds_per_page":  18.0,
+                               "all_pages_remain_in_scope":  true,
+                               "paddle_failure_closes_to_docling":  true,
+                               "specialist_replaces_primary_automatically":  true,
+                               "replacement_scope":  "scan-like pages selected without Gold",
+                               "gold_used_at_runtime":  false
+                           },
+    "derivation_evidence":  {
+                                "sealed_holdout_diagnostic":  "xfund-round1-20260805 resilient-v1.7",
+                                "observed_problem":  "Docling editable-character gate passed 20/20 pages but strict annotated-span recall was 19.37%",
+                                "opened_holdout_reused_for_acceptance":  false
+                            },
+    "compatibility_note":  "Development candidate. The opened XFUND round-1 may be used only as diagnostic evidence; v1.8 must be frozen and evaluated on a new unseen holdout before promotion."
+}

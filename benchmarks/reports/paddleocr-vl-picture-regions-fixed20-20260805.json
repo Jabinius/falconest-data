@@ -1,0 +1,1380 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_AWAITING_HUMAN_GOLD",
+  "experiment": "paddleocr-vl-picture-regions-fixed20",
+  "created_at": "2026-08-05T10:05:46.240466+00:00",
+  "score_eligible": false,
+  "promoted": false,
+  "holdout": false,
+  "claim_boundary": "Fixed-input OCR/chart output collection only. Nonempty output and runtime are not accuracy; promotion requires two-reviewer region Gold.",
+  "selection_leakage_guard": "Only id, page_id, image basename/hash, and attributes are loaded; reference_candidate and reviewer drafts are excluded.",
+  "model": {
+    "repository": "PaddlePaddle/PaddleOCR-VL-1.6",
+    "revision": "66317acc4c9fc17bd154591ce650735cd2855f3e",
+    "server": "vLLM 0.12.0 candidate",
+    "endpoint": "http://127.0.0.1:8118/v1",
+    "execution_transport": "container-local OpenAI-compatible HTTP",
+    "trust_remote_code": true,
+    "container_image": "falconest/paddleocr-vllm:0.12.0-candidate"
+  },
+  "generation": {
+    "ocr_prompt": "OCR:",
+    "chart_prompt": "Chart Recognition:",
+    "chart_item_id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+    "max_tokens": 2048,
+    "temperature": 0
+  },
+  "gold_dependency": {
+    "manifest": "/tmp/falconest-picture20-20260805/manifest.json",
+    "human_verified": false,
+    "required_independent_reviewers": 2
+  },
+  "input_count": 20,
+  "inputs": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-PPT_linear-algebra-primer_page_007-2-2757a8205a782a98.jpg",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-color_textbook_-1-1-_page_067-6-8da674d069766016.jpg",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_with_img",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185-1",
+      "page_id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520-6636d364f309f2b1.jpg",
+      "image_sha256": "957f82d20e01ab146c9e500d1e2f5880427c033f873b883fc7dbb3039d45c1f5",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_omission_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_42351289.pdf_1-30",
+      "page_id": "jiaocaineedrop_42351289.pdf_1",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-jiaocaineedrop_42351289.pdf_1-30-6b21215823d03921.jpg",
+      "image_sha256": "21b3c4f10bc54dc52bc1656ea172a7d366cd0cb5e4eb977dc46b4024c6f63cf2",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2124-21",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-jiaocaineedrop_jiaocai_needrop_en_2124-21-34454432ecaea675.jpg",
+      "image_sha256": "346cd88a2f880e2af9b5a2dbc2a971799c6b35da525674c041c21aba5a219344",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2360-28",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-jiaocaineedrop_jiaocai_needrop_en_2360-28-816cb652c6be0e87.jpg",
+      "image_sha256": "8239a3c1f78d2eeaaed4b047966d97041080f20d075784244fbd6b7fa1ff3ca6",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_3713-8",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-jiaocaineedrop_jiaocai_needrop_en_3713-8-5ceb024bc25ccfd9.jpg",
+      "image_sha256": "596530fa710754198289ac271373ea5496a2c96be115b1f39e5a0d26be694cff",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "watermark"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-magazine_TheEconomist.2024.03.02_page_028-11-3884c3f7d4e50a0a.jpg",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.09_page_029-11",
+      "page_id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-magazine_TheEconomist.2024.03.09_page_029-11-97e84d88328dd292.jpg",
+      "image_sha256": "c0b19d33a83ca971b75f130937050725ea49c3566427719488fc992041086456",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-newspaper_Chicago-Tribune_0801-magazinesclubnew_pa-ec4f196dbd4e0b3a.jpg",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-notes_9e951846094758afac08c620144e3a76_9-14",
+      "page_id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-notes_9e951846094758afac08c620144e3a76_9-14-c17c0f467253e7ec.jpg",
+      "image_sha256": "b95ad65ee53c5f1869a1d5ddabd834249bdd8ba1bbcaab48177a6cee06031848",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9",
+      "page_id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9-98e46647b658edb9.jpg",
+      "image_sha256": "2e12b4aaf3a7a370549abcf2755df31c71ecc73e218452993825d663d6ef4f7b",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8",
+      "page_id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8-e36592cbb468a4f2.jpg",
+      "image_sha256": "1ba42a02f0beaab129851d3e356a75ca86d347717d73bc2111549f6cdf64a55c",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "other",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6-26bc8b376dbf8cbf.jpg",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4",
+      "page_id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4-a231adb7b933c75c.jpg",
+      "image_sha256": "feac6e6d940aa23a57dadae7f105167eb78175ddc66a5c984215d12f19d49381",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      }
+    },
+    {
+      "id": "image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936j645",
+      "page_id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936-0102be7a2baf0765.jpg",
+      "image_sha256": "4f5ba8de808f67b7b47bd81c86bee2cc43c92fae31c2e7196fb4ad304a8435c1",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      }
+    },
+    {
+      "id": "image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_12",
+      "page_id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_1-d3ed09f7aa8baaea.jpg",
+      "image_sha256": "b98aafce725f9be91c3d4fcff315d3935e0f1d20727cc6ab8d2d57f84430e58e",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      }
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-7",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f44-edc0a27d2cecc4c2.jpg",
+      "image_sha256": "fe5952edfa5fcc08c12ad9f1a983e71372675fcebd6e780a4160a4295c344ac2",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-yanbaor2_yanbaoPPT_916-7",
+      "page_id": "yanbaor2_yanbaoPPT_916",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-yanbaor2_yanbaoPPT_916-7-599c0bd34a45bdf7.jpg",
+      "image_sha256": "9bed459f188b893e9a1c7d30ac5ecbe090e9e1ab9843a71cb1323b7718528567",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      }
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-6",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_path": "/tmp/falconest-picture20-20260805/images/image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f44-d9e0279dc6ace7c6.jpg",
+      "image_sha256": "b9ca60d4e2a0ba6e008616e74ddf379cf694b344ed1d91bd30f93391110e1a72",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "image-PPT_linear-algebra primer_page_007-2",
+      "page_id": "PPT_linear-algebra primer_page_007",
+      "image_sha256": "3cc1760061da2b8bd160dcccb00ccb06d821221eb270147611dd780bec479186",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.469017,
+          "text": "\\(x_2\\)\n\n\\(x_1\\)",
+          "response": {
+            "id": "chatcmpl-9fa0194c6b7c54e0",
+            "object": "chat.completion",
+            "created": 1785924346,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "\\(x_2\\)\n\n\\(x_1\\)",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 749,
+              "total_tokens": 762,
+              "completion_tokens": 13,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067-6",
+      "page_id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image_sha256": "f11a1e214cff439d58f28a3d203f105650937c1cd85067f223150ef9372148f1",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.141196,
+          "text": "\\(\\uparrow^{13}\\)\n\n\\(\\uparrow m\\)\n\n\\(\\uparrow^{2}\\)\n\n\\(\\uparrow^{1}\\)",
+          "response": {
+            "id": "chatcmpl-91638fd2d168c9d6",
+            "object": "chat.completion",
+            "created": 1785924346,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "\\(\\uparrow^{13}\\)\n\n\\(\\uparrow m\\)\n\n\\(\\uparrow^{2}\\)\n\n\\(\\uparrow^{1}\\)",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "total_tokens": 199,
+              "completion_tokens": 34,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185-1",
+      "page_id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image_sha256": "957f82d20e01ab146c9e500d1e2f5880427c033f873b883fc7dbb3039d45c1f5",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.196626,
+          "text": "内蒙古，7.5%\n河南，6.2%\n山西，17.1%\n宁夏，5.3%\n陕西，23.9%\n甘肃，28.9%\n青海，11.1%",
+          "response": {
+            "id": "chatcmpl-abe9140e44845b52",
+            "object": "chat.completion",
+            "created": 1785924346,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "内蒙古，7.5%\n河南，6.2%\n山西，17.1%\n宁夏，5.3%\n陕西，23.9%\n甘肃，28.9%\n青海，11.1%",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 301,
+              "total_tokens": 354,
+              "completion_tokens": 53,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_42351289.pdf_1-30",
+      "page_id": "jiaocaineedrop_42351289.pdf_1",
+      "image_sha256": "21b3c4f10bc54dc52bc1656ea172a7d366cd0cb5e4eb977dc46b4024c6f63cf2",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.103649,
+          "text": "A_{1}\nB\nC\nD_{(A_{2})}\nF\nA_{1}\nE",
+          "response": {
+            "id": "chatcmpl-8a4389685ef14e39",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "A_{1}\nB\nC\nD_{(A_{2})}\nF\nA_{1}\nE",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 157,
+              "total_tokens": 182,
+              "completion_tokens": 25,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2124-21",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image_sha256": "346cd88a2f880e2af9b5a2dbc2a971799c6b35da525674c041c21aba5a219344",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.050499,
+          "text": "八月二日",
+          "response": {
+            "id": "chatcmpl-8eacc5bd19a3f225",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "八月二日",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 181,
+              "total_tokens": 185,
+              "completion_tokens": 4,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_2360-28",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image_sha256": "8239a3c1f78d2eeaaed4b047966d97041080f20d075784244fbd6b7fa1ff3ca6",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.122007,
+          "text": "原价 2300 元\n现价 2000 元\n原价 4300 元\n降价 500 元",
+          "response": {
+            "id": "chatcmpl-befdf37290fb3b62",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "原价 2300 元\n现价 2000 元\n原价 4300 元\n降价 500 元",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 163,
+              "total_tokens": 195,
+              "completion_tokens": 32,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-jiaocaineedrop_jiaocai_needrop_en_3713-8",
+      "page_id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image_sha256": "596530fa710754198289ac271373ea5496a2c96be115b1f39e5a0d26be694cff",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.100688,
+          "text": "忠实的 事情  \n清新的 向导  \n有趣的 杯子  \n普通的 空气",
+          "response": {
+            "id": "chatcmpl-9755db8a6ee7f309",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "忠实的 事情  \n清新的 向导  \n有趣的 杯子  \n普通的 空气",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 166,
+              "total_tokens": 187,
+              "completion_tokens": 21,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.02_page_028-11",
+      "page_id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image_sha256": "4051dbaf8694768681b6a008f9983a7bd15f440ca30a45d10adc0ee8f815428c",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.370208,
+          "text": "China\nIndia\nBrazil\nMexico\nArgentina\n1990 | 10\n2000 | 10\n2010 | 12\n2022 | 10\n30† | 11\n30",
+          "response": {
+            "id": "chatcmpl-9159e35ffc5ac521",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "China\nIndia\nBrazil\nMexico\nArgentina\n1990 | 10\n2000 | 10\n2010 | 12\n2022 | 10\n30† | 11\n30",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1243,
+              "total_tokens": 1302,
+              "completion_tokens": 59,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        },
+        {
+          "prompt": "Chart Recognition:",
+          "elapsed_seconds": 0.377636,
+          "text": "  | China | Brazil | India | Mexico | Argentina\n1990 | 8 | 10 | 17 | 14 | 26\n2000 | 10 | 10 | 16 | 21 | 29\n10 | 11 | 12 | 10 | 14 | 27\n22 | 10 | 11 | 13 | 15 | 26\n30† | 10 | 12 | 14 | 14 | 24",
+          "response": {
+            "id": "chatcmpl-ae77df586f7e7282",
+            "object": "chat.completion",
+            "created": 1785924347,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "  | China | Brazil | India | Mexico | Argentina\n1990 | 8 | 10 | 17 | 14 | 26\n2000 | 10 | 10 | 16 | 21 | 29\n10 | 11 | 12 | 10 | 14 | 27\n22 | 10 | 11 | 13 | 15 | 26\n30† | 10 | 12 | 14 | 14 | 24",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1243,
+              "total_tokens": 1374,
+              "completion_tokens": 131,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-magazine_TheEconomist.2024.03.09_page_029-11",
+      "page_id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image_sha256": "c0b19d33a83ca971b75f130937050725ea49c3566427719488fc992041086456",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.818781,
+          "text": "Bribes paid, $m\nGross profits from bribes, $m\nTotal fine, $m\nOdebrecht 2001-16\n788\n3,336\n2,600\nBribes paid to: Angola, Argentina, Brazil, Colombia, Dominican Republic, Ecuador, Guatemala, Mexico, Mozambique, Panama, Peru, Venezuela\nFines paid to: Brazil, Switzerland, United States\nSiemens 1996-2007\n1,400\n1,100\n1,600\nBribes paid to: Argentina, Bangladesh, China, Iraq, Israel, Mexico, Nigeria, Russia, Venezuela, Vietnam\nFines paid to: Germany, United States\nSociété Générale and Legg Mason 2004-11\n91\n523\n860\nBribes paid to: Libya\nFines paid to: France, United States\nSource: \"The ways of corruption in infrastructure: lessons",
+          "response": {
+            "id": "chatcmpl-b8f1ee0a3f8f2303",
+            "object": "chat.completion",
+            "created": 1785924348,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "Bribes paid, $m\nGross profits from bribes, $m\nTotal fine, $m\nOdebrecht 2001-16\n788\n3,336\n2,600\nBribes paid to: Angola, Argentina, Brazil, Colombia, Dominican Republic, Ecuador, Guatemala, Mexico, Mozambique, Panama, Peru, Venezuela\nFines paid to: Brazil, Switzerland, United States\nSiemens 1996-2007\n1,400\n1,100\n1,600\nBribes paid to: Argentina, Bangladesh, China, Iraq, Israel, Mexico, Nigeria, Russia, Venezuela, Vietnam\nFines paid to: Germany, United States\nSociété Générale and Legg Mason 2004-11\n91\n523\n860\nBribes paid to: Libya\nFines paid to: France, United States\nSource: \"The ways of corruption in infrastructure: lessons",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1245,
+              "total_tokens": 1469,
+              "completion_tokens": 224,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-newspaper_Chicago Tribune_0801@magazinesclubnew_page_032-2",
+      "page_id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image_sha256": "0b33455da014836866601b1b921640a1c34e78d4223e60e8a767c969a6a0ed0f",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.233082,
+          "text": "ULTRA\nRULLS\nO\nULTRA",
+          "response": {
+            "id": "chatcmpl-a223052bf58e28e8",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "ULTRA\nRULLS\nO\nULTRA",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1260,
+              "total_tokens": 1272,
+              "completion_tokens": 12,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-notes_9e951846094758afac08c620144e3a76_9-14",
+      "page_id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image_sha256": "b95ad65ee53c5f1869a1d5ddabd834249bdd8ba1bbcaab48177a6cee06031848",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.112565,
+          "text": "到比例，就反应到相比D\\(^{2}\\)E",
+          "response": {
+            "id": "chatcmpl-a77c0f9576fa42c1",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "到比例，就反应到相比D\\(^{2}\\)E",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 496,
+              "total_tokens": 511,
+              "completion_tokens": 15,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95-box_id_9",
+      "page_id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image_sha256": "2e12b4aaf3a7a370549abcf2755df31c71ecc73e218452993825d663d6ef4f7b",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.06654,
+          "text": "风池\n大椎\n肺俞\n曲池",
+          "response": {
+            "id": "chatcmpl-be2747335238bd55",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "风池\n大椎\n肺俞\n曲池",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 167,
+              "total_tokens": 179,
+              "completion_tokens": 12,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-19300c18-7995-4099-a94c-b4c61d7622cb-box_id_8",
+      "page_id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image_sha256": "1ba42a02f0beaab129851d3e356a75ca86d347717d73bc2111549f6cdf64a55c",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.235429,
+          "text": "FSIP\nNETZSCH\nNETZSCH\nFUL SERVICE IN PLACE",
+          "response": {
+            "id": "chatcmpl-840f04e5d29748da",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "FSIP\nNETZSCH\nNETZSCH\nFUL SERVICE IN PLACE",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1261,
+              "total_tokens": 1278,
+              "completion_tokens": 17,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-a70b2ec9-379a-4e83-9f64-852c343ec8cd-box_id_6",
+      "page_id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image_sha256": "f53c40aa88e489bacb525211fcaf5baf89fccb2b6ea094963b508867c58cd34d",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.061094,
+          "text": "中 国 梦\n我 的 梦",
+          "response": {
+            "id": "chatcmpl-b37ecdd9b93e1377",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "中 国 梦\n我 的 梦",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 165,
+              "total_tokens": 175,
+              "completion_tokens": 10,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-b3394f89-fe60-4f69-a0ee-aca79889950d-box_id_4",
+      "page_id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image_sha256": "feac6e6d940aa23a57dadae7f105167eb78175ddc66a5c984215d12f19d49381",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 1.419417,
+          "text": "$$G_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad m \\quad} G_1$$\n$$(t, \\mathrm{id}_{G_1}) \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\cong \\left. \\right. \\cong \\left| (t, \\mathrm{id}_{G_1}) \\right.$$\n$$G_0 \\times_{G_0}^{\\mathrm{id},t} G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{G_0} \\times G_0 \\, m} G_0 \\times_{G_0}^{\\mathrm{id},t} G_1$$\n$$a \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| a \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$A \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{A} \\times G_0 \\, m} A \\times G_0 \\, G_1$$\n$$i_A \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| i_A \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{VG_1} \\times G_0 \\, m} VG_1 \\times G_0 \\, G_1$$\n$$\\beta_{VG_1} \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| \\beta_{VG_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad \\beta_{VG_1} \\quad} VG_1$$",
+          "response": {
+            "id": "chatcmpl-8999db0f7cd92e64",
+            "object": "chat.completion",
+            "created": 1785924349,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "$$G_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad m \\quad} G_1$$\n$$(t, \\mathrm{id}_{G_1}) \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\cong \\left. \\right. \\cong \\left| (t, \\mathrm{id}_{G_1}) \\right.$$\n$$G_0 \\times_{G_0}^{\\mathrm{id},t} G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{G_0} \\times G_0 \\, m} G_0 \\times_{G_0}^{\\mathrm{id},t} G_1$$\n$$a \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| a \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$A \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{A} \\times G_0 \\, m} A \\times G_0 \\, G_1$$\n$$i_A \\times G_0 \\, \\mathrm{id}_{G_2} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| i_A \\times G_0 \\, \\mathrm{id}_{G_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\times G_0 \\, G_1 \\xrightarrow{\\mathrm{id}_{VG_1} \\times G_0 \\, m} VG_1 \\times G_0 \\, G_1$$\n$$\\beta_{VG_1} \\times G_0 \\, \\mathrm{id}_{G_1} \\left| \\right. \\left. \\right. \\left. \\downarrow \\right. \\left| \\beta_{VG_1} \\right.$$\n$$VG_1 \\times G_0 \\, G_1 \\xrightarrow{\\quad \\beta_{VG_1} \\quad} VG_1$$",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 741,
+              "total_tokens": 1226,
+              "completion_tokens": 485,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16-box-n936j645",
+      "page_id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image_sha256": "4f5ba8de808f67b7b47bd81c86bee2cc43c92fae31c2e7196fb4ad304a8435c1",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.047584,
+          "text": "🍎",
+          "response": {
+            "id": "chatcmpl-a4387edab83ccb2d",
+            "object": "chat.completion",
+            "created": 1785924351,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "🍎",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 157,
+              "total_tokens": 162,
+              "completion_tokens": 5,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97-box_id_12",
+      "page_id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image_sha256": "b98aafce725f9be91c3d4fcff315d3935e0f1d20727cc6ab8d2d57f84430e58e",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.082601,
+          "text": "\\(\\rho\\)\n\n\\(\\theta\\)\n\n\\(\\theta\\)",
+          "response": {
+            "id": "chatcmpl-b93fe08be7cfb943",
+            "object": "chat.completion",
+            "created": 1785924351,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "\\(\\rho\\)\n\n\\(\\theta\\)\n\n\\(\\theta\\)",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 167,
+              "total_tokens": 184,
+              "completion_tokens": 17,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-7",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_sha256": "fe5952edfa5fcc08c12ad9f1a983e71372675fcebd6e780a4160a4295c344ac2",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.68174,
+          "text": "忠实中超球迷 58%\n\n中超官方线上平台 53%\n\n对于特许产品的销售，中超官方平台仍然受到青睐\n\n赞助商官方线上平台 20%\n\n2020年近60%的中超球迷倾向于使用中超官方线上平台进行购买\n\n俱乐部官方线上平台 12%\n\n14%\n\n同时受疫情影响，线下相关的购买渠道偏好度降低\n\n线下比赛日购买 5%\n\n4%\n\n直播分销购买 4%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可\n\n线下非比赛日购买 1%\n\n1%\n\n直播分销购买 7%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可",
+          "response": {
+            "id": "chatcmpl-9a730685a7bcaa11",
+            "object": "chat.completion",
+            "created": 1785924351,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "忠实中超球迷 58%\n\n中超官方线上平台 53%\n\n对于特许产品的销售，中超官方平台仍然受到青睐\n\n赞助商官方线上平台 20%\n\n2020年近60%的中超球迷倾向于使用中超官方线上平台进行购买\n\n俱乐部官方线上平台 12%\n\n14%\n\n同时受疫情影响，线下相关的购买渠道偏好度降低\n\n线下比赛日购买 5%\n\n4%\n\n直播分销购买 4%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可\n\n线下非比赛日购买 1%\n\n1%\n\n直播分销购买 7%\n\n直播分销的销售方式尚未得到中超球迷的关注和认可",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1289,
+              "total_tokens": 1460,
+              "completion_tokens": 171,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_yanbaoPPT_916-7",
+      "page_id": "yanbaor2_yanbaoPPT_916",
+      "image_sha256": "9bed459f188b893e9a1c7d30ac5ecbe090e9e1ab9843a71cb1323b7718528567",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.184475,
+          "text": "",
+          "response": {
+            "id": "chatcmpl-93d4e7b2e60a3781",
+            "object": "chat.completion",
+            "created": 1785924351,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1260,
+              "total_tokens": 1261,
+              "completion_tokens": 1,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "image-yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65-6",
+      "page_id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image_sha256": "b9ca60d4e2a0ba6e008616e74ddf379cf694b344ed1d91bd30f93391110e1a72",
+      "tasks": [
+        {
+          "prompt": "OCR:",
+          "elapsed_seconds": 0.646726,
+          "text": "忠实中超球迷 泛中超球迷\n运动服装 70%\n运动服装是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n纪念品及配饰 49%\n球队球衣 39%\n其他服饰 48%\n运动鞋类 70%\n运动鞋类是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n球迷更加偏好风格更加多样、自由的运动服饰\n近50%忠实中超球迷愿意购买电子产品、纪念品及配饰等周边衍生产品\n功能性日用品 28%\n功能性日用品 25%",
+          "response": {
+            "id": "chatcmpl-9daa4f76ddd17994",
+            "object": "chat.completion",
+            "created": 1785924352,
+            "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+            "choices": [
+              {
+                "index": 0,
+                "message": {
+                  "role": "assistant",
+                  "content": "忠实中超球迷 泛中超球迷\n运动服装 70%\n运动服装是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n纪念品及配饰 49%\n球队球衣 39%\n其他服饰 48%\n运动鞋类 70%\n运动鞋类是最受欢迎的品类，其次与中超元素相关的电子配件、纪念品及配饰等也受到忠实中超球迷的追捧\n球迷更加偏好风格更加多样、自由的运动服饰\n近50%忠实中超球迷愿意购买电子产品、纪念品及配饰等周边衍生产品\n功能性日用品 28%\n功能性日用品 25%",
+                  "refusal": null,
+                  "annotations": null,
+                  "audio": null,
+                  "function_call": null,
+                  "tool_calls": [],
+                  "reasoning": null,
+                  "reasoning_content": null
+                },
+                "logprobs": null,
+                "finish_reason": "stop",
+                "stop_reason": null,
+                "token_ids": null
+              }
+            ],
+            "service_tier": null,
+            "system_fingerprint": null,
+            "usage": {
+              "prompt_tokens": 1289,
+              "total_tokens": 1458,
+              "completion_tokens": 169,
+              "prompt_tokens_details": null
+            },
+            "prompt_logprobs": null,
+            "prompt_token_ids": null,
+            "kv_transfer_params": null
+          }
+        }
+      ]
+    }
+  ],
+  "runtime": {
+    "served_models": [
+      "PaddlePaddle/PaddleOCR-VL-1.6"
+    ],
+    "experiment_seconds": 6.532206,
+    "task_count": 21
+  },
+  "output_health": {
+    "task_outputs": 21,
+    "nonempty_outputs": 20,
+    "unicode_replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_HUMAN_GOLD"
+  }
+}

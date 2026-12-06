@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "status": "VISUAL_QA_PASSED",
+  "claim_boundary": "Representative source visual inspection only. This is not a converter score and does not prove semantic accuracy or real-world generalization.",
+  "challenge_root": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\challenges\\pdf-richtext-adversarial-v1.2",
+  "renderer": "Poppler pdftoppm",
+  "render_warning": "Poppler emitted missing display-font warnings while rendering long-mixed-p050; the rendered page was inspected and contained no tofu glyphs, clipping, or missing visible content.",
+  "inspected": [
+    {
+      "document": "mixed-script-adversarial-13.pdf",
+      "page": 1,
+      "render": "benchmarks/renders/pdf-richtext-adversarial-v1.2-visual-qa-20260731/mixed-p001.png",
+      "checks": {
+        "mixed_scripts_visible": true,
+        "rtl_visual_order_valid": true,
+        "formula_visible": true,
+        "table_complete": true,
+        "raster_figure_complete": true,
+        "link_visible": true,
+        "form_fields_visible": true,
+        "style_panel_complete": true,
+        "underline_below_text": true,
+        "no_tofu_or_clipping": true
+      }
+    },
+    {
+      "document": "mixed-script-adversarial-13.pdf",
+      "page": 13,
+      "render": "benchmarks/renders/pdf-richtext-adversarial-v1.2-visual-qa-20260731/mixed-p013.png",
+      "checks": {
+        "mixed_scripts_visible": true,
+        "rtl_visual_order_valid": true,
+        "formula_visible": true,
+        "table_complete": true,
+        "raster_figure_complete": true,
+        "link_visible": true,
+        "form_fields_visible": true,
+        "style_panel_complete": true,
+        "underline_below_text": true,
+        "no_tofu_or_clipping": true
+      }
+    },
+    {
+      "document": "long-mixed-100.pdf",
+      "page": 50,
+      "render": "benchmarks/renders/pdf-richtext-adversarial-v1.2-visual-qa-20260731/long-mixed-p050.png",
+      "checks": {
+        "page_token_visible": true,
+        "continuity_tokens_visible": true,
+        "mixed_script_text_visible": true,
+        "formula_visible": true,
+        "figure_complete": true,
+        "records_complete": true,
+        "no_tofu_or_clipping": true
+      }
+    }
+  ],
+  "passed": true
+}

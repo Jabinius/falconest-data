@@ -1,0 +1,262 @@
+{
+  "schema_version": "olmocr-holdout-seal-v1",
+  "status": "SEALED_FAILED_ACCEPTANCE",
+  "sealed_at": "2026-08-04T02:10:13.718630+00:00",
+  "policy_id": "olmocr-holdout-round1-resilient-v1.4-page-fusion",
+  "policy": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\policies\\olmocr-holdout-round1-resilient-v1.4-page-fusion.json",
+  "policy_sha256": "9b1bf9ffe43068b73caafcd35bf3957809f0983014fbeb3e40441ce55b295809",
+  "experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\experiment.json",
+  "experiment_sha256": "cdf287d573f3ae2008fe96b921d01721838c548e2fda881f7e83fa0cde57e408",
+  "report": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\olmocr-holdout-round1-resilient-v1.4-page-fusion-20260804.json",
+  "report_sha256": "a8584469951e4a1248b9207068e4dc455763436cc6dd43cf32bd666f139fae15",
+  "predictions": [
+    {
+      "id": "c35877d60c37b3372840",
+      "category": "arxiv_math",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\arxiv_math\\2503.03949_pg1.md",
+      "bytes": 4521,
+      "sha256": "c380cad167174387223657695de4b51952e34ade9c736b98a1cb1e4152219ab9",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "id": "c3d3617ad61a399ca9c9",
+      "category": "headers_footers",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\headers_footers\\04cea54b5e3d95140c36cfa315a41be27b2434f9_page_1_processed.md",
+      "bytes": 3224,
+      "sha256": "83d40521e442e4d007b6b3fe9a0e3f864c33d62cf7662d43fb289189640de274",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "6e9194ba9cf43a1c3b13",
+      "category": "long_tiny_text",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\long_tiny_text\\17_pg2_pg1.md",
+      "bytes": 14533,
+      "sha256": "80bcb4e83e707acbdfcd9a5c10f72c8fd28d8107eb220890ab8ec0a434983ef6",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "id": "040424bdfb6b1372e1c5",
+      "category": "multi_column",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\multi_column\\0b2e551bbc33b030f810311118e2088d7ae3_page_9_pg1.md",
+      "bytes": 401019,
+      "sha256": "8c75b5fe215bbe1fbc87f0ebd9417211e0d8fe650f88fddc207a589d4601c675",
+      "status": "COMPLETED"
+    },
+    {
+      "id": "1e56af5c8775efcde377",
+      "category": "old_scans",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\old_scans\\15.md",
+      "bytes": 439,
+      "sha256": "a3cd98caa9ff10178217cdd0536cfbb7894429bc8d21b052b42ec3278fefbd6b",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "id": "6de6ab2608c49d726b9b",
+      "category": "old_scans_math",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\old_scans_math\\3_pg634.md",
+      "bytes": 2575,
+      "sha256": "d9c3c406212724104d2d7b2c585982777d4af87bc14994dff733229799ad0072",
+      "status": "NEEDS_REVIEW"
+    },
+    {
+      "id": "6ff97d88cded47738bc9",
+      "category": "table_tests",
+      "path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-holdout-round1-20260804\\resilient-local-pdf-semantic-first-page-fusion\\outputs\\pdfs\\tables\\0953927d7a3f032c46a2e6d0ead837398a0b_pg20.md",
+      "bytes": 3179,
+      "sha256": "c99fb072ca1c3326d2d64dd4624d405ee4df96cfb87ff137a9b0b2592c4ea40d",
+      "status": "COMPLETED"
+    }
+  ],
+  "routes": [
+    {
+      "id": "c35877d60c37b3372840",
+      "category": "arxiv_math",
+      "selected": "opendataloader-pdf",
+      "scan_candidate_pages": [],
+      "gold_used": false
+    },
+    {
+      "id": "c3d3617ad61a399ca9c9",
+      "category": "headers_footers",
+      "selected": "opendataloader-pdf",
+      "scan_candidate_pages": [],
+      "gold_used": false
+    },
+    {
+      "id": "6e9194ba9cf43a1c3b13",
+      "category": "long_tiny_text",
+      "selected": "paddleocr-vl",
+      "scan_candidate_pages": [
+        1
+      ],
+      "gold_used": false
+    },
+    {
+      "id": "040424bdfb6b1372e1c5",
+      "category": "multi_column",
+      "selected": "opendataloader-pdf",
+      "scan_candidate_pages": [],
+      "gold_used": false
+    },
+    {
+      "id": "1e56af5c8775efcde377",
+      "category": "old_scans",
+      "selected": "paddleocr-vl",
+      "scan_candidate_pages": [
+        1
+      ],
+      "gold_used": false
+    },
+    {
+      "id": "6de6ab2608c49d726b9b",
+      "category": "old_scans_math",
+      "selected": "paddleocr-vl",
+      "scan_candidate_pages": [
+        1
+      ],
+      "gold_used": false
+    },
+    {
+      "id": "6ff97d88cded47738bc9",
+      "category": "table_tests",
+      "selected": "opendataloader-pdf",
+      "scan_candidate_pages": [],
+      "gold_used": false
+    }
+  ],
+  "evaluation_attempts": [
+    {
+      "runtime": ".venv/Scripts/python.exe",
+      "status": "FAILED_BEFORE_SCORING",
+      "error": "ModuleNotFoundError: fuzzysearch",
+      "predictions_regenerated": false
+    },
+    {
+      "runtime": "frameworks/olmocr-bench-evaluator/.venv/Scripts/python.exe",
+      "status": "COMPLETED",
+      "predictions_regenerated": false
+    }
+  ],
+  "evaluator_artifacts": [
+    {
+      "path": "scripts/evaluate_olmocr_subset.py",
+      "sha256": "6396c77a4efbb30a2dff6754777164b178abc4497c41b7f3327f9e308c73fc0b"
+    },
+    {
+      "path": "pipeline/validation/olmocr_bench.py",
+      "sha256": "91febbcaa18ab7a16cf4f333a222f6b3721dc8c70787c539b7223b5a1552857f"
+    },
+    {
+      "path": "frameworks/olmocr-bench-evaluator/requirements-lock.txt",
+      "sha256": "18d8a9a23660d3fd836d4b1dc680142550c91d2cf31e2dc6684dead7a3e9f9e2"
+    },
+    {
+      "path": "frameworks/olmocr-bench-evaluator/versions/f7cfe4c/manifest.json",
+      "sha256": "8b29be3ab19794bda49a817c3b55c8f1b3516edf305b72c2d655da07ec6ca9f7"
+    }
+  ],
+  "summary": {
+    "expected_pages": 7,
+    "present_pages": 7,
+    "missing_page_count": 0,
+    "missing_outputs": [],
+    "invalid_utf8_page_count": 0,
+    "invalid_utf8_outputs": [],
+    "total_tests": 110,
+    "passed": 35,
+    "failed": 75,
+    "score": 0.3181818181818182,
+    "verified": {
+      "total": 110,
+      "passed": 35,
+      "failed": 75,
+      "score": 0.3181818181818182
+    },
+    "by_category": {
+      "arxiv_math": {
+        "total": 2,
+        "passed": 0,
+        "failed": 2,
+        "score": 0.0
+      },
+      "headers_footers": {
+        "total": 12,
+        "passed": 2,
+        "failed": 10,
+        "score": 0.16666666666666666
+      },
+      "long_tiny_text": {
+        "total": 39,
+        "passed": 2,
+        "failed": 37,
+        "score": 0.05128205128205128
+      },
+      "multi_column": {
+        "total": 5,
+        "passed": 0,
+        "failed": 5,
+        "score": 0.0
+      },
+      "old_scans": {
+        "total": 8,
+        "passed": 6,
+        "failed": 2,
+        "score": 0.75
+      },
+      "old_scans_math": {
+        "total": 30,
+        "passed": 25,
+        "failed": 5,
+        "score": 0.8333333333333334
+      },
+      "table_tests": {
+        "total": 14,
+        "passed": 0,
+        "failed": 14,
+        "score": 0.0
+      }
+    },
+    "by_test_type": {
+      "absent": {
+        "total": 14,
+        "passed": 4,
+        "failed": 10,
+        "score": 0.2857142857142857
+      },
+      "math": {
+        "total": 32,
+        "passed": 25,
+        "failed": 7,
+        "score": 0.78125
+      },
+      "order": {
+        "total": 7,
+        "passed": 1,
+        "failed": 6,
+        "score": 0.14285714285714285
+      },
+      "present": {
+        "total": 43,
+        "passed": 5,
+        "failed": 38,
+        "score": 0.11627906976744186
+      },
+      "table": {
+        "total": 14,
+        "passed": 0,
+        "failed": 14,
+        "score": 0.0
+      }
+    },
+    "evaluation_error_count": 0
+  },
+  "acceptance": {
+    "fact_score_100_percent": false,
+    "all_pages_present": true,
+    "valid_utf8": true,
+    "evaluation_errors_zero": true,
+    "passed": false
+  },
+  "next_round_rule": "Do not overwrite or rerun this round. Treat these seven PDFs as diagnostic data after sealing; freeze a new candidate before opening the still-unused OmniDocBench 50-page holdout.",
+  "claim_boundary": "This holdout measures 110 targeted facts on seven difficult one-page PDFs. It does not prove pixel-perfect visual fidelity, image semantics, cross-page reconstruction, universal 100% conversion, or the 100-page time budget."
+}

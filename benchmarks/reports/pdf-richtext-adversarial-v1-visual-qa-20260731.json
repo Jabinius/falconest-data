@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "status": "VISUAL_QA_FAILED",
+  "suite_id": "pdf-richtext-adversarial-v1",
+  "source_structure_validation": {
+    "status": "VALIDATED_SOURCE_STRUCTURE",
+    "report": "benchmarks/reports/pdf-richtext-adversarial-v1-source-validation-20260731.json"
+  },
+  "claim_boundary": "The generated source structure passed integrity checks, but this version is not visually valid and must not be used for converter ranking.",
+  "renderer": {
+    "name": "Poppler pdftoppm",
+    "dpi": 120
+  },
+  "inspected_pages": [
+    "mixed-script-adversarial-13.pdf#page=1",
+    "mixed-script-adversarial-13.pdf#page=13",
+    "cross-page-table-4.pdf#page=1",
+    "cross-page-table-4.pdf#page=4",
+    "long-text-100.pdf#page=50",
+    "long-table-100.pdf#page=50",
+    "long-formula-100.pdf#page=50",
+    "long-mixed-100.pdf#page=50"
+  ],
+  "defects": [
+    {
+      "severity": "blocking",
+      "axis": "rtl",
+      "pages": [
+        "mixed-script-adversarial-13.pdf#page=1",
+        "mixed-script-adversarial-13.pdf#page=13"
+      ],
+      "finding": "Hebrew and Arabic were drawn in logical code-point order without a bidi/shaping engine. Arabic is unjoined and both lines have incorrect visual order."
+    },
+    {
+      "severity": "blocking",
+      "axis": "font_routing",
+      "pages": [
+        "cross-page-table-4.pdf#page=1",
+        "cross-page-table-4.pdf#page=4"
+      ],
+      "finding": "The mixed Chinese/English header was drawn with ArialBold; the Chinese header glyphs render as tofu boxes."
+    },
+    {
+      "severity": "blocking",
+      "axis": "font_routing",
+      "pages": [
+        "long-mixed-100.pdf#page=50"
+      ],
+      "finding": "A simplified Chinese span was drawn through the Traditional Chinese font route and renders as a tofu box."
+    },
+    {
+      "severity": "major",
+      "axis": "math",
+      "pages": [
+        "long-formula-100.pdf#page=50"
+      ],
+      "finding": "The formula stress page uses linear pseudo-math text instead of two-dimensional fractions, limits, superscripts, and matrices; coverage is too weak for the intended claim."
+    },
+    {
+      "severity": "minor",
+      "axis": "font_routing",
+      "pages": [
+        "mixed-script-adversarial-13.pdf#page=1",
+        "mixed-script-adversarial-13.pdf#page=13"
+      ],
+      "finding": "The bilingual signature label routes Chinese characters through Arial and renders as tofu boxes."
+    }
+  ],
+  "passed": false,
+  "ranking_eligible": false,
+  "next_action": "Generate a non-overwriting v1.1 suite with explicit script/font routing, visual-order shaped RTL source spans, and two-dimensional formula layout; repeat structural and visual QA."
+}

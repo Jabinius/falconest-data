@@ -1,0 +1,326 @@
+{
+  "schema_version": "xfund-multilingual-forms-method-matrix-v1",
+  "status": "COMPLETED_DEVELOPMENT_TEXT_SCOPE_ONLY",
+  "created_at": "2026-08-04T01:14:26.180825+00:00",
+  "case": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\xfund-v1.0-multilingual-forms-dev20",
+  "case_manifest_sha256": "b139fe8a5e27603980dfd1d87d1ff47d1759e9d083a81dfa365dab260557fc9e",
+  "source_pdf_sha256": "0faf1899de959a1a4ec54e4707650a50fa462ab000cbe6856a0acb56154f679e",
+  "pages": 20,
+  "languages": [
+    "de",
+    "fr",
+    "it",
+    "pt"
+  ],
+  "gold_scope": [
+    "annotated text spans",
+    "entity labels",
+    "key-value linking relations"
+  ],
+  "not_gold": [
+    "full page reading order",
+    "unannotated decorative text",
+    "tables and cell topology",
+    "font or style identity",
+    "native PDF form controls",
+    "natural-language image semantics"
+  ],
+  "results": [
+    {
+      "run_id": "paddle-v1.3-fresh",
+      "framework": "resilient-local-pdf",
+      "version": "1.3.0",
+      "mode": "semantic-first-scan-document-fallback",
+      "status": "NEEDS_REVIEW",
+      "adapter_seconds": 61.75,
+      "end_to_end_seconds": 68.52895,
+      "pages": 20,
+      "represented_pages": 20,
+      "blocks": 390,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 19,
+        "warn": 3,
+        "fail": 0
+      },
+      "languages": {
+        "de": {
+          "spans": 259,
+          "strict": 179,
+          "caseless": 183,
+          "fuzzy_90": 196,
+          "characters": 6765,
+          "strict_characters": 4015,
+          "fuzzy_90_characters": 5084,
+          "strict_span_recall": 0.6911196911196911,
+          "caseless_span_recall": 0.7065637065637066,
+          "fuzzy_90_span_recall": 0.7567567567567568,
+          "strict_character_weighted_recall": 0.5934959349593496,
+          "fuzzy_90_character_weighted_recall": 0.7515151515151515
+        },
+        "fr": {
+          "spans": 298,
+          "strict": 230,
+          "caseless": 234,
+          "fuzzy_90": 241,
+          "characters": 7609,
+          "strict_characters": 6527,
+          "fuzzy_90_characters": 6837,
+          "strict_span_recall": 0.7718120805369127,
+          "caseless_span_recall": 0.785234899328859,
+          "fuzzy_90_span_recall": 0.8087248322147651,
+          "strict_character_weighted_recall": 0.8577999737153371,
+          "fuzzy_90_character_weighted_recall": 0.8985412012090945
+        },
+        "it": {
+          "spans": 530,
+          "strict": 269,
+          "caseless": 277,
+          "fuzzy_90": 284,
+          "characters": 11494,
+          "strict_characters": 6254,
+          "fuzzy_90_characters": 6856,
+          "strict_span_recall": 0.5075471698113208,
+          "caseless_span_recall": 0.5226415094339623,
+          "fuzzy_90_span_recall": 0.5358490566037736,
+          "strict_character_weighted_recall": 0.5441099704193493,
+          "fuzzy_90_character_weighted_recall": 0.5964851226726988
+        },
+        "pt": {
+          "spans": 697,
+          "strict": 560,
+          "caseless": 561,
+          "fuzzy_90": 586,
+          "characters": 9297,
+          "strict_characters": 6122,
+          "fuzzy_90_characters": 7488,
+          "strict_span_recall": 0.8034433285509326,
+          "caseless_span_recall": 0.8048780487804879,
+          "fuzzy_90_span_recall": 0.8407460545193687,
+          "strict_character_weighted_recall": 0.6584919866623642,
+          "fuzzy_90_character_weighted_recall": 0.8054211035818006
+        }
+      },
+      "overall": {
+        "spans": 1784,
+        "strict": 1238,
+        "caseless": 1255,
+        "fuzzy_90": 1307,
+        "characters": 35165,
+        "strict_characters": 22918,
+        "fuzzy_90_characters": 26265,
+        "strict_span_recall": 0.6939461883408071,
+        "caseless_span_recall": 0.70347533632287,
+        "fuzzy_90_span_recall": 0.7326233183856502,
+        "strict_character_weighted_recall": 0.6517275700270155,
+        "fuzzy_90_character_weighted_recall": 0.746907436371392
+      },
+      "labels": {
+        "answer": {
+          "spans": 765,
+          "strict": 528,
+          "fuzzy_90": 567,
+          "strict_span_recall": 0.6901960784313725,
+          "fuzzy_90_span_recall": 0.7411764705882353
+        },
+        "header": {
+          "spans": 27,
+          "strict": 23,
+          "fuzzy_90": 23,
+          "strict_span_recall": 0.8518518518518519,
+          "fuzzy_90_span_recall": 0.8518518518518519
+        },
+        "other": {
+          "spans": 446,
+          "strict": 292,
+          "fuzzy_90": 303,
+          "strict_span_recall": 0.6547085201793722,
+          "fuzzy_90_span_recall": 0.679372197309417
+        },
+        "question": {
+          "spans": 546,
+          "strict": 395,
+          "fuzzy_90": 414,
+          "strict_span_recall": 0.7234432234432234,
+          "fuzzy_90_span_recall": 0.7582417582417582
+        }
+      },
+      "linking": {
+        "official_link_pairs": 874,
+        "pairs_with_both_endpoint_texts_fuzzy_90": 557,
+        "endpoint_coverage": 0.6372997711670481,
+        "structured_link_recall": null,
+        "status": "UNMEASURED_OUTPUT_PROTOCOL_HAS_NO_XFUND_KIE_LINKS"
+      },
+      "page_results": [
+        {
+          "page": 1,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 93,
+          "strict": 67,
+          "fuzzy_90": 73
+        },
+        {
+          "page": 2,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 71,
+          "strict": 56,
+          "fuzzy_90": 61
+        },
+        {
+          "page": 3,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 60,
+          "strict": 36,
+          "fuzzy_90": 38
+        },
+        {
+          "page": 4,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 21,
+          "strict": 14,
+          "fuzzy_90": 17
+        },
+        {
+          "page": 5,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 14,
+          "strict": 6,
+          "fuzzy_90": 7
+        },
+        {
+          "page": 6,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 39,
+          "strict": 29,
+          "fuzzy_90": 33
+        },
+        {
+          "page": 7,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 117,
+          "strict": 94,
+          "fuzzy_90": 96
+        },
+        {
+          "page": 8,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 50,
+          "strict": 42,
+          "fuzzy_90": 46
+        },
+        {
+          "page": 9,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 45,
+          "strict": 38,
+          "fuzzy_90": 39
+        },
+        {
+          "page": 10,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 47,
+          "strict": 27,
+          "fuzzy_90": 27
+        },
+        {
+          "page": 11,
+          "language": "it",
+          "output_nonempty": true,
+          "spans": 73,
+          "strict": 50,
+          "fuzzy_90": 57
+        },
+        {
+          "page": 12,
+          "language": "it",
+          "output_nonempty": true,
+          "spans": 198,
+          "strict": 19,
+          "fuzzy_90": 20
+        },
+        {
+          "page": 13,
+          "language": "it",
+          "output_nonempty": true,
+          "spans": 64,
+          "strict": 48,
+          "fuzzy_90": 48
+        },
+        {
+          "page": 14,
+          "language": "it",
+          "output_nonempty": true,
+          "spans": 92,
+          "strict": 70,
+          "fuzzy_90": 76
+        },
+        {
+          "page": 15,
+          "language": "it",
+          "output_nonempty": true,
+          "spans": 103,
+          "strict": 82,
+          "fuzzy_90": 83
+        },
+        {
+          "page": 16,
+          "language": "pt",
+          "output_nonempty": true,
+          "spans": 331,
+          "strict": 257,
+          "fuzzy_90": 265
+        },
+        {
+          "page": 17,
+          "language": "pt",
+          "output_nonempty": true,
+          "spans": 59,
+          "strict": 44,
+          "fuzzy_90": 56
+        },
+        {
+          "page": 18,
+          "language": "pt",
+          "output_nonempty": true,
+          "spans": 122,
+          "strict": 114,
+          "fuzzy_90": 116
+        },
+        {
+          "page": 19,
+          "language": "pt",
+          "output_nonempty": true,
+          "spans": 141,
+          "strict": 120,
+          "fuzzy_90": 124
+        },
+        {
+          "page": 20,
+          "language": "pt",
+          "output_nonempty": true,
+          "spans": 44,
+          "strict": 25,
+          "fuzzy_90": 25
+        }
+      ],
+      "claim_boundary": "Strict and fuzzy span recall score only official XFUND annotated text. Fuzzy_90 means at least 90% of the normalized Gold span occurs contiguously; it is reported separately and never replaces strict recall. Endpoint coverage does not prove key-value relation recovery. Unannotated page content, reading order, styles, tables, native form controls and image semantics remain unscored."
+    }
+  ],
+  "ranking": [
+    "paddle-v1.3-fresh"
+  ],
+  "holdout": false,
+  "full_richtext_score_eligible": false,
+  "claim_boundary": "This development matrix compares official annotated-text coverage on twenty raster-wrapped multilingual forms. It does not rank full rich-text fidelity, does not open the frozen holdout, and retains process and validation failures."
+}

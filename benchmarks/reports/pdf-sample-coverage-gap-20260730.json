@@ -1,0 +1,320 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED_WITH_GAPS",
+  "scope": "Coverage planning only. It does not inspect prediction errors and does not use frozen holdout outcomes for tuning.",
+  "corpora": {
+    "omnidocbench_pages": 120,
+    "olmocr_pages": 21,
+    "total_public_pages": 141,
+    "development_pages": 84,
+    "frozen_holdout_pages": 57,
+    "complete_long_documents": 0
+  },
+  "formal_conversion_evaluation": {
+    "currently_scored_comparable_pages": 14,
+    "currently_scored_fact_tests": 191,
+    "omnidocbench_dev_pages_prepared": 70,
+    "omnidocbench_conversion_expected_pages": 70,
+    "omnidocbench_conversion_completed_pages": 70,
+    "omnidocbench_predictions_present": 70,
+    "omnidocbench_official_score_available": false,
+    "omnidocbench_official_evaluation_status": "PREDICTIONS_COMPLETE_OFFICIAL_EVALUATOR_BLOCKED"
+  },
+  "axes": [
+    {
+      "axis": "simplified_chinese",
+      "target_pages": 30,
+      "observed_pages": 54,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench language tag",
+      "note": ""
+    },
+    {
+      "axis": "english",
+      "target_pages": 30,
+      "observed_pages": 39,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench language tag",
+      "note": ""
+    },
+    {
+      "axis": "mixed_script",
+      "target_pages": 30,
+      "observed_pages": 17,
+      "gap_pages": 13,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench language tag",
+      "note": ""
+    },
+    {
+      "axis": "traditional_chinese",
+      "target_pages": 15,
+      "observed_pages": 8,
+      "gap_pages": 7,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench language tag",
+      "note": ""
+    },
+    {
+      "axis": "non_cjk_multilingual",
+      "target_pages": 15,
+      "observed_pages": 2,
+      "gap_pages": 13,
+      "comparability": "lower-bound-proxy",
+      "target_met": null,
+      "evidence": "OmniDocBench broad other-language tag",
+      "note": "The broad tag does not prove script-family diversity."
+    },
+    {
+      "axis": "single_column",
+      "target_pages": 20,
+      "observed_pages": 54,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench layout tag",
+      "note": ""
+    },
+    {
+      "axis": "regular_multi_column",
+      "target_pages": 25,
+      "observed_pages": 38,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "Sum of disjoint OmniDocBench layout tags",
+      "note": ""
+    },
+    {
+      "axis": "asymmetric_or_sidebar",
+      "target_pages": 20,
+      "observed_pages": 28,
+      "gap_pages": 0,
+      "comparability": "weak-proxy",
+      "target_met": null,
+      "evidence": "OmniDocBench other_layout tag",
+      "note": "Other layout is broader than asymmetric/sidebar."
+    },
+    {
+      "axis": "degradation",
+      "target_pages": 30,
+      "observed_pages": 19,
+      "gap_pages": 11,
+      "comparability": "upper-bound-proxy",
+      "target_met": null,
+      "evidence": "Sum of overlapping special-issue counts",
+      "note": "Pages can carry multiple tags, so the unique-page count may be lower."
+    },
+    {
+      "axis": "math",
+      "target_pages": 45,
+      "observed_pages": 40,
+      "gap_pages": 5,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench formula-content tag",
+      "note": ""
+    },
+    {
+      "axis": "advanced_formula_layout",
+      "target_pages": 20,
+      "observed_pages": 17,
+      "gap_pages": 3,
+      "comparability": "weak-proxy",
+      "target_met": null,
+      "evidence": "OmniDocBench formula-dense tag",
+      "note": "Density does not guarantee cases, matrices, tensors, or limits."
+    },
+    {
+      "axis": "chemistry_rtl_unusual_math",
+      "target_pages": 12,
+      "observed_pages": 0,
+      "gap_pages": 12,
+      "comparability": "unmeasured",
+      "target_met": null,
+      "evidence": "No explicit public-subset tag",
+      "note": ""
+    },
+    {
+      "axis": "tables",
+      "target_pages": 40,
+      "observed_pages": 65,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench table-content tag",
+      "note": ""
+    },
+    {
+      "axis": "cross_page_tables",
+      "target_pages": 4,
+      "observed_pages": 0,
+      "gap_pages": 4,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "All selected public files are one-page PDFs",
+      "note": ""
+    },
+    {
+      "axis": "figures_and_visual_regions",
+      "target_pages": 40,
+      "observed_pages": 46,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench figure-content tag",
+      "note": ""
+    },
+    {
+      "axis": "forms_signatures_handwriting_marginalia",
+      "target_pages": 25,
+      "observed_pages": 2,
+      "gap_pages": 23,
+      "comparability": "lower-bound-proxy",
+      "target_met": null,
+      "evidence": "Only handwriting is explicitly tagged",
+      "note": ""
+    },
+    {
+      "axis": "font_style_link_selectable_spans",
+      "target_pages": 30,
+      "observed_pages": 0,
+      "gap_pages": 30,
+      "comparability": "unmeasured",
+      "target_met": null,
+      "evidence": "No style/span Gold in either public subset",
+      "note": ""
+    },
+    {
+      "axis": "hidden_transparent_prompt_injection",
+      "target_pages": 15,
+      "observed_pages": 5,
+      "gap_pages": 10,
+      "comparability": "lower-bound-proxy",
+      "target_met": null,
+      "evidence": "Transparent-page proxy only",
+      "note": "Hidden/off-page text and prompt-injection behavior are unmeasured."
+    },
+    {
+      "axis": "complete_long_documents",
+      "target_pages": 4,
+      "observed_pages": 0,
+      "gap_pages": 4,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "Public frozen corpus consists of one-page evaluation files",
+      "note": ""
+    }
+  ],
+  "summary": {
+    "direct_axes": 11,
+    "direct_axes_meeting_target": 6,
+    "direct_axes_below_target": 5,
+    "proxy_or_unmeasured_axes": 8,
+    "unmeasured_axes": 2,
+    "sample_set_sufficient_to_falsify_universal_100_percent": true,
+    "sample_set_sufficient_to_prove_universal_100_percent": false
+  },
+  "synthetic_challenge_coverage": {
+    "suite_id": "pdf-richtext-adversarial-v1.1",
+    "generator_version": "1.1",
+    "status": "GENERATED_UNEVALUATED",
+    "provenance": {
+      "type": "local-deterministic-synthetic",
+      "public_benchmark": false,
+      "development_only": true,
+      "holdout": false,
+      "gold_used_to_generate_source": true,
+      "claim_boundary": "These deterministic PDFs validate known edge cases and DOM semantics. They must be reported separately from public corpora and cannot prove real-world generalization."
+    },
+    "summary": {
+      "documents": 6,
+      "pages": 417,
+      "semantic_gold_documents": 2,
+      "semantic_gold_pages": 17,
+      "performance_documents": 4,
+      "performance_pages": 400
+    },
+    "axis_coverage": {
+      "mixed_script": {
+        "pages": 117,
+        "documents": 3
+      },
+      "traditional_chinese": {
+        "pages": 117,
+        "documents": 3
+      },
+      "simplified_chinese": {
+        "pages": 113,
+        "documents": 2
+      },
+      "non_cjk_multilingual": {
+        "pages": 13,
+        "documents": 1
+      },
+      "chemistry_rtl_unusual_math": {
+        "pages": 13,
+        "documents": 1
+      },
+      "math": {
+        "pages": 213,
+        "documents": 3
+      },
+      "tables": {
+        "pages": 217,
+        "documents": 4
+      },
+      "figures_and_visual_regions": {
+        "pages": 113,
+        "documents": 2
+      },
+      "forms_signatures_handwriting_marginalia": {
+        "pages": 13,
+        "documents": 1
+      },
+      "font_style_link_selectable_spans": {
+        "pages": 13,
+        "documents": 1
+      },
+      "hidden_transparent_prompt_injection": {
+        "pages": 13,
+        "documents": 1
+      },
+      "cross_page_tables": {
+        "pages": 104,
+        "documents": 2
+      },
+      "complete_long_documents": {
+        "pages": 400,
+        "documents": 4
+      }
+    },
+    "source_validation": {
+      "status": "VALIDATED_SOURCE_STRUCTURE",
+      "passed": true
+    },
+    "visual_qa": {
+      "status": "VISUAL_QA_PASSED",
+      "passed": true
+    },
+    "internal_experiment_eligible": true,
+    "public_counts_unchanged": true,
+    "public_ranking_eligible": false,
+    "claim_boundary": "Synthetic coverage is reported separately. It closes known development-test gaps but cannot prove real-world generalization and is excluded from public benchmark counts."
+  },
+  "priority_gaps": [
+    "mixed-script, Traditional Chinese, and non-CJK multilingual pages",
+    "chemistry, RTL, and unusual Unicode math",
+    "cross-page tables and complete 100-500-page documents",
+    "forms, signatures, handwriting, and marginalia",
+    "font/style/link/selectable-span Gold",
+    "hidden/off-page text, prompt injection, and adversarial degradations",
+    "editable HTML DOM and cross-renderer screenshot Gold"
+  ]
+}

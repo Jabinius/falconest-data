@@ -1,0 +1,56 @@
+{
+  "schema_version": "pdfjs-structure-visual-review-v1",
+  "status": "VISUAL_REVIEW_COMPLETED_DUAL_LAYER_REQUIRED",
+  "renderer": {
+    "name": "PDFium",
+    "version": "4.30.0",
+    "dpi": 144,
+    "form_rendering": true,
+    "poppler_fallback_reason": "The bundled pdftoppm wrapper target was absent."
+  },
+  "samples": [
+    {
+      "source": "annotation-tx.pdf",
+      "page": 1,
+      "render": "tmp/pdfs/pdfjs-structure-visual-v1/annotation-tx-p1.png",
+      "bytes": 8995,
+      "sha256": "9ffe9c2ae0808eca0bdc355c426e6739a394a0ecfd2c00e4c57d66972acb8450",
+      "observation": "The fixed-renderer page is visually blank while the AcroForm field tree contains Text2='tx annotation'.",
+      "decision": "LOGICAL_VALUE_AND_APPEARANCE_DIVERGE"
+    },
+    {
+      "source": "prefilled_f1040.pdf",
+      "page": 1,
+      "render": "tmp/pdfs/pdfjs-structure-visual-v1/prefilled-f1040-p1.png",
+      "bytes": 516434,
+      "sha256": "6446453020e3b4146527721c48cacc1419917d7a96d993ac7fc6bde9ce5220db",
+      "observation": "A dense two-dimensional tax form with many labels, rules, checkboxes and entry boxes is legible in the source render.",
+      "decision": "EDITABLE_FIELD_LIST_CANNOT_SUBSTITUTE_FOR_PAGE_APPEARANCE"
+    },
+    {
+      "source": "ArabicCIDTrueType.pdf",
+      "page": 1,
+      "render": "tmp/pdfs/pdfjs-structure-visual-v1/arabic-cid-p1.png",
+      "bytes": 54569,
+      "sha256": "1cdb37f867a83750980be49f4bbc7b91ec0aa7d40836806c6e87a0871e457a32",
+      "observation": "Four right-to-left Arabic lines use visibly different type styles and weights.",
+      "decision": "TEXT_EXTRACTION_REQUIRES_SEPARATE_LOGICAL_ORDER_AND_STYLE_GOLD"
+    },
+    {
+      "source": "tagged_stamp.pdf",
+      "page": 1,
+      "render": "tmp/pdfs/pdfjs-structure-visual-v1/tagged-stamp-p1.png",
+      "bytes": 61125,
+      "sha256": "53495e3a071cb197a5b8787aa2c7c882dceda16839cee58db2a1989c36bc87b6",
+      "observation": "The visible page content is primarily a colored spider graphic on a white page.",
+      "decision": "TAG_METADATA_OR_TEXT_ONLY_OUTPUT_CANNOT_PRESERVE_VISIBLE_CONTENT"
+    }
+  ],
+  "summary": {
+    "pages_reviewed": 4,
+    "source_renders_legible": 4,
+    "samples_requiring_facsimile_for_visual_preservation": 4,
+    "editable_visual_equivalence_proved": 0
+  },
+  "claim_boundary": "Manual review of four fixed-renderer development pages. It supports the dual-layer architecture decision but is not perceptual Gold, cross-renderer equivalence, or semantic accuracy evidence."
+}

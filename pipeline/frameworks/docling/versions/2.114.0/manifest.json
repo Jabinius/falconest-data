@@ -1,0 +1,52 @@
+{
+    "framework":  "docling",
+    "version":  "2.114.0",
+    "status":  "stable",
+    "runtime":  {
+                    "kind":  "windows-venv",
+                    "path":  "pipeline/frameworks/docling/versions/2.114.0/.venv",
+                    "python":  "3.12.13",
+                    "cuda":  "12.8",
+                    "torch":  "2.8.0+cu128",
+                    "observed_driver":  "591.86"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA",
+                     "validated_gpu":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validated_vram_mib":  16376
+                 },
+    "models":  [
+                   {
+                       "name":  "docling-core-models",
+                       "revision":  "downloaded-by-docling-tools",
+                       "path":  "pipeline/models/docling/2.114.0"
+                   }
+               ],
+    "model_integrity":  {
+                            "path":  "pipeline/frameworks/docling/versions/2.114.0/model-integrity.json",
+                            "sha256":  "4d1d2c930abe8b347b171e4515f1b3df33a1506e099de092d7c4eb98db5b31fd"
+                        },
+    "modes":  [
+                  "standard-accurate",
+                  "standard-fast",
+                  "standard-accurate-cpu",
+                  "standard-fast-cpu",
+                  "standard-accurate-cuda",
+                  "standard-fast-cuda"
+              ],
+    "default_mode":  "standard-accurate",
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg",
+                   "tiff"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw"
+                ],
+    "offline":  true
+}

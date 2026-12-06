@@ -1,0 +1,597 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "benchmark": {
+    "name": "opendatalab/OmniDocBench",
+    "release": "v1.7",
+    "split": "dev",
+    "page_count": 23,
+    "ground_truth": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\public-sample-gap-rapidocr-v2-20260807\\ground-truth-gap-23.json",
+    "ground_truth_sha256": "129ec98af2572b67d735e5399da0e1b4e28cbc62e653e09d1499cc7236994c83",
+    "frozen_holdout_used": false
+  },
+  "conversion_experiment": null,
+  "conversion_experiment_sha256": null,
+  "prediction_inventory": {
+    "expected_count": 23,
+    "present_count": 23,
+    "missing": [],
+    "unexpected": [],
+    "invalid_utf8": [],
+    "invalid_unicode_sentinels": []
+  },
+  "evaluator": {
+    "image": "ghcr.io/zeng-weijun/omnidocbench-eval@sha256:6116ad72172e763b5c43e963d5efebf2093f2362b975f58156ce4f6c9142e617",
+    "network": "none",
+    "config": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\configs\\omnidocbench-gap-23-official.yaml",
+    "config_sha256": "b18f51c8e56459984203c7a252ef98f8c496573161b662ed6e6350a2f9376f33",
+    "exit_code": 0,
+    "timed_out": false,
+    "timeout_seconds": 7200,
+    "started_at": "2026-08-06T18:23:39.453878+00:00",
+    "finished_at": "2026-08-06T18:24:16.652809+00:00",
+    "elapsed_seconds": 37.15935190001619
+  },
+  "official_summary": {
+    "save_name": "predictions_quick_match",
+    "runtime_environment": {
+      "system": {
+        "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+        "python_version": "3.10.16 (main, Dec 11 2024, 16:24:50) [GCC 11.2.0]",
+        "python_executable": "/opt/miniconda310/envs/omnidocbench_v16_smoke_20260408_py310/bin/python",
+        "python_prefix": "/opt/miniconda310/envs/omnidocbench_v16_smoke_20260408_py310",
+        "conda_env": "omnidocbench_v16_smoke_20260408_py310",
+        "conda_prefix": "/opt/miniconda310/envs/omnidocbench_v16_smoke_20260408_py310",
+        "libc": "glibc 2.35",
+        "uname": "Linux 002e675cb523 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64",
+        "os_release": {
+          "PRETTY_NAME": "Ubuntu 22.04.5 LTS",
+          "NAME": "Ubuntu",
+          "VERSION_ID": "22.04",
+          "VERSION": "22.04.5 LTS (Jammy Jellyfish)",
+          "VERSION_CODENAME": "jammy",
+          "ID": "ubuntu",
+          "ID_LIKE": "debian",
+          "HOME_URL": "https://www.ubuntu.com/",
+          "SUPPORT_URL": "https://help.ubuntu.com/",
+          "BUG_REPORT_URL": "https://bugs.launchpad.net/ubuntu/",
+          "PRIVACY_POLICY_URL": "https://www.ubuntu.com/legal/terms-and-policies/privacy-policy",
+          "UBUNTU_CODENAME": "jammy"
+        }
+      },
+      "system_packages": {
+        "package_manager": "dpkg-query",
+        "tracked_packages": {
+          "ghostscript": "ghostscript=9.55.0~dfsg1-0ubuntu5.11",
+          "imagemagick": "unavailable (dpkg-query: no packages found matching imagemagick)",
+          "fontconfig": "fontconfig=2.13.1-4.2ubuntu5",
+          "python3": "python3=3.10.6-1~22.04.1",
+          "python3-pip": "python3-pip=22.0.2+dfsg-1ubuntu0.7",
+          "python3-setuptools": "python3-setuptools=59.6.0-1.2ubuntu0.22.04.2",
+          "python3-wheel": "python3-wheel=0.37.1-2ubuntu0.22.04.1",
+          "texlive-base": "unavailable (dpkg-query: no packages found matching texlive-base)",
+          "texlive-binaries": "texlive-binaries=",
+          "texlive-lang-chinese": "unavailable (dpkg-query: no packages found matching texlive-lang-chinese)",
+          "texlive-lang-cjk": "unavailable (dpkg-query: no packages found matching texlive-lang-cjk)",
+          "texlive-latex-base": "unavailable (dpkg-query: no packages found matching texlive-latex-base)",
+          "texlive-latex-extra": "unavailable (dpkg-query: no packages found matching texlive-latex-extra)",
+          "texlive-fonts-recommended": "unavailable (dpkg-query: no packages found matching texlive-fonts-recommended)",
+          "texlive-plain-generic": "unavailable (dpkg-query: no packages found matching texlive-plain-generic)",
+          "latexml": "latexml="
+        }
+      },
+      "python_packages": {
+        "apted": "1.0.3",
+        "beautifulsoup4": "4.11.1",
+        "evaluate": "0.4.3",
+        "func-timeout": "4.3.5",
+        "Levenshtein": "0.25.1",
+        "loguru": "0.7.2",
+        "lxml": "4.9.1",
+        "matplotlib": "3.7.5",
+        "nltk": "3.9.1",
+        "numpy": "1.24.4",
+        "pandas": "2.0.3",
+        "Pillow": "10.4.0",
+        "pylatexenc": "2.10",
+        "PyYAML": "6.0.2",
+        "scipy": "1.10.1",
+        "tabulate": "0.9.0",
+        "tqdm": "4.67.1",
+        "pip": "25.0",
+        "setuptools": "75.8.0",
+        "wheel": "0.45.1"
+      },
+      "external_tools": {
+        "pdflatex": {
+          "path": "/usr/local/texlive/2025/bin/x86_64-linux/pdflatex",
+          "returncode": 0,
+          "output": "pdfTeX 3.141592653-2.6-1.40.28 (TeX Live 2025) | kpathsea version 6.4.1 | Copyright 2025 Han The Thanh (pdfTeX) et al. | There is NO warranty.  Redistribution of this software is | covered by the terms of both the pdfTeX copyright and"
+        },
+        "kpsewhich": {
+          "path": "/usr/local/texlive/2025/bin/x86_64-linux/kpsewhich",
+          "returncode": 0,
+          "output": "kpathsea version 6.4.1 | Copyright 2023 Karl Berry & Olaf Weber. | License LGPLv2.1+: GNU Lesser GPL version 2.1 or later <https://gnu.org/licenses/lgpl.html> | This is free software: you are free to change and redistribute it. | There is NO WARRANTY, to the extent permitted by law."
+        },
+        "tlmgr": {
+          "path": "/usr/local/texlive/2025/bin/x86_64-linux/tlmgr",
+          "returncode": 0,
+          "output": "tlmgr revision 76773 (2025-11-06 20:43:29 +0100) | tlmgr using installation: /usr/local/texlive/2025 | TeX Live (https://tug.org/texlive) version 2025"
+        },
+        "ghostscript": {
+          "path": "/usr/bin/gs",
+          "returncode": 0,
+          "output": "9.55.0"
+        },
+        "magick": {
+          "path": "/usr/local/bin/magick",
+          "returncode": 0,
+          "output": "Version: ImageMagick 7.1.1-47 Q16-HDRI x86_64 c8f4e8cb7:20250329 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/script/license.php | Features: Cipher DPC HDRI OpenMP(4.5) | Delegates (built-in): fontconfig freetype jbig jng jpeg lzma pangocairo png tiff x zlib"
+        },
+        "convert": {
+          "path": "/usr/local/bin/convert",
+          "returncode": 0,
+          "output": "WARNING: The convert command is deprecated in IMv7, use \"magick\" instead of \"convert\" or \"magick convert\" | Version: ImageMagick 7.1.1-47 Q16-HDRI x86_64 c8f4e8cb7:20250329 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/script/license.php | Features: Cipher DPC HDRI OpenMP(4.5)"
+        },
+        "identify": {
+          "path": "/usr/local/bin/identify",
+          "returncode": 0,
+          "output": "Version: ImageMagick 7.1.1-47 Q16-HDRI x86_64 c8f4e8cb7:20250329 https://imagemagick.org | Copyright: (C) 1999 ImageMagick Studio LLC | License: https://imagemagick.org/script/license.php | Features: Cipher DPC HDRI OpenMP(4.5) | Delegates (built-in): fontconfig freetype jbig jng jpeg lzma pangocairo png tiff x zlib"
+        },
+        "latexmlc": {
+          "path": "latexmlc",
+          "returncode": null,
+          "output": "unavailable (FileNotFoundError: [Errno 2] No such file or directory: 'latexmlc')"
+        }
+      },
+      "texlive": {
+        "cjk_font_family": "gkai",
+        "cjk_sty": {
+          "path": "/usr/local/texlive/2025/texmf-dist/tex/latex/cjk/texinput/CJK.sty",
+          "version": "4.8.5 (16-Oct-2021)",
+          "date": "2021/10/16",
+          "header": "% This is the file CJK.sty of the CJK package",
+          "status": "ok"
+        },
+        "cjk_font_fd": {
+          "path": "/usr/local/texlive/2025/texmf-dist/tex/latex/cjk/texinput/UTF8/c70gkai.fd",
+          "version": "4.8.5 (16-Oct-2021)",
+          "date": "2021/10/16",
+          "header": "% This is the file c70gkai.fd of the CJK package",
+          "status": "ok"
+        }
+      }
+    },
+    "stage_execution": {
+      "page_match": {
+        "workers": 4,
+        "page_count": 23,
+        "quick_match_truncated_timeout_sec": 300,
+        "match_timeout_sec": 420,
+        "fallbacks": {
+          "quick_match_timeout": {
+            "count": 0,
+            "cases": []
+          },
+          "page_timeout": {
+            "count": 0,
+            "cases": []
+          }
+        }
+      },
+      "metrics": {
+        "display_formula": {
+          "CDM": {
+            "workers": 4,
+            "timeout_sec": null,
+            "sample_count": 22,
+            "timeout_case_count": 0,
+            "timeout_cases": [],
+            "error_case_count": 0,
+            "error_cases": [],
+            "exception_case_count": 0,
+            "exception_cases": []
+          }
+        },
+        "table": {
+          "TEDS": {
+            "workers": 4,
+            "timeout_sec": 120.0,
+            "sample_count": 5,
+            "timeout_case_count": 0,
+            "timeout_cases": [],
+            "error_case_count": 0,
+            "error_cases": [],
+            "exception_case_count": 0,
+            "exception_cases": []
+          }
+        }
+      }
+    },
+    "page_denominators": {
+      "text_block": {
+        "Edit_dist": {
+          "ALL": 23
+        }
+      },
+      "display_formula": {
+        "Edit_dist": {
+          "ALL": 5
+        },
+        "CDM": {
+          "ALL": 5
+        }
+      },
+      "table": {
+        "TEDS": {
+          "ALL": 5
+        },
+        "Edit_dist": {
+          "ALL": 5
+        },
+        "TEDS_structure_only": {
+          "ALL": 5
+        }
+      },
+      "reading_order": {
+        "Edit_dist": {
+          "ALL": 23
+        }
+      }
+    },
+    "notebook_metric_summary": {
+      "source": "tools/generate_result_tables.ipynb#cell-2",
+      "metrics": {
+        "text_block_Edit_dist": {
+          "raw": 0.2675933867422312,
+          "page_denominator": 23,
+          "notebook_value": 0.2675933867422312
+        },
+        "display_formula_CDM": {
+          "raw": 0.3104888888888889,
+          "page_denominator": 5,
+          "notebook_value": 31.048888888888893
+        },
+        "table_TEDS": {
+          "raw": 0.0,
+          "page_denominator": 5,
+          "notebook_value": 0.0
+        },
+        "table_TEDS_structure_only": {
+          "raw": 0.0,
+          "page_denominator": 5,
+          "notebook_value": 0.0
+        },
+        "reading_order_Edit_dist": {
+          "raw": 0.3085066468058795,
+          "page_denominator": 23,
+          "notebook_value": 0.3085066468058795
+        }
+      },
+      "overall_notebook": 34.76318340488859
+    }
+  },
+  "official_metrics": {
+    "text_block": {
+      "all": {
+        "Edit_dist": {
+          "ALL_page_avg": 0.2675933867422312,
+          "edit_whole": 0.4473469387755102,
+          "edit_sample_avg": 0.24006792767315574
+        }
+      },
+      "group": {
+        "sample_count": {}
+      },
+      "page": {
+        "Edit_dist": {
+          "ALL": 0.2675933867422312,
+          "None": 0.44137490235273635,
+          "colorful_backgroud": 0.04326923076923077,
+          "data_source: PPT2PDF": 0.06530552291421857,
+          "data_source: academic_literature": 0.33384048334869265,
+          "data_source: book": 0.289137204985072,
+          "data_source: colorful_textbook": 0.4614392671624957,
+          "data_source: exam_paper": 0.24306774503245565,
+          "data_source: research_report": 0.05128205128205128,
+          "fuzzy_scan": 0.16339193381592554,
+          "language: en_ch_mixed": 0.3341769317187897,
+          "language: english": 0.29015852700647377,
+          "language: traditional_chinese": 0.07191102953893651,
+          "layout: 1andmore_column": 0.3772194676197519,
+          "layout: double_column": 0.6721869146531916,
+          "layout: other_layout": 0.3065980013230263,
+          "layout: single_column": 0.09429024274463514,
+          "subset: layout_hard": 0.1460491570939472,
+          "subset: table_hard": 0.02131782945736434,
+          "subset: v1.5": 0.35463834349016965,
+          "watermark": 0.7323556370302475,
+          "with_watermark": 0.5978260869565217
+        }
+      }
+    },
+    "display_formula": {
+      "all": {
+        "Edit_dist": {
+          "ALL_page_avg": 0.8508448229433752,
+          "edit_whole": 0.8957154405820533,
+          "edit_sample_avg": 0.8437383358116505
+        },
+        "CDM": {
+          "all": 0.2659545454545455
+        }
+      },
+      "group": {
+        "sample_count": {}
+      },
+      "page": {
+        "CDM": {
+          "ALL": 0.3104888888888889,
+          "None": 0.3104888888888889,
+          "data_source: PPT2PDF": 0.2705,
+          "data_source: academic_literature": 0.33714814814814814,
+          "language: english": 0.3104888888888889,
+          "layout: 1andmore_column": 0.124,
+          "layout: double_column": 0.0881111111111111,
+          "layout: other_layout": 0.6701666666666667,
+          "layout: single_column": 0.0,
+          "subset: v1.5": 0.3104888888888889
+        },
+        "Edit_dist": {
+          "ALL": 0.8508448229433752,
+          "None": 0.8508448229433752,
+          "data_source: PPT2PDF": 0.8924050632911392,
+          "data_source: academic_literature": 0.8231379960448658,
+          "language: english": 0.8508448229433752,
+          "layout: 1andmore_column": 0.9447368421052632,
+          "layout: double_column": 0.9577981651376147,
+          "layout: other_layout": 0.675844553736999,
+          "layout: single_column": 1.0,
+          "subset: v1.5": 0.8508448229433752
+        }
+      },
+      "metric_debug": {
+        "CDM": {
+          "stage": "CDM",
+          "workers": 4,
+          "sample_count": 22,
+          "timeout_case_count": 0,
+          "timeout_cases": [],
+          "exception_case_count": 0,
+          "exception_cases": []
+        }
+      }
+    },
+    "table": {
+      "all": {
+        "TEDS": {
+          "all": 0.0
+        },
+        "TEDS_structure_only": {
+          "all": 0.0
+        },
+        "Edit_dist": {
+          "ALL_page_avg": 1.0,
+          "edit_whole": 1.0,
+          "edit_sample_avg": 1.0
+        }
+      },
+      "group": {
+        "sample_count": {}
+      },
+      "page": {
+        "Edit_dist": {
+          "ALL": 1.0,
+          "data_source: book": 1.0,
+          "data_source: colorful_textbook": 1.0,
+          "data_source: exam_paper": 1.0,
+          "data_source: research_report": 1.0,
+          "fuzzy_scan": 1.0,
+          "language: en_ch_mixed": 1.0,
+          "language: traditional_chinese": 1.0,
+          "layout: 1andmore_column": 1.0,
+          "layout: other_layout": 1.0,
+          "layout: single_column": 1.0,
+          "subset: layout_hard": 1.0,
+          "subset: table_hard": 1.0,
+          "subset: v1.5": 1.0
+        },
+        "TEDS": {
+          "ALL": 0.0,
+          "data_source: book": 0.0,
+          "data_source: colorful_textbook": 0.0,
+          "data_source: exam_paper": 0.0,
+          "data_source: research_report": 0.0,
+          "fuzzy_scan": 0.0,
+          "language: en_ch_mixed": 0.0,
+          "language: traditional_chinese": 0.0,
+          "layout: 1andmore_column": 0.0,
+          "layout: other_layout": 0.0,
+          "layout: single_column": 0.0,
+          "subset: layout_hard": 0.0,
+          "subset: table_hard": 0.0,
+          "subset: v1.5": 0.0
+        },
+        "TEDS_structure_only": {
+          "ALL": 0.0,
+          "data_source: book": 0.0,
+          "data_source: colorful_textbook": 0.0,
+          "data_source: exam_paper": 0.0,
+          "data_source: research_report": 0.0,
+          "fuzzy_scan": 0.0,
+          "language: en_ch_mixed": 0.0,
+          "language: traditional_chinese": 0.0,
+          "layout: 1andmore_column": 0.0,
+          "layout: other_layout": 0.0,
+          "layout: single_column": 0.0,
+          "subset: layout_hard": 0.0,
+          "subset: table_hard": 0.0,
+          "subset: v1.5": 0.0
+        }
+      },
+      "metric_debug": {
+        "TEDS": {
+          "stage": "TEDS",
+          "workers": 4,
+          "timeout_sec": 120.0,
+          "sample_count": 5,
+          "timeout_case_count": 0,
+          "timeout_cases": [],
+          "error_case_count": 0,
+          "error_cases": []
+        }
+      }
+    },
+    "reading_order": {
+      "all": {
+        "Edit_dist": {
+          "ALL_page_avg": 0.3085066468058795,
+          "edit_whole": 0.4225352112676056,
+          "edit_sample_avg": 0.3085066468058795
+        }
+      },
+      "group": {
+        "sample_count": {}
+      },
+      "page": {
+        "Edit_dist": {
+          "ALL": 0.3085066468058795,
+          "None": 0.5693043884220355,
+          "colorful_backgroud": 0.0,
+          "data_source: PPT2PDF": 0.275,
+          "data_source: academic_literature": 0.38125,
+          "data_source: book": 0.1685714285714286,
+          "data_source: colorful_textbook": 0.5332013574660633,
+          "data_source: exam_paper": 0.24899806076276665,
+          "data_source: research_report": 0.25,
+          "fuzzy_scan": 0.07692307692307693,
+          "language: en_ch_mixed": 0.3026875839093034,
+          "language: english": 0.485,
+          "language: traditional_chinese": 0.14714285714285716,
+          "layout: 1andmore_column": 0.4501656431803491,
+          "layout: double_column": 0.675,
+          "layout: other_layout": 0.37725840336134453,
+          "layout: single_column": 0.102991452991453,
+          "subset: layout_hard": 0.09196428571428572,
+          "subset: table_hard": 0.2,
+          "subset: v1.5": 0.4399956136300674,
+          "watermark": 0.8823529411764706,
+          "with_watermark": 0.0
+        }
+      }
+    },
+    "match_debug": {
+      "workers": 4,
+      "page_count": 23,
+      "quick_match_truncated_timeout_sec": 300,
+      "match_timeout_sec": 420,
+      "text_match_fallback_pages": {
+        "quick_match_timeout": [],
+        "page_timeout": []
+      },
+      "text_match_fallback_counts": {
+        "quick_match_timeout": 0,
+        "page_timeout": 0
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "name": "docker.stderr.log",
+      "size_bytes": 9054,
+      "sha256": "47b95a61031cd384e2264e68187670b2fcfd2761ddeb84cc4e6cf5c739f252e8"
+    },
+    {
+      "name": "docker.stdout.log",
+      "size_bytes": 23795,
+      "sha256": "4725b95fe0b0a48d357d2b953a56202f63d382e5013762bf440b7003ef093a38"
+    },
+    {
+      "name": "predictions_quick_match_display_formula_per_page_edit.json",
+      "size_bytes": 397,
+      "sha256": "e756e05da6cdf58b123da6d3955bb46a4cf6c800fe69170a83afa4d215758ec0"
+    },
+    {
+      "name": "predictions_quick_match_display_formula_per_sample_CDM.json",
+      "size_bytes": 1683,
+      "sha256": "9b3776559ad8d90acc427448b23260465206b945cd019327102b95358ebd881a"
+    },
+    {
+      "name": "predictions_quick_match_display_formula_result.json",
+      "size_bytes": 24738,
+      "sha256": "6b19a184c45b24f26657a5cbf3b82c8a86f13839dc51948bbe36935ad2c3c5d9"
+    },
+    {
+      "name": "predictions_quick_match_metric_result.json",
+      "size_bytes": 8362,
+      "sha256": "875c9c60c83fa8284ea79fe6c6b443c6edf0d3e19f94d5d2ec7723882fa57367"
+    },
+    {
+      "name": "predictions_quick_match_reading_order_per_page_edit.json",
+      "size_bytes": 2045,
+      "sha256": "2ad26e7463bfcf7bfc9824e0c139b400aa835e7d27783e8456303dabb53eace0"
+    },
+    {
+      "name": "predictions_quick_match_reading_order_result.json",
+      "size_bytes": 15444,
+      "sha256": "95cc4a4baf2bc46cdab0cc6b3525ea96d1d13dbece20da21e696af4c44d85e1f"
+    },
+    {
+      "name": "predictions_quick_match_run_summary.json",
+      "size_bytes": 10654,
+      "sha256": "45d16157598cef960f1ab1d9a8e00f39c8885272a39a57f3b029a92635a755ae"
+    },
+    {
+      "name": "predictions_quick_match_runtime_environment.json",
+      "size_bytes": 6927,
+      "sha256": "6657ca4af9abb0484abcb0a54798db9615388f2dcda7bc3070050defa88c39fa"
+    },
+    {
+      "name": "predictions_quick_match_runtime_environment.log",
+      "size_bytes": 5206,
+      "sha256": "823e73b56363ad29bbbb9af2f3e65c5547365a41422fbc7a7335baaf6beaf1e1"
+    },
+    {
+      "name": "predictions_quick_match_stage_execution.json",
+      "size_bytes": 1238,
+      "sha256": "cbec523596dcf254d53cbc870418e94726e5171b561ad2f2cdb5d5e74ae0eff5"
+    },
+    {
+      "name": "predictions_quick_match_stage_execution.log",
+      "size_bytes": 465,
+      "sha256": "74410a8288ddc7e4b2b0e04f7edce65415bb6a490d6ffa821c69b3a0ff47dc21"
+    },
+    {
+      "name": "predictions_quick_match_table_per_page_edit.json",
+      "size_bytes": 322,
+      "sha256": "750b70a51aa6957fa3f36c8d0c6a656921700aa3c384bb9883c9cae78ab418ec"
+    },
+    {
+      "name": "predictions_quick_match_table_per_table_TEDS.json",
+      "size_bytes": 642,
+      "sha256": "2dcc3e06c73c73c8b4f035510cfc0f972dc86918b8270451799772ac640c0e02"
+    },
+    {
+      "name": "predictions_quick_match_table_result.json",
+      "size_bytes": 13114,
+      "sha256": "44aa56b9f381c7ecfd8c96792713e59d3fd980dd82b8ca240bc5289c9ca9dc2d"
+    },
+    {
+      "name": "predictions_quick_match_text_block_per_page_edit.json",
+      "size_bytes": 2277,
+      "sha256": "63d7e1e664fcf72b122a2dd6ddd2c55f746d4a6495f63a180e4dadf0b2bc875d"
+    },
+    {
+      "name": "predictions_quick_match_text_block_result.json",
+      "size_bytes": 221538,
+      "sha256": "ab85c0d9957ff024f99a6d971d6aaa05f5bffcd69d1eec070b50a0de80af55cd"
+    }
+  ],
+  "policy": {
+    "missing_predictions_removed": false,
+    "missing_predictions_evaluated_as_empty": true,
+    "conversion_failures_retained": true,
+    "official_metrics_recomputed_by_wrapper": false,
+    "network_disabled": true
+  }
+}

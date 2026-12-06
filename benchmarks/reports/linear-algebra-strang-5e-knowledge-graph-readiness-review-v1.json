@@ -1,0 +1,104 @@
+{
+  "review": "linear-algebra-strang-5e-knowledge-graph-readiness-review-v1",
+  "date": "2026-08-08",
+  "scope": {
+    "source_pdf": "pipeline/data/input/local/linear-algebra-strang-5e.pdf",
+    "pages": 584,
+    "source_sha256": "41c76c777a619da120962dee26e6d61cc4169cd26f5f6d4daf35f49d4a556bb1",
+    "baseline_report": "benchmarks/reports/linear-algebra-strang-5e-three-workflow-comparison-v1.md",
+    "gold_available": false,
+    "formula_cdm_available": false,
+    "table_teds_available": false
+  },
+  "decision": {
+    "candidate_knowledge_graph": true,
+    "trusted_knowledge_graph_without_human_review": false,
+    "primary_source": "paddleocr-vl",
+    "cross_check_source": "mineru",
+    "raw_evidence_source": "hybrid"
+  },
+  "routes": {
+    "hybrid": {
+      "status": "NEEDS_REVIEW",
+      "pages": 584,
+      "blocks": 11623,
+      "source_token_similarity_proxy": 0.7841,
+      "formulas": 0,
+      "tables": 0,
+      "images": 2105,
+      "undecodable_block_hits": 1223,
+      "mojibake_block_hits": 1734,
+      "kg_level": "不可单独使用",
+      "evidence": [
+        "p3: only image block; no structured Table of Contents text",
+        "p12-b4: explanation classified as heading and contains undecodable OCR",
+        "p26-b3: cosine formula reduced to noisy OCR text without formula/table field",
+        "document.md:L3, L291, L307, L887"
+      ]
+    },
+    "paddleocr-vl": {
+      "status": "COMPLETED",
+      "pages": 584,
+      "blocks": 10166,
+      "source_token_similarity_proxy": 0.6959,
+      "formulas": 1762,
+      "tables": 17,
+      "images": 104,
+      "empty_paragraphs": 22,
+      "formula_natural_language_incomplete": 1533,
+      "mojibake_block_hits": 2136,
+      "kg_level": "可作为主源但需复核",
+      "evidence": [
+        "p3-b1 and document.md:L81: structured Table of Contents",
+        "p12-b12/p12-b17: vector addition and scalar multiplication formulas",
+        "p26-b2/p26-b5 and document.md:L1020: cosine/inequality table and formula candidates",
+        "p298-b7/p298-b8 and document.md:L14273, L14276: complete A^100 candidate and eigenvalue explanation",
+        "p399-b5/p399-b7: 11x12 and 7x4 table candidates",
+        "document.md:L373, L389, L559"
+      ]
+    },
+    "mineru": {
+      "status": "NEEDS_REVIEW",
+      "pages": 584,
+      "blocks": 10142,
+      "source_token_similarity_proxy": 0.4329,
+      "formulas": 1806,
+      "tables": 16,
+      "images": 105,
+      "captioned_images": 63,
+      "empty_paragraphs": 8,
+      "formula_text_empty": 1806,
+      "formula_natural_language_incomplete": 1637,
+      "mojibake_block_hits": 1952,
+      "base64_chars": 2713746,
+      "base64_share_of_markdown_chars": 0.587,
+      "kg_level": "可作为候选源",
+      "evidence": [
+        "p3-b1/p3-b2 and document.md:L60: structured Table of Contents and list",
+        "p12-b14 through p12-b18: vector-addition expression split across formula/text blocks",
+        "p13-b3/p13-b5: explanation misclassified as heading and OCR token noise",
+        "p298-b9: A^100 matrix loses the second row",
+        "p399-b4/p399-b6: table dimensions and symbols differ from source/Paddle",
+        "p16-b1 and document.md:L488: caption candidate with OCR noise and embedded Base64",
+        "document.md:L876"
+      ]
+    }
+  },
+  "error_classes": {
+    "recognition": ["UNDECODABLE_GLYPH", "mojibake", "LaTeX token corruption", "matrix/symbol OCR errors"],
+    "structure": ["false headings", "inconsistent heading levels", "merged or collapsed tables", "missing structured captions"],
+    "reading_order": ["split equations", "separated equation labels/numbers", "formula-text interleaving", "image/caption adjacency ambiguity"],
+    "semantic_loss": ["Hybrid formulas/tables absent", "Mineru A^100 second matrix row absent", "formula text fields empty", "image-internal relations not structured"]
+  },
+  "review_policy": {
+    "automatable": ["page/block normalization", "heading hierarchy normalization", "empty/undecodable/garbled marker detection", "Base64 externalization", "formula completeness flags", "table dimension anomaly flags"],
+    "human_required": ["matrices and symbols", "inequalities and norms", "numeric tables and merged cells", "cross-column reading order", "image-internal geometry/flow relations", "source conflicts"]
+  },
+  "modifications": {
+    "existing_parse_outputs_modified": false,
+    "new_files": [
+      "benchmarks/reports/linear-algebra-strang-5e-knowledge-graph-readiness-review-v1.md",
+      "benchmarks/reports/linear-algebra-strang-5e-knowledge-graph-readiness-review-v1.json"
+    ]
+  }
+}

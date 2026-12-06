@@ -1,0 +1,18 @@
+{
+  "schema_version": "falconest-framework-upgrade-candidate-1.0",
+  "created_at": "2026-08-07T08:32:31.558991+00:00",
+  "framework": "docling",
+  "baseline_version": "2.114.0",
+  "candidate_version": "2.115.0",
+  "baseline_manifest": "pipeline/frameworks/docling/versions/2.114.0/manifest.json",
+  "baseline_manifest_sha256": "cf7663ec9292cc44b920da78925c77124e19539a9a8ca6f5384288d6f8f11e25",
+  "registry_current_unchanged": true,
+  "isolation": "candidate environment and model cache only; no stable pointer mutation",
+  "promotion_gate": [
+    "same input hashes and modes",
+    "official evaluator and frozen holdout have no blocking regression",
+    "local dependency/model integrity passes",
+    "resource budget is acceptable",
+    "manual review is complete for unresolved formula/table/image cases"
+  ]
+}

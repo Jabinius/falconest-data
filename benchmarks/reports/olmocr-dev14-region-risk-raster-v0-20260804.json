@@ -1,0 +1,1367 @@
+{
+  "schema_version": "pdf-region-risk-v0",
+  "status": "DIAGNOSTIC_NOT_FROZEN",
+  "split": "dev",
+  "documents": [
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\arxiv_math\\2503.08986_pg11.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 612.0,
+          "height": 792.0,
+          "features": {
+            "visible_text_characters": 3624,
+            "pypdf_text_characters": 3624,
+            "text_objects": 125,
+            "median_font_size": 9.962599754333496,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0030353200883002206,
+            "numeric_character_ratio": 0.0033112582781456954,
+            "horizontal_lines": 61,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": true,
+              "left_objects": 52,
+              "right_objects": 44,
+              "overlapping_rows": 51,
+              "regions": [
+                {
+                  "role": "left-column-candidate",
+                  "bbox": [
+                    49.013816833496094,
+                    43.95509719848633,
+                    337.7213439941406,
+                    504.6965637207031
+                  ]
+                },
+                {
+                  "role": "right-column-candidate",
+                  "bbox": [
+                    312.0278015136719,
+                    43.95511245727539,
+                    563.0455322265625,
+                    765.4932861328125
+                  ]
+                }
+              ]
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": true,
+            "formula_structure": true,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "layout-reading-order",
+            "formula-recognition"
+          ],
+          "candidate_regions": [
+            {
+              "role": "formula-candidate",
+              "bbox": [
+                49.14332962036133,
+                185.87100219726562,
+                547.8596801757812,
+                495.52880859375
+              ],
+              "object_count": 10
+            },
+            {
+              "role": "left-column-candidate",
+              "bbox": [
+                49.013816833496094,
+                43.95509719848633,
+                337.7213439941406,
+                504.6965637207031
+              ]
+            },
+            {
+              "role": "right-column-candidate",
+              "bbox": [
+                312.0278015136719,
+                43.95511245727539,
+                563.0455322265625,
+                765.4932861328125
+              ]
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1224,
+            "render_height": 1584,
+            "ink_ratio": 0.10994803013798111,
+            "dark_ratio": 0.06958112580048854,
+            "analysis_width": 400,
+            "analysis_height": 518,
+            "component_count": 1461,
+            "components_per_megapixel": 7051.158301158302,
+            "median_component_height": 4,
+            "median_component_width": 5,
+            "median_component_area": 16,
+            "active_row_ratio": 0.7316602316602316
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 1,
+        "formula_structure": 1,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "38d1b8039baa0d4f1a0c",
+      "category": "arxiv_math",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\arxiv_math\\2503.08553_pg25.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 595.2760009765625,
+          "height": 841.8900146484375,
+          "features": {
+            "visible_text_characters": 1779,
+            "pypdf_text_characters": 1779,
+            "text_objects": 641,
+            "median_font_size": 10.909099578857422,
+            "small_text_character_ratio": 0.00505902192242833,
+            "formula_character_ratio": 0.04103428892636313,
+            "numeric_character_ratio": 0.059584035975267007,
+            "horizontal_lines": 6,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": true,
+              "left_objects": 65,
+              "right_objects": 44,
+              "overlapping_rows": 49,
+              "regions": [
+                {
+                  "role": "left-column-candidate",
+                  "bbox": [
+                    118.14893341064453,
+                    83.10739135742188,
+                    332.52447509765625,
+                    722.2938842773438
+                  ]
+                },
+                {
+                  "role": "right-column-candidate",
+                  "bbox": [
+                    268.4785461425781,
+                    83.10739135742188,
+                    478.244140625,
+                    722.2938842773438
+                  ]
+                }
+              ]
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": false,
+            "table_structure": true,
+            "multi_column_order": true,
+            "formula_structure": true,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "table-topology",
+            "layout-reading-order",
+            "formula-recognition"
+          ],
+          "candidate_regions": [
+            {
+              "role": "tiny-text-candidate",
+              "bbox": [
+                268.5654602050781,
+                113.1423110961914,
+                402.34710693359375,
+                447.1539306640625
+              ],
+              "object_count": 9
+            },
+            {
+              "role": "formula-candidate",
+              "bbox": [
+                118.63723754882812,
+                115.4301986694336,
+                476.2677917480469,
+                689.4002685546875
+              ],
+              "object_count": 73
+            },
+            {
+              "role": "table-line-envelope",
+              "bbox": [
+                227.8560028076172,
+                118.24500274658203,
+                378.69000244140625,
+                439.1289978027344
+              ],
+              "line_count": 6
+            },
+            {
+              "role": "left-column-candidate",
+              "bbox": [
+                118.14893341064453,
+                83.10739135742188,
+                332.52447509765625,
+                722.2938842773438
+              ]
+            },
+            {
+              "role": "right-column-candidate",
+              "bbox": [
+                268.4785461425781,
+                83.10739135742188,
+                478.244140625,
+                722.2938842773438
+              ]
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1191,
+            "render_height": 1684,
+            "ink_ratio": 0.0466229300912824,
+            "dark_ratio": 0.030434114927674102,
+            "analysis_width": 400,
+            "analysis_height": 566,
+            "component_count": 944,
+            "components_per_megapixel": 4169.611307420495,
+            "median_component_height": 5.0,
+            "median_component_width": 4.0,
+            "median_component_area": 11.0,
+            "active_row_ratio": 0.5053003533568905
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 0,
+        "table_structure": 1,
+        "multi_column_order": 1,
+        "formula_structure": 1,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "bbdd7a3e4bad0a6afced",
+      "category": "arxiv_math",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\headers_footers\\451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 596.0,
+          "height": 842.0,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 466,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 94,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": true,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr",
+            "pdf-object-visibility-audit",
+            "dual-extractor-layout-audit"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1192,
+            "render_height": 1684,
+            "ink_ratio": 0.38045600918235584,
+            "dark_ratio": 0.21084297135296273,
+            "analysis_width": 400,
+            "analysis_height": 565,
+            "component_count": 269,
+            "components_per_megapixel": 1190.2654867256638,
+            "median_component_height": 5,
+            "median_component_width": 10,
+            "median_component_area": 36,
+            "active_row_ratio": 0.7504424778761062
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 1,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "01436299d1e3ecd71a4b",
+      "category": "headers_footers",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\headers_footers\\96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 585.0,
+          "height": 783.0,
+          "features": {
+            "visible_text_characters": 4764,
+            "pypdf_text_characters": 4836,
+            "text_objects": 186,
+            "median_font_size": 1.0,
+            "small_text_character_ratio": 1.1299328295549957,
+            "formula_character_ratio": 0.001889168765743073,
+            "numeric_character_ratio": 0.05247691015952981,
+            "horizontal_lines": 6,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": true,
+              "left_objects": 61,
+              "right_objects": 61,
+              "overlapping_rows": 57,
+              "regions": [
+                {
+                  "role": "left-column-candidate",
+                  "bbox": [
+                    43.30775451660156,
+                    44.895999908447266,
+                    322.7369384765625,
+                    757.8781127929688
+                  ]
+                },
+                {
+                  "role": "right-column-candidate",
+                  "bbox": [
+                    262.263427734375,
+                    59.35210037231445,
+                    583.2550048828125,
+                    750.422119140625
+                  ]
+                }
+              ]
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": true,
+            "table_structure": true,
+            "multi_column_order": true,
+            "formula_structure": true,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "high-dpi-text-ocr",
+            "table-topology",
+            "layout-reading-order",
+            "formula-recognition"
+          ],
+          "candidate_regions": [
+            {
+              "role": "tiny-text-candidate",
+              "bbox": [
+                43.30775451660156,
+                44.895999908447266,
+                583.2550048828125,
+                784.2459716796875
+              ],
+              "object_count": 186
+            },
+            {
+              "role": "formula-candidate",
+              "bbox": [
+                46.0198974609375,
+                104.19509887695312,
+                556.2459106445312,
+                524.6495971679688
+              ],
+              "object_count": 9
+            },
+            {
+              "role": "table-line-envelope",
+              "bbox": [
+                42.5,
+                56.55399703979492,
+                560.5,
+                721.5
+              ],
+              "line_count": 6
+            },
+            {
+              "role": "left-column-candidate",
+              "bbox": [
+                43.30775451660156,
+                44.895999908447266,
+                322.7369384765625,
+                757.8781127929688
+              ]
+            },
+            {
+              "role": "right-column-candidate",
+              "bbox": [
+                262.263427734375,
+                59.35210037231445,
+                583.2550048828125,
+                750.422119140625
+              ]
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1170,
+            "render_height": 1566,
+            "ink_ratio": 0.16307812380609316,
+            "dark_ratio": 0.09088428245516368,
+            "analysis_width": 400,
+            "analysis_height": 535,
+            "component_count": 1253,
+            "components_per_megapixel": 5855.140186915888,
+            "median_component_height": 5,
+            "median_component_width": 8,
+            "median_component_area": 24,
+            "active_row_ratio": 0.9065420560747663
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 1,
+        "table_structure": 1,
+        "multi_column_order": 1,
+        "formula_structure": 1,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "ea5308b1dbbedf35b57d",
+      "category": "headers_footers",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\long_tiny_text\\13_pg32_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 408.6000061035156,
+          "height": 579.2000122070312,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 7382,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 1477,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": true,
+            "dense_tiny_raster": true
+          },
+          "specialists": [
+            "ocr",
+            "pdf-object-visibility-audit",
+            "dual-extractor-layout-audit",
+            "high-dpi-tiny-text-ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 818,
+            "render_height": 1159,
+            "ink_ratio": 0.33917191069782354,
+            "dark_ratio": 0.07279903634994336,
+            "analysis_width": 400,
+            "analysis_height": 567,
+            "component_count": 1443,
+            "components_per_megapixel": 6362.4338624338625,
+            "median_component_height": 6,
+            "median_component_width": 12,
+            "median_component_area": 47,
+            "active_row_ratio": 0.9241622574955908
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 1,
+        "dense_tiny_raster": 1
+      },
+      "gold_used": false,
+      "id": "047cfd6baa745ccc1170",
+      "category": "long_tiny_text",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\long_tiny_text\\11_pg146_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 355.0,
+          "height": 580.0,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 4093,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 896,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": true,
+            "dense_tiny_raster": true
+          },
+          "specialists": [
+            "ocr",
+            "pdf-object-visibility-audit",
+            "dual-extractor-layout-audit",
+            "high-dpi-tiny-text-ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 710,
+            "render_height": 1160,
+            "ink_ratio": 0.9588683827100534,
+            "dark_ratio": 0.12255463817387081,
+            "analysis_width": 400,
+            "analysis_height": 654,
+            "component_count": 283,
+            "components_per_megapixel": 1081.8042813455656,
+            "median_component_height": 3,
+            "median_component_width": 3,
+            "median_component_area": 5,
+            "active_row_ratio": 1.0
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 1,
+        "dense_tiny_raster": 1
+      },
+      "gold_used": false,
+      "id": "24ef28f26e5e96568639",
+      "category": "long_tiny_text",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\multi_column\\07c14b471fd33c56b988cc7a58dae211d16f_page_13_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 556.7999877929688,
+          "height": 817.9200439453125,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 6160,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 1246,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": true,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr",
+            "pdf-object-visibility-audit",
+            "dual-extractor-layout-audit"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1114,
+            "render_height": 1636,
+            "ink_ratio": 0.1302773546724726,
+            "dark_ratio": 0.07912300878351981,
+            "analysis_width": 400,
+            "analysis_height": 587,
+            "component_count": 2210,
+            "components_per_megapixel": 9412.265758091993,
+            "median_component_height": 4.0,
+            "median_component_width": 6.0,
+            "median_component_area": 17.0,
+            "active_row_ratio": 0.7342419080068143
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 1,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "009fd5fc925eee086690",
+      "category": "multi_column",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\multi_column\\03b953c18a4f7d2bbe390940dec839395cdd_page_18_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 612.0,
+          "height": 792.0,
+          "features": {
+            "visible_text_characters": 3494,
+            "pypdf_text_characters": 3511,
+            "text_objects": 129,
+            "median_font_size": 1.0,
+            "small_text_character_ratio": 1.1805953062392673,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0022896393817973667,
+            "horizontal_lines": 0,
+            "visibility_candidates": 2,
+            "column_signal": {
+              "detected": true,
+              "left_objects": 45,
+              "right_objects": 41,
+              "overlapping_rows": 42,
+              "regions": [
+                {
+                  "role": "left-column-candidate",
+                  "bbox": [
+                    37.36000061035156,
+                    57.67981719970703,
+                    334.880126953125,
+                    759.6712036132812
+                  ]
+                },
+                {
+                  "role": "right-column-candidate",
+                  "bbox": [
+                    339.8031005859375,
+                    59.909847259521484,
+                    576.0812377929688,
+                    535.1900024414062
+                  ]
+                }
+              ]
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": true,
+            "table_structure": false,
+            "multi_column_order": true,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "high-dpi-text-ocr",
+            "layout-reading-order",
+            "pdf-object-visibility-audit"
+          ],
+          "candidate_regions": [
+            {
+              "role": "tiny-text-candidate",
+              "bbox": [
+                37.36000061035156,
+                57.67981719970703,
+                576.0812377929688,
+                759.6712036132812
+              ],
+              "object_count": 129
+            },
+            {
+              "role": "left-column-candidate",
+              "bbox": [
+                37.36000061035156,
+                57.67981719970703,
+                334.880126953125,
+                759.6712036132812
+              ]
+            },
+            {
+              "role": "right-column-candidate",
+              "bbox": [
+                339.8031005859375,
+                59.909847259521484,
+                576.0812377929688,
+                535.1900024414062
+              ]
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1224,
+            "render_height": 1584,
+            "ink_ratio": 0.3008258648577276,
+            "dark_ratio": 0.107407304251667,
+            "analysis_width": 400,
+            "analysis_height": 518,
+            "component_count": 1746,
+            "components_per_megapixel": 8426.640926640926,
+            "median_component_height": 4.0,
+            "median_component_width": 5.0,
+            "median_component_area": 12.0,
+            "active_row_ratio": 0.8416988416988417
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 1,
+        "table_structure": 0,
+        "multi_column_order": 1,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "02d91637c82946f0d90c",
+      "category": "multi_column",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\old_scans\\64.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 2630.25,
+          "height": 2056.5,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 0,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 5261,
+            "render_height": 4113,
+            "ink_ratio": 0.19359804770138106,
+            "dark_ratio": 0.09996745152261759,
+            "analysis_width": 400,
+            "analysis_height": 313,
+            "component_count": 930,
+            "components_per_megapixel": 7428.11501597444,
+            "median_component_height": 4.0,
+            "median_component_width": 8.0,
+            "median_component_area": 26.0,
+            "active_row_ratio": 0.9009584664536742
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "b70e4d45edd48adba927",
+      "category": "old_scans",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\old_scans\\31.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 1532.25,
+          "height": 1980.0,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 0,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 3065,
+            "render_height": 3960,
+            "ink_ratio": 0.08849209880204986,
+            "dark_ratio": 0.0022700907937449537,
+            "analysis_width": 400,
+            "analysis_height": 517,
+            "component_count": 1917,
+            "components_per_megapixel": 9269.825918762088,
+            "median_component_height": 3,
+            "median_component_width": 3,
+            "median_component_area": 5,
+            "active_row_ratio": 0.816247582205029
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "e0213670c53e5dad0bd4",
+      "category": "old_scans",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\old_scans_math\\5_pg174.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 380.0,
+          "height": 641.0,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 0,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 760,
+            "render_height": 1282,
+            "ink_ratio": 0.06690922900073898,
+            "dark_ratio": 0.05337158223171032,
+            "analysis_width": 400,
+            "analysis_height": 675,
+            "component_count": 546,
+            "components_per_megapixel": 2022.2222222222222,
+            "median_component_height": 7.0,
+            "median_component_width": 7.0,
+            "median_component_area": 26.0,
+            "active_row_ratio": 0.6444444444444445
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "5a217f1d2a479db574ee",
+      "category": "old_scans_math",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\old_scans_math\\3_pg39.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 364.67999267578125,
+          "height": 561.9600219726562,
+          "features": {
+            "visible_text_characters": 0,
+            "pypdf_text_characters": 0,
+            "text_objects": 0,
+            "median_font_size": null,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.0,
+            "numeric_character_ratio": 0.0,
+            "horizontal_lines": 0,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 0,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": true,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": false,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "ocr"
+          ],
+          "candidate_regions": [],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 730,
+            "render_height": 1124,
+            "ink_ratio": 0.08753473407107688,
+            "dark_ratio": 0.06173524106664067,
+            "analysis_width": 400,
+            "analysis_height": 616,
+            "component_count": 571,
+            "components_per_megapixel": 2317.37012987013,
+            "median_component_height": 8,
+            "median_component_width": 8,
+            "median_component_area": 32,
+            "active_row_ratio": 0.6493506493506493
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 1,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 0,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "dd70da3a28a44803921f",
+      "category": "old_scans_math",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\tables\\4c77cbf4de004721c9da33c7f3843716c9a6_pg4_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 595.3200073242188,
+          "height": 841.9200439453125,
+          "features": {
+            "visible_text_characters": 1849,
+            "pypdf_text_characters": 1862,
+            "text_objects": 232,
+            "median_font_size": 9.960000038146973,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.2314764737696052,
+            "numeric_character_ratio": 0.39210383991346676,
+            "horizontal_lines": 15,
+            "visibility_candidates": 1,
+            "column_signal": {
+              "detected": true,
+              "left_objects": 127,
+              "right_objects": 88,
+              "overlapping_rows": 114,
+              "regions": [
+                {
+                  "role": "left-column-candidate",
+                  "bbox": [
+                    38.93400192260742,
+                    23.145000457763672,
+                    327.36871337890625,
+                    819.654052734375
+                  ]
+                },
+                {
+                  "role": "right-column-candidate",
+                  "bbox": [
+                    270.8098449707031,
+                    23.145000457763672,
+                    555.89501953125,
+                    819.654052734375
+                  ]
+                }
+              ]
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": false,
+            "table_structure": true,
+            "multi_column_order": true,
+            "formula_structure": true,
+            "hidden_or_nonvisible_text": true,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "table-topology",
+            "layout-reading-order",
+            "formula-recognition",
+            "pdf-object-visibility-audit"
+          ],
+          "candidate_regions": [
+            {
+              "role": "formula-candidate",
+              "bbox": [
+                39.069000244140625,
+                357.4005126953125,
+                293.729736328125,
+                819.654052734375
+              ],
+              "object_count": 49
+            },
+            {
+              "role": "table-line-envelope",
+              "bbox": [
+                50.367000579833984,
+                353.9499816894531,
+                549.761962890625,
+                773.739990234375
+              ],
+              "line_count": 15
+            },
+            {
+              "role": "left-column-candidate",
+              "bbox": [
+                38.93400192260742,
+                23.145000457763672,
+                327.36871337890625,
+                819.654052734375
+              ]
+            },
+            {
+              "role": "right-column-candidate",
+              "bbox": [
+                270.8098449707031,
+                23.145000457763672,
+                555.89501953125,
+                819.654052734375
+              ]
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1191,
+            "render_height": 1684,
+            "ink_ratio": 0.11255985608612495,
+            "dark_ratio": 0.04137174892453496,
+            "analysis_width": 400,
+            "analysis_height": 566,
+            "component_count": 1120,
+            "components_per_megapixel": 4946.9964664310955,
+            "median_component_height": 5.0,
+            "median_component_width": 3.0,
+            "median_component_area": 10.0,
+            "active_row_ratio": 0.7473498233215548
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 0,
+        "table_structure": 1,
+        "multi_column_order": 1,
+        "formula_structure": 1,
+        "hidden_or_nonvisible_text": 1,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "2a2a24c81037bbed7850",
+      "category": "table_tests",
+      "split": "dev"
+    },
+    {
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\olmocr-bench\\pdfs\\tables\\033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+      "policy_version": "pdf-region-risk-v0",
+      "object_layer_status": "COMPLETED",
+      "pages": [
+        {
+          "page": 1,
+          "width": 595.0,
+          "height": 842.0,
+          "features": {
+            "visible_text_characters": 2354,
+            "pypdf_text_characters": 2354,
+            "text_objects": 2207,
+            "median_font_size": 13.329999923706055,
+            "small_text_character_ratio": 0.0,
+            "formula_character_ratio": 0.004248088360237893,
+            "numeric_character_ratio": 0.03993203058623619,
+            "horizontal_lines": 111,
+            "visibility_candidates": 0,
+            "column_signal": {
+              "detected": false,
+              "left_objects": 5,
+              "right_objects": 0,
+              "overlapping_rows": 0,
+              "regions": []
+            }
+          },
+          "risks": {
+            "scan_or_missing_text_layer": false,
+            "tiny_text": false,
+            "table_structure": false,
+            "multi_column_order": false,
+            "formula_structure": true,
+            "hidden_or_nonvisible_text": false,
+            "text_extractor_disagreement": false,
+            "dense_tiny_raster": false
+          },
+          "specialists": [
+            "formula-recognition"
+          ],
+          "candidate_regions": [
+            {
+              "role": "formula-candidate",
+              "bbox": [
+                111.42560577392578,
+                180.38406372070312,
+                486.4740905761719,
+                657.0501708984375
+              ],
+              "object_count": 10
+            }
+          ],
+          "gold_used": false,
+          "raster_features": {
+            "dpi": 144,
+            "render_width": 1190,
+            "render_height": 1684,
+            "ink_ratio": 0.11100670672069303,
+            "dark_ratio": 0.08920038324118246,
+            "analysis_width": 400,
+            "analysis_height": 566,
+            "component_count": 304,
+            "components_per_megapixel": 1342.756183745583,
+            "median_component_height": 5.0,
+            "median_component_width": 11.0,
+            "median_component_area": 36.5,
+            "active_row_ratio": 0.7614840989399293
+          }
+        }
+      ],
+      "risk_page_counts": {
+        "scan_or_missing_text_layer": 0,
+        "tiny_text": 0,
+        "table_structure": 0,
+        "multi_column_order": 0,
+        "formula_structure": 1,
+        "hidden_or_nonvisible_text": 0,
+        "text_extractor_disagreement": 0,
+        "dense_tiny_raster": 0
+      },
+      "gold_used": false,
+      "id": "7ee3309b11394179f511",
+      "category": "table_tests",
+      "split": "dev"
+    }
+  ],
+  "gold_used": false,
+  "claim_boundary": "Heuristic source-PDF features identify specialist candidates only. They are not semantic confidence, do not select between candidate outputs, and are not frozen for the next unseen holdout."
+}

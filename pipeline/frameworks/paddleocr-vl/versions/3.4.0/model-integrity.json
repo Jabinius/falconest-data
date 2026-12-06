@@ -1,0 +1,18 @@
+﻿{
+    "schema_version":  "1.0",
+    "generated_at":  "2026-07-24T12:12:09.6669800Z",
+    "framework":  "paddleocr-vl",
+    "version":  "3.4.0",
+    "models":  [
+                   {
+                       "name":  "PaddleOCR-VL-1.5-0.9B",
+                       "revision":  "bundled-in-offline-image",
+                       "storage":  "container",
+                       "path":  "/home/paddleocr/.paddlex/official_models/PaddleOCR-VL-1.5",
+                       "container_image_digest":  "sha256:75dae26c0c2596819e93564d58817554dc64dbdaa3b6d021e42a87daec84fbc5",
+                       "files":  [
+
+                                 ]
+                   }
+               ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0",
+  "contract_id": "pdf-richtext-acceptance-v1",
+  "status": "FROZEN_DEFINITION_NOT_YET_SATISFIED",
+  "scope": "A fixed, versioned evaluation suite for local PDF-to-rich-text conversion. This contract does not authorize a universal claim over arbitrary PDFs.",
+  "budget": {
+    "pages": 100,
+    "maximum_wall_seconds": 1800,
+    "includes_cold_start": true,
+    "conversion_completion_required": true,
+    "timeouts_and_missing_pages_are_failures": true
+  },
+  "result_model": {
+    "states": [
+      "PASS",
+      "FAIL",
+      "UNMEASURED"
+    ],
+    "aggregate_rule": "PASS only when every required dimension is PASS on the same frozen holdout and all non-quality gates pass.",
+    "unmeasured_rule": "UNMEASURED is never coerced to PASS or excluded from a denominator.",
+    "abstention_rule": "An abstention is acceptable only when the source is genuinely indeterminate or confidence is below the frozen threshold; it remains a reviewed item and never counts as an automatically correct transcription."
+  },
+  "required_dimensions": [
+    {
+      "id": "input_integrity",
+      "label": "输入与页覆盖",
+      "unit": "document",
+      "pass_condition": "Source SHA-256 recorded; every source page represented exactly once; no silent truncation or substitution.",
+      "forbidden_proxies": []
+    },
+    {
+      "id": "text_semantics",
+      "label": "正文字符与自然语言",
+      "unit": "Gold span and document",
+      "pass_condition": "All frozen exact/fuzzy text facts pass; no missing text block; character identity and language-aware reading order meet the frozen thresholds.",
+      "forbidden_proxies": [
+        "nonempty output",
+        "OCR confidence alone",
+        "visual page similarity"
+      ]
+    },
+    {
+      "id": "formula_semantics",
+      "label": "公式字符与二维语义",
+      "unit": "human-verified formula region",
+      "pass_condition": "Every formula passes canonical semantic comparison and source-visual alignment against two-reviewer Gold; disagreements are adjudicated before scoring.",
+      "forbidden_proxies": [
+        "KaTeX renderability",
+        "balanced delimiters",
+        "nonempty model output",
+        "source-image fallback",
+        "cross-model agreement without Gold"
+      ]
+    },
+    {
+      "id": "table_semantics",
+      "label": "表格拓扑与内容",
+      "unit": "human-verified table region",
+      "pass_condition": "Cell text, rows, columns, row/column spans, header relationships and cross-page continuation all pass frozen Gold checks.",
+      "forbidden_proxies": [
+        "Markdown pipe count",
+        "table presence",
+        "row count alone"
+      ]
+    },
+    {
+      "id": "image_semantics",
+      "label": "图片文字与语义",
+      "unit": "human-verified image region",
+      "pass_condition": "Embedded image identity, visible text and required natural-language description pass separate two-reviewer Gold checks.",
+      "forbidden_proxies": [
+        "image presence",
+        "nonempty caption",
+        "OCR text as semantic description"
+      ]
+    },
+    {
+      "id": "reading_order",
+      "label": "版面与阅读顺序",
+      "unit": "page and region graph",
+      "pass_condition": "All frozen ordering relations, column transitions, captions, footnotes and exclusions pass human-verified Gold.",
+      "forbidden_proxies": [
+        "top-left geometric sort alone"
+      ]
+    },
+    {
+      "id": "visual_fidelity",
+      "label": "视觉原貌",
+      "unit": "rendered page and fallback region",
+      "pass_condition": "Pinned-renderer page/region comparison passes frozen pixel, geometry and asset-identity thresholds; differences are reported independently of semantic accuracy.",
+      "forbidden_proxies": [
+        "semantic fact score"
+      ]
+    },
+    {
+      "id": "richtext_editability",
+      "label": "富文本结构与可编辑性",
+      "unit": "HTML DOM block",
+      "pass_condition": "Required headings, paragraphs, lists, links, forms, styles, tables, formulas and images remain structured and selectable; no full-page screenshot substitution.",
+      "forbidden_proxies": [
+        "page screenshot",
+        "plain text only"
+      ]
+    },
+    {
+      "id": "segmented_copy",
+      "label": "分段复制",
+      "unit": "block x browser x paste target",
+      "pass_condition": "Every block exposes a copy control; frozen representative blocks preserve exact text/plain and text/html in real browsers and required desktop paste targets.",
+      "forbidden_proxies": [
+        "copy-button count alone",
+        "synthetic clipboard payload without read-back"
+      ]
+    },
+    {
+      "id": "encoding",
+      "label": "编码与乱码",
+      "unit": "all textual artifacts and rendered pages",
+      "pass_condition": "Strict UTF-8 decode succeeds; U+FFFD and invalid scalar count are zero; required glyphs render without tofu on the platform matrix.",
+      "forbidden_proxies": [
+        "successful file open"
+      ]
+    }
+  ],
+  "non_quality_gates": [
+    {
+      "id": "runtime",
+      "pass_condition": "The same frozen holdout completes in no more than 1800 wall seconds per 100 pages including cold start."
+    },
+    {
+      "id": "resource",
+      "pass_condition": "Peak RAM, VRAM and disk use fit the frozen local hardware profile without OOM, retry-based omission or remote inference."
+    },
+    {
+      "id": "platform",
+      "pass_condition": "The frozen platform matrix covers Windows, Linux and macOS plus Chromium, Firefox and WebKit/Safari, with limitations recorded as failures or UNMEASURED."
+    },
+    {
+      "id": "provenance",
+      "pass_condition": "Every model, framework, prompt, source and artifact has a pinned version or SHA-256; candidate environments do not overwrite the current profile."
+    },
+    {
+      "id": "holdout_integrity",
+      "pass_condition": "Routing policy and thresholds are frozen before the holdout is opened; the holdout is executed once and all outcomes are retained."
+    }
+  ],
+  "promotion_policy": {
+    "development_data_may_tune_policy": true,
+    "development_scores_may_promote": false,
+    "two_independent_reviewers_required": true,
+    "adjudication_required_on_disagreement": true,
+    "same_input_and_evaluator_required": true,
+    "automatic_replacement_requires_gold_or_character_preserving_proof": true,
+    "universal_100_percent_claim": "PROHIBITED",
+    "fixed_suite_100_percent_claim": "ALLOWED_ONLY_IF_ALL_REQUIRED_DIMENSIONS_AND_GATES_PASS"
+  },
+  "current_evidence_snapshot": {
+    "as_of": "2026-08-04",
+    "overall": "NOT_READY",
+    "proved": [
+      "actual 100-page cold-start runtime 211.11 seconds is within budget",
+      "Windows Chrome and Edge formula presentation is complete by 380 KaTeX plus 3 labeled source fallbacks",
+      "strict UTF-8 replacement-character count is zero in the audited artifacts",
+      "the 100-page v6 routing candidate annotates all 1866 blocks and performs zero semantic candidate replacements"
+    ],
+    "not_proved": [
+      "formula semantic accuracy",
+      "image semantic accuracy",
+      "real long-document semantic accuracy",
+      "macOS and desktop paste compatibility",
+      "frozen holdout aggregate"
+    ],
+    "blocking_evidence": [
+      "five formula Gold items lack two-reviewer consensus",
+      "twenty image-semantic items lack two-reviewer consensus",
+      "five table and five reading-order items lack two-reviewer consensus",
+      "three formula recognizers produced zero safe semantic replacements on the five residual regions"
+    ]
+  },
+  "evidence": [
+    "benchmarks/reports/pdf-evaluation-coverage-v2-20260804.json",
+    "benchmarks/reports/paddle-vllm-045-100p-formula-boundary-repair-v4-20260804.json",
+    "benchmarks/reports/paddle-100p-formula-residual-three-provider-mfr-audit-20260804.json",
+    "benchmarks/reports/segmented-copy-formula-visual-fallback-v5b-windows-20260804.json",
+    "benchmarks/reports/paddle-vllm-045-100p-confidence-routed-v6-20260804.json",
+    "benchmarks/reports/segmented-copy-confidence-routed-v6-windows-20260804.json"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "framework": "hybrid-workflow",
+  "version": "1.0.0",
+  "status": "experimental",
+  "runtime": {
+    "kind": "offline-routed-composition",
+    "network": "none"
+  },
+  "hardware": {
+    "gpu": "optional; delegated to the configured local primary"
+  },
+  "modes": [
+    "offline-routed"
+  ],
+  "default_mode": "offline-routed",
+  "inputs": [
+    "pdf"
+  ],
+  "outputs": [
+    "document-json",
+    "markdown",
+    "html",
+    "raw",
+    "workflow-manifest",
+    "layout-risk-profile",
+    "region-execution-plan",
+    "region-crops"
+  ],
+  "offline": true,
+  "primary_framework": "resilient-local-pdf",
+  "primary_version": "1.8.0",
+  "primary_mode": "adaptive-document-type-route",
+  "crop_dpi": 300,
+  "stages": [
+    "semantic-primary",
+    "layout-and-risk-analysis",
+    "specialist-routing-plan",
+    "specialist-crop-materialization",
+    "official-omnidocbench-evaluation"
+  ],
+  "capability_boundary": "The primary parser runs locally. Specialist crops are retained as auditable evidence and are not auto-fused until a scored fusion contract exists.",
+  "promotion_gate": "Require official OmniDocBench end2end evidence, no missing predictions, and a reviewed specialist fusion policy before promotion."
+}

@@ -1,0 +1,637 @@
+{
+  "schema_version": "mixed-native-scan-method-matrix-v1",
+  "status": "COMPLETED_DEVELOPMENT_DUAL_SCOPE_ONLY",
+  "created_at": "2026-08-04T00:15:25.799894+00:00",
+  "case": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\mixed-native-scan-dev20",
+  "case_manifest_sha256": "da5a0f3c69fc2bec38bdb67fbd78b17fd1349d23031d3d6687c46417c8de0ac5",
+  "source_pdf_sha256": "cda52269ae14370d53be89a17c98872224299ad6b19404f160df197ee5fdf5af",
+  "pages": 20,
+  "native_pages": 10,
+  "scan_pages": 10,
+  "results": [
+    {
+      "run_id": "mixed-dev20-resilient-v1.3",
+      "framework": "resilient-local-pdf",
+      "version": "1.3.0",
+      "mode": "semantic-first-scan-document-fallback",
+      "status": "NEEDS_REVIEW",
+      "adapter_seconds": 7.686999999998079,
+      "end_to_end_seconds": 16.356257,
+      "pages": 20,
+      "represented_pages": 10,
+      "blocks": 202,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 19,
+        "warn": 3,
+        "fail": 0
+      },
+      "languages": {
+        "de": {
+          "spans": 259,
+          "strict": 0,
+          "caseless": 0,
+          "fuzzy_90": 0,
+          "characters": 6765,
+          "strict_characters": 0,
+          "fuzzy_90_characters": 0,
+          "strict_span_recall": 0.0,
+          "caseless_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0,
+          "strict_character_weighted_recall": 0.0,
+          "fuzzy_90_character_weighted_recall": 0.0
+        },
+        "fr": {
+          "spans": 298,
+          "strict": 0,
+          "caseless": 0,
+          "fuzzy_90": 0,
+          "characters": 7609,
+          "strict_characters": 0,
+          "fuzzy_90_characters": 0,
+          "strict_span_recall": 0.0,
+          "caseless_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0,
+          "strict_character_weighted_recall": 0.0,
+          "fuzzy_90_character_weighted_recall": 0.0
+        }
+      },
+      "labels": {
+        "answer": {
+          "spans": 210,
+          "strict": 0,
+          "fuzzy_90": 0,
+          "strict_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0
+        },
+        "header": {
+          "spans": 13,
+          "strict": 0,
+          "fuzzy_90": 0,
+          "strict_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0
+        },
+        "other": {
+          "spans": 179,
+          "strict": 0,
+          "fuzzy_90": 0,
+          "strict_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0
+        },
+        "question": {
+          "spans": 155,
+          "strict": 0,
+          "fuzzy_90": 0,
+          "strict_span_recall": 0.0,
+          "fuzzy_90_span_recall": 0.0
+        }
+      },
+      "linking": {
+        "official_link_pairs": 246,
+        "pairs_with_both_endpoint_texts_fuzzy_90": 0,
+        "endpoint_coverage": 0.0,
+        "structured_link_recall": null,
+        "status": "UNMEASURED_OUTPUT_PROTOCOL_HAS_NO_XFUND_KIE_LINKS"
+      },
+      "page_results": [
+        {
+          "page": 2,
+          "language": "de",
+          "output_nonempty": false,
+          "spans": 93,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 4,
+          "language": "de",
+          "output_nonempty": false,
+          "spans": 71,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 6,
+          "language": "de",
+          "output_nonempty": false,
+          "spans": 60,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 8,
+          "language": "de",
+          "output_nonempty": false,
+          "spans": 21,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 10,
+          "language": "de",
+          "output_nonempty": false,
+          "spans": 14,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 12,
+          "language": "fr",
+          "output_nonempty": false,
+          "spans": 39,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 14,
+          "language": "fr",
+          "output_nonempty": false,
+          "spans": 117,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 16,
+          "language": "fr",
+          "output_nonempty": false,
+          "spans": 50,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 18,
+          "language": "fr",
+          "output_nonempty": false,
+          "spans": 45,
+          "strict": 0,
+          "fuzzy_90": 0
+        },
+        {
+          "page": 20,
+          "language": "fr",
+          "output_nonempty": false,
+          "spans": 47,
+          "strict": 0,
+          "fuzzy_90": 0
+        }
+      ],
+      "claim_boundary": "Strict and fuzzy span recall score only official XFUND annotated text. Fuzzy_90 means at least 90% of the normalized Gold span occurs contiguously; it is reported separately and never replaces strict recall. Endpoint coverage does not prove key-value relation recovery. Unannotated page content, reading order, styles, tables, native form controls and image semantics remain unscored.",
+      "scan_text": {
+        "spans": 557,
+        "strict": 0,
+        "caseless": 0,
+        "fuzzy_90": 0,
+        "characters": 14374,
+        "strict_characters": 0,
+        "fuzzy_90_characters": 0,
+        "strict_span_recall": 0.0,
+        "caseless_span_recall": 0.0,
+        "fuzzy_90_span_recall": 0.0,
+        "strict_character_weighted_recall": 0.0,
+        "fuzzy_90_character_weighted_recall": 0.0
+      },
+      "native_text_coverage": {
+        "scope": "source-derived-native-text-coverage-anchor-not-semantic-gold",
+        "pages": 10,
+        "represented_pages": 10,
+        "anchors": 284,
+        "strict": 192,
+        "fuzzy_90": 199,
+        "strict_anchor_recall": 0.676056338028169,
+        "fuzzy_90_anchor_recall": 0.7007042253521126,
+        "page_results": [
+          {
+            "page": 1,
+            "anchors": 20,
+            "strict": 13,
+            "fuzzy_90": 13,
+            "output_nonempty": true
+          },
+          {
+            "page": 3,
+            "anchors": 22,
+            "strict": 14,
+            "fuzzy_90": 14,
+            "output_nonempty": true
+          },
+          {
+            "page": 5,
+            "anchors": 22,
+            "strict": 14,
+            "fuzzy_90": 15,
+            "output_nonempty": true
+          },
+          {
+            "page": 7,
+            "anchors": 37,
+            "strict": 35,
+            "fuzzy_90": 35,
+            "output_nonempty": true
+          },
+          {
+            "page": 9,
+            "anchors": 35,
+            "strict": 25,
+            "fuzzy_90": 25,
+            "output_nonempty": true
+          },
+          {
+            "page": 11,
+            "anchors": 32,
+            "strict": 17,
+            "fuzzy_90": 17,
+            "output_nonempty": true
+          },
+          {
+            "page": 13,
+            "anchors": 29,
+            "strict": 16,
+            "fuzzy_90": 16,
+            "output_nonempty": true
+          },
+          {
+            "page": 15,
+            "anchors": 32,
+            "strict": 19,
+            "fuzzy_90": 19,
+            "output_nonempty": true
+          },
+          {
+            "page": 17,
+            "anchors": 30,
+            "strict": 21,
+            "fuzzy_90": 26,
+            "output_nonempty": true
+          },
+          {
+            "page": 19,
+            "anchors": 25,
+            "strict": 18,
+            "fuzzy_90": 19,
+            "output_nonempty": true
+          }
+        ]
+      },
+      "routing": {
+        "selected": "opendataloader-pdf",
+        "expected_scan_pages": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "observed_scan_pages": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "exact_page_classification": true,
+        "page_fusion_completed": false,
+        "gold_used": false
+      },
+      "page_fusion": null
+    },
+    {
+      "run_id": "mixed-dev20-resilient-v1.4-page-fusion",
+      "framework": "resilient-local-pdf",
+      "version": "1.4.0",
+      "mode": "semantic-first-page-fusion",
+      "status": "NEEDS_REVIEW",
+      "adapter_seconds": 42.546000000002095,
+      "end_to_end_seconds": 48.362884,
+      "pages": 20,
+      "represented_pages": 20,
+      "blocks": 436,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 19,
+        "warn": 2,
+        "fail": 1
+      },
+      "languages": {
+        "de": {
+          "spans": 259,
+          "strict": 179,
+          "caseless": 183,
+          "fuzzy_90": 196,
+          "characters": 6765,
+          "strict_characters": 4015,
+          "fuzzy_90_characters": 5084,
+          "strict_span_recall": 0.6911196911196911,
+          "caseless_span_recall": 0.7065637065637066,
+          "fuzzy_90_span_recall": 0.7567567567567568,
+          "strict_character_weighted_recall": 0.5934959349593496,
+          "fuzzy_90_character_weighted_recall": 0.7515151515151515
+        },
+        "fr": {
+          "spans": 298,
+          "strict": 230,
+          "caseless": 234,
+          "fuzzy_90": 241,
+          "characters": 7609,
+          "strict_characters": 6527,
+          "fuzzy_90_characters": 6837,
+          "strict_span_recall": 0.7718120805369127,
+          "caseless_span_recall": 0.785234899328859,
+          "fuzzy_90_span_recall": 0.8087248322147651,
+          "strict_character_weighted_recall": 0.8577999737153371,
+          "fuzzy_90_character_weighted_recall": 0.8985412012090945
+        }
+      },
+      "labels": {
+        "answer": {
+          "spans": 210,
+          "strict": 139,
+          "fuzzy_90": 161,
+          "strict_span_recall": 0.6619047619047619,
+          "fuzzy_90_span_recall": 0.7666666666666667
+        },
+        "header": {
+          "spans": 13,
+          "strict": 11,
+          "fuzzy_90": 11,
+          "strict_span_recall": 0.8461538461538461,
+          "fuzzy_90_span_recall": 0.8461538461538461
+        },
+        "other": {
+          "spans": 179,
+          "strict": 119,
+          "fuzzy_90": 122,
+          "strict_span_recall": 0.664804469273743,
+          "fuzzy_90_span_recall": 0.6815642458100558
+        },
+        "question": {
+          "spans": 155,
+          "strict": 140,
+          "fuzzy_90": 143,
+          "strict_span_recall": 0.9032258064516129,
+          "fuzzy_90_span_recall": 0.9225806451612903
+        }
+      },
+      "linking": {
+        "official_link_pairs": 246,
+        "pairs_with_both_endpoint_texts_fuzzy_90": 184,
+        "endpoint_coverage": 0.7479674796747967,
+        "structured_link_recall": null,
+        "status": "UNMEASURED_OUTPUT_PROTOCOL_HAS_NO_XFUND_KIE_LINKS"
+      },
+      "page_results": [
+        {
+          "page": 2,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 93,
+          "strict": 67,
+          "fuzzy_90": 73
+        },
+        {
+          "page": 4,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 71,
+          "strict": 56,
+          "fuzzy_90": 61
+        },
+        {
+          "page": 6,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 60,
+          "strict": 36,
+          "fuzzy_90": 38
+        },
+        {
+          "page": 8,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 21,
+          "strict": 14,
+          "fuzzy_90": 17
+        },
+        {
+          "page": 10,
+          "language": "de",
+          "output_nonempty": true,
+          "spans": 14,
+          "strict": 6,
+          "fuzzy_90": 7
+        },
+        {
+          "page": 12,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 39,
+          "strict": 29,
+          "fuzzy_90": 33
+        },
+        {
+          "page": 14,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 117,
+          "strict": 94,
+          "fuzzy_90": 96
+        },
+        {
+          "page": 16,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 50,
+          "strict": 42,
+          "fuzzy_90": 46
+        },
+        {
+          "page": 18,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 45,
+          "strict": 38,
+          "fuzzy_90": 39
+        },
+        {
+          "page": 20,
+          "language": "fr",
+          "output_nonempty": true,
+          "spans": 47,
+          "strict": 27,
+          "fuzzy_90": 27
+        }
+      ],
+      "claim_boundary": "Strict and fuzzy span recall score only official XFUND annotated text. Fuzzy_90 means at least 90% of the normalized Gold span occurs contiguously; it is reported separately and never replaces strict recall. Endpoint coverage does not prove key-value relation recovery. Unannotated page content, reading order, styles, tables, native form controls and image semantics remain unscored.",
+      "scan_text": {
+        "spans": 557,
+        "strict": 409,
+        "caseless": 417,
+        "fuzzy_90": 437,
+        "characters": 14374,
+        "strict_characters": 10542,
+        "fuzzy_90_characters": 11921,
+        "strict_span_recall": 0.7342908438061041,
+        "caseless_span_recall": 0.748653500897666,
+        "fuzzy_90_span_recall": 0.7845601436265709,
+        "strict_character_weighted_recall": 0.733407541394184,
+        "fuzzy_90_character_weighted_recall": 0.829344650062613
+      },
+      "native_text_coverage": {
+        "scope": "source-derived-native-text-coverage-anchor-not-semantic-gold",
+        "pages": 10,
+        "represented_pages": 10,
+        "anchors": 284,
+        "strict": 182,
+        "fuzzy_90": 189,
+        "strict_anchor_recall": 0.6408450704225352,
+        "fuzzy_90_anchor_recall": 0.6654929577464789,
+        "page_results": [
+          {
+            "page": 1,
+            "anchors": 20,
+            "strict": 13,
+            "fuzzy_90": 13,
+            "output_nonempty": true
+          },
+          {
+            "page": 3,
+            "anchors": 22,
+            "strict": 14,
+            "fuzzy_90": 14,
+            "output_nonempty": true
+          },
+          {
+            "page": 5,
+            "anchors": 22,
+            "strict": 14,
+            "fuzzy_90": 15,
+            "output_nonempty": true
+          },
+          {
+            "page": 7,
+            "anchors": 37,
+            "strict": 35,
+            "fuzzy_90": 35,
+            "output_nonempty": true
+          },
+          {
+            "page": 9,
+            "anchors": 35,
+            "strict": 25,
+            "fuzzy_90": 25,
+            "output_nonempty": true
+          },
+          {
+            "page": 11,
+            "anchors": 32,
+            "strict": 15,
+            "fuzzy_90": 15,
+            "output_nonempty": true
+          },
+          {
+            "page": 13,
+            "anchors": 29,
+            "strict": 16,
+            "fuzzy_90": 16,
+            "output_nonempty": true
+          },
+          {
+            "page": 15,
+            "anchors": 32,
+            "strict": 11,
+            "fuzzy_90": 11,
+            "output_nonempty": true
+          },
+          {
+            "page": 17,
+            "anchors": 30,
+            "strict": 21,
+            "fuzzy_90": 26,
+            "output_nonempty": true
+          },
+          {
+            "page": 19,
+            "anchors": 25,
+            "strict": 18,
+            "fuzzy_90": 19,
+            "output_nonempty": true
+          }
+        ]
+      },
+      "routing": {
+        "selected": "hybrid-page-fusion",
+        "expected_scan_pages": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "observed_scan_pages": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "exact_page_classification": true,
+        "page_fusion_completed": true,
+        "gold_used": false
+      },
+      "page_fusion": {
+        "status": "COMPLETED",
+        "scan_candidate_pages": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20
+        ],
+        "native_pages_retained": [
+          1,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19
+        ],
+        "paddle_blocks_added": 246,
+        "primary_blocks_removed": 10,
+        "gold_used": false,
+        "requires_review": true,
+        "claim_boundary": "Page substitution follows a native-text routing heuristic. It does not prove page type, OCR semantics, reading order or cross-page continuity."
+      }
+    }
+  ],
+  "holdout": false,
+  "full_richtext_score_eligible": false,
+  "claim_boundary": "This case tests routing and omission on alternating page types. Native text is a source coverage anchor, not human semantic Gold; XFUND annotations cover only annotated spans."
+}

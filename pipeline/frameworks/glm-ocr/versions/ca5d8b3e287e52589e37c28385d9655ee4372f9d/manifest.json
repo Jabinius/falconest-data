@@ -1,0 +1,34 @@
+{
+    "schema_version":  "1.0",
+    "framework":  "glm-ocr",
+    "version":  "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+    "status":  "experimental_not_promoted",
+    "source":  {
+                   "repository":  "zai-org/GLM-OCR",
+                   "revision":  "ca5d8b3e287e52589e37c28385d9655ee4372f9d"
+               },
+    "model":  {
+                  "path":  "pipeline/models/glm-ocr/ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+                  "weights":  "model.safetensors",
+                  "weights_size_bytes":  2650579464,
+                  "weights_sha256":  "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+                  "trust_remote_code":  false
+              },
+    "runtime":  {
+                    "base":  "pipeline/frameworks/docling/versions/2.115.0/.venv",
+                    "python":  "3.12.13",
+                    "torch":  "2.8.0+cu128",
+                    "transformers":  "5.14.1",
+                    "dtype":  "model config bfloat16",
+                    "isolation":  "read-only versioned candidate runtime"
+                },
+    "capability_boundary":  "The fixed experiment uses Text Recognition only. It does not provide general image description, chart semantics, or layout reconstruction.",
+    "evidence":  {
+                     "experiment":  "benchmarks/reports/glm-ocr-picture-regions-text-fixed5-20260803.json",
+                     "visual_diagnostic":  "benchmarks/reports/glm-ocr-picture-regions-text-fixed5-qualitative-audit-20260803.json",
+                     "items":  5,
+                     "score_eligible":  false,
+                     "obvious_transcription_defect_items":  4
+                 },
+    "promotion_gate":  "Do not promote before exact visible-text Gold scoring, zero-regression checks on existing formula/table/text contracts, and the frozen holdout."
+}

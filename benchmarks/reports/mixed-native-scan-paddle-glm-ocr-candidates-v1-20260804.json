@@ -1,0 +1,749 @@
+{
+  "schema_version": "xfund-ocr-candidate-comparison-v1",
+  "status": "COMPLETED_DEVELOPMENT_ORACLE_NOT_DEPLOYABLE",
+  "created_at": "2026-08-04T00:40:44.927982+00:00",
+  "case": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\mixed-native-scan-dev20",
+  "paddle_run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\mixed-native-scan-dev20-20260804\\mixed-dev20-resilient-v1.4-page-fusion-final",
+  "glm_experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\mixed-native-scan-dev20-20260804\\glm-ocr-0.9b-whole-page-scan10",
+  "holdout": false,
+  "gold_used_for_scoring": true,
+  "gold_used_for_generation": false,
+  "overall": {
+    "spans": 557,
+    "paddle_strict": 407,
+    "paddle_fuzzy_90": 435,
+    "glm_strict": 447,
+    "glm_fuzzy_90": 482,
+    "strict_oracle_union": 469,
+    "fuzzy_90_oracle_union": 503,
+    "paddle_only_strict": 22,
+    "glm_only_strict": 62,
+    "paddle_strict_recall": 0.7307001795332136,
+    "paddle_fuzzy_90_recall": 0.7809694793536804,
+    "glm_strict_recall": 0.8025134649910234,
+    "glm_fuzzy_90_recall": 0.8653500897666068,
+    "strict_oracle_union_recall": 0.8420107719928187,
+    "fuzzy_90_oracle_union_recall": 0.9030520646319569
+  },
+  "groups": {
+    "language:de": {
+      "spans": 259,
+      "paddle_strict": 179,
+      "paddle_fuzzy_90": 196,
+      "glm_strict": 203,
+      "glm_fuzzy_90": 224,
+      "strict_oracle_union": 214,
+      "fuzzy_90_oracle_union": 234,
+      "paddle_only_strict": 11,
+      "glm_only_strict": 35,
+      "paddle_strict_recall": 0.6911196911196911,
+      "paddle_fuzzy_90_recall": 0.7567567567567568,
+      "glm_strict_recall": 0.7837837837837838,
+      "glm_fuzzy_90_recall": 0.8648648648648649,
+      "strict_oracle_union_recall": 0.8262548262548263,
+      "fuzzy_90_oracle_union_recall": 0.9034749034749034
+    },
+    "language:fr": {
+      "spans": 298,
+      "paddle_strict": 228,
+      "paddle_fuzzy_90": 239,
+      "glm_strict": 244,
+      "glm_fuzzy_90": 258,
+      "strict_oracle_union": 255,
+      "fuzzy_90_oracle_union": 269,
+      "paddle_only_strict": 11,
+      "glm_only_strict": 27,
+      "paddle_strict_recall": 0.7651006711409396,
+      "paddle_fuzzy_90_recall": 0.802013422818792,
+      "glm_strict_recall": 0.8187919463087249,
+      "glm_fuzzy_90_recall": 0.8657718120805369,
+      "strict_oracle_union_recall": 0.8557046979865772,
+      "fuzzy_90_oracle_union_recall": 0.9026845637583892
+    }
+  },
+  "disagreements": [
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Akademisches Auslandsamt",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "International Office",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Team Outgoing",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "answer",
+      "text": "66981 Münchweiler, Industriestraße 12",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "AAA 09.10.2018",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "Eingang AAA",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "□",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 2,
+      "language": "de",
+      "label": "other",
+      "text": "□",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "Schulen für Fachberufe im Gesundheitswesen",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "Schule für Medizinisch-Technische Laboratoriumsassistenten",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "Prof. Dr. Ralf Lichtinghagen, Christiane Maschek",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "Medizinische Hochschule",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "answer",
+      "text": "Realschule ☑",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "answer",
+      "text": "Fachabitur□",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "answer",
+      "text": "Sonstige □",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "answer",
+      "text": "☑beglaubigte Abschrift des letzten Zeugnisses",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "answer",
+      "text": "□Lichtbild",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "zertifiziert nach DIN EN ISO 9001:2015, Zertifikat Nr. 44 100 121407 vom 07.12.2015",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "SCHL-ED-QM-b65192a2-9e57-413e-bbf1-3b423d81853b - Version: 1.0 vom 25.01.2019",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 4,
+      "language": "de",
+      "label": "other",
+      "text": "Seite 1 / 1",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "INSTITUT FÜR",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "ÜBERSETZEN UND DOLMETSCHEN",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "UNIVERSITÄT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "HEIDELBERG",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "ZUKUNFT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "SEIT 1386",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "Die Bewerbungsfrist endet am vorletzten Freitag im Januar eines jeden Jahres.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "other",
+      "text": "(Hinweis: Aufenthaltsrechtliche Fragen, Visabedingungen etc. sind vor Antritt des Auslandsaufenthaltes mit der zuständigen",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "MAKD □",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "zur Zeit im 3 Fach-Semester",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "zur Zeit im 6 Fach-Semester",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "Englisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "question",
+      "text": "WS 1,5 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "question",
+      "text": "SS 2,4 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "question",
+      "text": "WS 2,2 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "question",
+      "text": "SS 1,4 :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "Englisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 6,
+      "language": "de",
+      "label": "answer",
+      "text": "Chinesisch",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 8,
+      "language": "de",
+      "label": "header",
+      "text": "SPITEX",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 8,
+      "language": "de",
+      "label": "header",
+      "text": "Hilfe und Pflege zu Hause",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 8,
+      "language": "de",
+      "label": "header",
+      "text": "Spitex Knonaueramt",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 8,
+      "language": "de",
+      "label": "other",
+      "text": "* Das Bewerbungsschreiben oder der Lebenslauf müssen handgeschrieben sein.",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "de",
+      "label": "other",
+      "text": "16)",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 10,
+      "language": "de",
+      "label": "other",
+      "text": "Unterschrift/en (bei Anmeldergemeinschaften die Unterschriften aller Anmelder),",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "de",
+      "label": "other",
+      "text": "ggf. Firmenstempel",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 10,
+      "language": "de",
+      "label": "other",
+      "text": "Funktion/en der/des Unterzeichner/s",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 12,
+      "language": "fr",
+      "label": "other",
+      "text": "les partenaires et sympathisants à vérifier leur engagement à l'égard de la solution",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 12,
+      "language": "fr",
+      "label": "answer",
+      "text": "Santé",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "header",
+      "text": "FORMULAIRE D'INSCRIPTION AUTOMNE 2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "answer",
+      "text": "Féminin",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "question",
+      "text": "Numéro d'assurance-maladie",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "header",
+      "text": "FORMULAIRE D'INSCRIPTION AUTOMNE 2020",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "answer",
+      "text": "Rue Alain",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "question",
+      "text": "Numéro d'assurance-maladie",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 14,
+      "language": "fr",
+      "label": "other",
+      "text": "=",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "other",
+      "text": "Erasmus+",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "other",
+      "text": "HAUTE ÉCOLE ROBERT",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "other",
+      "text": "SCHU",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "question",
+      "text": "DOMAINE D'ETUDES :",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "question",
+      "text": "Choix du programme :",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "answer",
+      "text": "○Année entière",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 16,
+      "language": "fr",
+      "label": "answer",
+      "text": "○Autres",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "fr",
+      "label": "answer",
+      "text": "- Cabinets et représentants - Cabinets, sociétés autonomes et représentants autonomes ».",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "fr",
+      "label": "answer",
+      "text": "2. Veuillez nous transmettre votre demande de maintien d'inscription accompagnée des pièces justificatives",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "fr",
+      "label": "question",
+      "text": "Si vous ne pouvez pas utiliser les SEL, veuillez remplir le présent formulaire de maintien d'inscription et nous le faire parvenir, accompagné des pièces justificatives requises et de votre paiement, à l'adresse suivante :",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 18,
+      "language": "fr",
+      "label": "answer",
+      "text": "paris",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "PROTOCOLE D'ENTENTE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "ENTRE LE GOUVERNEMENT DU QUÉBEC",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "ET LE GOUVERNEMENT DE LA RÉPUBLIQUE FRANÇAISE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "RELATIF À LA PROTECTION SOCIALE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "FORMULAIRE",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "SE 401-Q-102",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "other",
+      "text": "ET DES PARTICIPANTS À LA COOPÉRATION",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "answer",
+      "text": "□ F",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "answer",
+      "text": "1211011970",
+      "paddle_strict": true,
+      "glm_strict": false
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "answer",
+      "text": "□ M",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "answer",
+      "text": "236982",
+      "paddle_strict": false,
+      "glm_strict": true
+    },
+    {
+      "page": 20,
+      "language": "fr",
+      "label": "answer",
+      "text": "Marié",
+      "paddle_strict": false,
+      "glm_strict": true
+    }
+  ],
+  "glm_runtime": {
+    "pages": 10,
+    "inference_seconds": 163.15066260000458,
+    "model_load_seconds": 1.541647699996247,
+    "total_seconds": 164.69231030000083,
+    "extrapolated_total_seconds_per_100_pages": 1633.0482737000418,
+    "within_1800_second_budget_by_linear_extrapolation": true,
+    "peak_vram_bytes": 8517966848
+  },
+  "oracle_deployable": false,
+  "claim_boundary": "Oracle union reads Gold and is only an upper bound on complementarity. It cannot select output spans in production. Runtime is a ten-page linear extrapolation, not a measured 100-page conversion."
+}

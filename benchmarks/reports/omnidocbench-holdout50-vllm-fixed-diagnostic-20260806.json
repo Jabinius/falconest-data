@@ -1,0 +1,46 @@
+{
+  "schema_version": "post-holdout-vllm-diagnostic-v1",
+  "status": "ABORTED_NO_PAGE_OUTPUT_RESOURCE_CONTENTION",
+  "created_at": "2026-08-06T08:42:28+08:00",
+  "input": {
+    "source_pdf": "benchmarks/cases/omnidocbench-holdout50-frozen-20260805/source.pdf",
+    "source_sha256": "7b6757ac2152d7f6fc83ef79eb33db373c8d1c71f210497786782c9244ad229a",
+    "pages": 50,
+    "origin": "omnidocbench-frozen-holdout-round1-20260805"
+  },
+  "execution": {
+    "framework": "resilient-local-pdf",
+    "version": "1.5.0",
+    "mode": "semantic-first-risk-page-fusion",
+    "started_at": "2026-08-06T08:26:50+08:00",
+    "stopped_at": "2026-08-06T08:42:28+08:00",
+    "elapsed_seconds_observed": 938,
+    "page_level_semantic_outputs": 0,
+    "facsimile_pages_created": 50,
+    "opendataloader_primary_artifact_created": true,
+    "region_risk_profile_created": true
+  },
+  "resource_observation": {
+    "client_container": "falconest-paddle-5690916a80c9",
+    "vllm_service": "paddle-vllm",
+    "client_container_status_at_stop": "running",
+    "gpu_memory_used_mib_at_last_check": 14873,
+    "gpu_memory_total_mib": 16376,
+    "gpu_utilization_percent_at_last_check": 100,
+    "client_log_last_state": "PaddleOCR-VL model creation emitted no page result before stop",
+    "vllm_recent_log_state": "no new request completion observed during final one-minute check"
+  },
+  "sealed_holdout_boundary": {
+    "gold_used_at_runtime": false,
+    "holdout_used_for_scoring": false,
+    "same_round_tuning_allowed": false,
+    "score_eligible": false,
+    "official_round_unchanged": true,
+    "official_round_result": "benchmarks/holdout/omnidocbench-round1-20260805/official-score/round-result.json"
+  },
+  "interpretation": {
+    "finding": "The repaired vLLM doctor contract was reached, but a 50-page high-resolution run could not reach the first page-level semantic output within the observed 938-second window while the native Paddle client and vLLM service contended for the shared GPU.",
+    "next_action": "Do not rescore this sealed holdout. Run the pinned vLLM route only on a fresh unseen split under an exclusive-GPU gate, and separately measure cold model initialization versus page throughput.",
+    "claim_boundary": "This is a non-scoring post-holdout resource/availability diagnostic. It neither improves nor replaces the sealed holdout score and proves no semantic accuracy."
+  }
+}

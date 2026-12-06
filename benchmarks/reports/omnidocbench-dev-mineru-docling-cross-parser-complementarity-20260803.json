@@ -1,0 +1,4713 @@
+{
+  "schema_version": "1.0",
+  "status": "DEVELOPMENT_CROSS_PARSER_ROUTER_NOT_PROMOTED",
+  "created_at": "2026-08-03T11:39:36.789009+00:00",
+  "page_count": 70,
+  "frozen_holdout_used": false,
+  "methods": {
+    "mineru": {
+      "scorecard": {
+        "overall_notebook": 86.75403909163424,
+        "text_edit_distance": 0.14066938015540292,
+        "formula_cdm_percent": 97.06467369890746,
+        "table_teds_percent": 77.26438159153555,
+        "table_structure_teds_percent": 81.41907225604285,
+        "reading_order_edit_distance": 0.20452339320935978
+      }
+    },
+    "docling": {
+      "scorecard": {
+        "overall_notebook": 67.05455658581376,
+        "text_edit_distance": 0.3112255287562095,
+        "formula_cdm_percent": 73.11251138066154,
+        "table_teds_percent": 59.17371125240065,
+        "table_structure_teds_percent": 65.44852273553155,
+        "reading_order_edit_distance": 0.41450144997860183
+      },
+      "conversion_seconds": 574.155999999999,
+      "seconds_per_100_pages": 820.2228571428558,
+      "empty_predictions": 1
+    }
+  },
+  "axis_complementarity": {
+    "text": {
+      "pages": 66,
+      "docling_wins": 5,
+      "ties": 12,
+      "mineru_wins": 49,
+      "mean_docling_minus_mineru_quality": -0.1705561486008066,
+      "development_oracle_mean_gain_over_mineru": 0.016111668813566786
+    },
+    "reading_order": {
+      "pages": 70,
+      "docling_wins": 4,
+      "ties": 28,
+      "mineru_wins": 38,
+      "mean_docling_minus_mineru_quality": -0.2099780567692421,
+      "development_oracle_mean_gain_over_mineru": 0.008259357104738775
+    },
+    "table": {
+      "pages": 31,
+      "docling_wins": 5,
+      "ties": 1,
+      "mineru_wins": 25,
+      "mean_docling_minus_mineru_quality": -0.18090670339134912,
+      "development_oracle_mean_gain_over_mineru": 0.011821918661845064
+    },
+    "formula": {
+      "pages": 19,
+      "docling_wins": 2,
+      "ties": 2,
+      "mineru_wins": 15,
+      "mean_docling_minus_mineru_quality": -0.2395216231824591,
+      "development_oracle_mean_gain_over_mineru": 0.004201754385964899
+    }
+  },
+  "page_mean_comparison": {
+    "docling_meaningfully_better_pages": 5,
+    "mineru_or_tie_pages": 65,
+    "definition": "mean available axis quality improves by more than 0.02"
+  },
+  "gold_free_router_candidate": {
+    "features": [
+      "mineru_log_chars",
+      "docling_log_chars",
+      "signed_log_char_ratio",
+      "absolute_log_char_ratio",
+      "token_jaccard",
+      "signed_table_line_delta",
+      "absolute_table_line_delta",
+      "signed_formula_delta",
+      "signed_image_ref_delta",
+      "alnum_ratio_delta",
+      "compression_ratio_delta",
+      "docling_empty"
+    ],
+    "gold_used_at_inference": false,
+    "gold_used_for_development_weight_fitting": true,
+    "method": "5-fold stratified out-of-fold regularized logistic regression",
+    "out_of_fold_auc": 0.40307692307692305,
+    "thresholds": {
+      "0.3": {
+        "true_positive": 3,
+        "false_positive": 36,
+        "false_negative": 2,
+        "true_negative": 29,
+        "precision": 0.07692307692307693,
+        "recall": 0.6,
+        "specificity": 0.4461538461538462
+      },
+      "0.5": {
+        "true_positive": 0,
+        "false_positive": 24,
+        "false_negative": 5,
+        "true_negative": 41,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 0.6307692307692307
+      },
+      "0.7": {
+        "true_positive": 0,
+        "false_positive": 12,
+        "false_negative": 5,
+        "true_negative": 53,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 0.8153846153846154
+      }
+    },
+    "route_counts_at_0_7": {
+      "docling_candidate": 12,
+      "mineru_candidate": 58
+    },
+    "folds": [
+      {
+        "fold": 0,
+        "train_pages": 56,
+        "test_pages": 14,
+        "test_severe_pages": 1
+      },
+      {
+        "fold": 1,
+        "train_pages": 56,
+        "test_pages": 14,
+        "test_severe_pages": 1
+      },
+      {
+        "fold": 2,
+        "train_pages": 56,
+        "test_pages": 14,
+        "test_severe_pages": 1
+      },
+      {
+        "fold": 3,
+        "train_pages": 56,
+        "test_pages": 14,
+        "test_severe_pages": 1
+      },
+      {
+        "fold": 4,
+        "train_pages": 56,
+        "test_pages": 14,
+        "test_severe_pages": 1
+      }
+    ],
+    "full_development_model": {
+      "feature_names": [
+        "mineru_log_chars",
+        "docling_log_chars",
+        "signed_log_char_ratio",
+        "absolute_log_char_ratio",
+        "token_jaccard",
+        "signed_table_line_delta",
+        "absolute_table_line_delta",
+        "signed_formula_delta",
+        "signed_image_ref_delta",
+        "alnum_ratio_delta",
+        "compression_ratio_delta",
+        "docling_empty"
+      ],
+      "intercept": -0.823955187283885,
+      "weights": {
+        "mineru_log_chars": -0.06285005402846688,
+        "docling_log_chars": -0.2995867135126225,
+        "signed_log_char_ratio": -0.37329083174478933,
+        "absolute_log_char_ratio": -0.29322637101643756,
+        "token_jaccard": 0.17822255975107318,
+        "signed_table_line_delta": 0.23876836318380118,
+        "absolute_table_line_delta": 0.23795844989114356,
+        "signed_formula_delta": -0.5348400583757054,
+        "signed_image_ref_delta": 0.07735082300378597,
+        "alnum_ratio_delta": -0.666614301589365,
+        "compression_ratio_delta": -0.42184860506824184,
+        "docling_empty": -0.5496425352856703
+      },
+      "means": {
+        "mineru_log_chars": 8.198781327072794,
+        "docling_log_chars": 8.855086997302202,
+        "signed_log_char_ratio": 0.6563056702294076,
+        "absolute_log_char_ratio": 1.292655933233053,
+        "token_jaccard": 0.3040935611922088,
+        "signed_table_line_delta": -2.4857142857142858,
+        "absolute_table_line_delta": 2.6285714285714286,
+        "signed_formula_delta": -9.057142857142857,
+        "signed_image_ref_delta": 0.38571428571428573,
+        "alnum_ratio_delta": 0.052155650940252006,
+        "compression_ratio_delta": 0.07410016283952964,
+        "docling_empty": 0.014285714285714285
+      },
+      "scales": {
+        "mineru_log_chars": 2.0840971372914514,
+        "docling_log_chars": 2.9513690474681837,
+        "signed_log_char_ratio": 2.0177439989457855,
+        "absolute_log_char_ratio": 1.6825779673864707,
+        "token_jaccard": 0.30407527784802507,
+        "signed_table_line_delta": 7.456048086032204,
+        "absolute_table_line_delta": 7.4068914408357935,
+        "signed_formula_delta": 18.352022632229875,
+        "signed_image_ref_delta": 2.0374553957807073,
+        "alnum_ratio_delta": 0.173230778256001,
+        "compression_ratio_delta": 0.19740620780942816,
+        "docling_empty": 0.11866605518454393
+      }
+    },
+    "promotion_status": "NOT_PROMOTED_FROZEN_HOLDOUT_REQUIRED"
+  },
+  "best_docling_pages": [
+    {
+      "id": "jiaocaineedrop_42351289.pdf_1",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.19340179823388026,
+      "axis_deltas": {
+        "text": 0.6117593668485647,
+        "reading_order": 0.30434782608695654,
+        "table": -0.15000000000000002,
+        "formula": 0.00749999999999984
+      }
+    },
+    {
+      "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "quality_gain": 0.12077612037693863,
+      "axis_deltas": {
+        "reading_order": 0.0,
+        "table": 0.24155224075387727
+      }
+    },
+    {
+      "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "quality_gain": 0.10092095778397148,
+      "axis_deltas": {
+        "text": 0.34154065112969223,
+        "reading_order": -0.11111111111111105,
+        "formula": 0.07233333333333325
+      }
+    },
+    {
+      "id": "page-205e4273-5b94-43e5-bfaf-dc882416b067",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "quality_gain": 0.09214591376743198,
+      "axis_deltas": {
+        "text": 0.079028669640127,
+        "reading_order": 0.10526315789473684
+      }
+    },
+    {
+      "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark"
+        ],
+        "subset": "table_hard"
+      },
+      "quality_gain": 0.029773677839753543,
+      "axis_deltas": {
+        "reading_order": 0.0,
+        "table": 0.059547355679507086
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.011309945665013033,
+      "axis_deltas": {
+        "text": 0.003012048192771122,
+        "reading_order": 0.019607843137254943
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_673",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.0004867338919061215,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": 0.0014602016757189196
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_85",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img",
+          "watermark",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "yanbaor2_yanbaoPPT_916",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "quality_gain": 0.0,
+      "axis_deltas": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": 0.0
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.09_page_029",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      },
+      "quality_gain": -0.0011219910240718445,
+      "axis_deltas": {
+        "text": -0.002243982048143689,
+        "reading_order": 0.0
+      }
+    },
+    {
+      "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "quality_gain": -0.0014193634821597634,
+      "axis_deltas": {
+        "text": -4.356918787040698e-05,
+        "reading_order": 0.0,
+        "table": -0.004214521258608994
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "PPT_linear-algebra primer_page_007",
+      "image": "PPT_linear-algebra primer_page_007.png",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.967741935483871,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.8939393939393939,
+        "reading_order": 0.75,
+        "table": null,
+        "formula": 0.25
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.989247311827957,
+        "docling_quality_mean": 0.6313131313131314,
+        "docling_minus_mineru": -0.3579341805148256,
+        "axis_deltas": {
+          "text": -0.07380254154447707,
+          "reading_order": -0.25,
+          "formula": -0.75
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 10.432496846735747,
+        "docling_log_chars": 10.710967378552104,
+        "signed_log_char_ratio": 0.27847053181635595,
+        "absolute_log_char_ratio": 0.27847053181635595,
+        "token_jaccard": 0.014153029632905795,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -2.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.011713369329174439,
+        "compression_ratio_delta": 0.24002020737645863,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\PPT_linear-algebra primer_page_007.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\PPT_linear-algebra primer_page_007.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.22461809628612495,
+        "fold": 4
+      }
+    },
+    {
+      "id": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100",
+      "image": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.8241106719367589,
+        "reading_order": 0.30000000000000004,
+        "table": 0.9222619047619047,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.8521400778210116,
+        "reading_order": 0.15000000000000002,
+        "table": 0.9786281179138322,
+        "formula": 1.0
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.761593144174666,
+        "docling_quality_mean": 0.7451920489337109,
+        "docling_minus_mineru": -0.01640109524095501,
+        "axis_deltas": {
+          "text": 0.028029405884252734,
+          "reading_order": -0.15000000000000002,
+          "table": 0.05636621315192747,
+          "formula": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.3777589082278725,
+        "docling_log_chars": 7.243512974665482,
+        "signed_log_char_ratio": -0.13424593356239142,
+        "absolute_log_char_ratio": 0.13424593356239142,
+        "token_jaccard": 0.7238095238095238,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -38.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.021943704085439608,
+        "compression_ratio_delta": -0.0068729333752710065,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.8713969069617981,
+        "fold": 3
+      }
+    },
+    {
+      "id": "book_zh_CNASGL082006_extracted_page_50",
+      "image": "book_zh_CNASGL082006_extracted_page_50.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.7386363636363636,
+        "reading_order": 0.9166666666666666,
+        "table": 0.7329658605974396,
+        "formula": 0.9761428571428572
+      },
+      "docling_quality": {
+        "text": 0.28,
+        "reading_order": 0.33333333333333337,
+        "table": 0.5394548872180451,
+        "formula": 0.19828571428571432
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.8411029370108318,
+        "docling_quality_mean": 0.3377684837092732,
+        "docling_minus_mineru": -0.5033344533015587,
+        "axis_deltas": {
+          "text": -0.4586363636363636,
+          "reading_order": -0.5833333333333333,
+          "table": -0.1935109733793945,
+          "formula": -0.7778571428571429
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.00033446027523,
+        "docling_log_chars": 6.921658184151129,
+        "signed_log_char_ratio": -0.07867627612410172,
+        "absolute_log_char_ratio": 0.07867627612410172,
+        "token_jaccard": 0.3055555555555556,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -18.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.06863511575792075,
+        "compression_ratio_delta": -0.07799502760630872,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\book_zh_CNASGL082006_extracted_page_50.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\book_zh_CNASGL082006_extracted_page_50.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.6508072939309516,
+        "fold": 1
+      }
+    },
+    {
+      "id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.png",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_with_img",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9893390191897654,
+        "reading_order": 0.1333333333333333,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 0.5613361762615494,
+        "docling_minus_mineru": -0.4386638237384506,
+        "axis_deltas": {
+          "text": -0.010660980810234588,
+          "reading_order": -0.8666666666666667
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 10.158052248525081,
+        "docling_log_chars": 11.747206760694894,
+        "signed_log_char_ratio": 1.5891545121698125,
+        "absolute_log_char_ratio": 1.5891545121698125,
+        "token_jaccard": 0.0197869101978691,
+        "signed_table_line_delta": -7.0,
+        "absolute_table_line_delta": 7.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.036545742234559864,
+        "compression_ratio_delta": 0.15484492846059117,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.15364018309246597,
+        "fold": 1
+      }
+    },
+    {
+      "id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.jpg",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_omission_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9893238434163701,
+        "reading_order": 0.8,
+        "table": 0.8,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9893238434163701,
+        "reading_order": 0.8,
+        "table": 0.7557575757575757,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8631079478054567,
+        "docling_quality_mean": 0.848360473057982,
+        "docling_minus_mineru": -0.014747474747474731,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": -0.044242424242424305
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 10.20765794249271,
+        "docling_log_chars": 11.430260990133386,
+        "signed_log_char_ratio": 1.2226030476406746,
+        "absolute_log_char_ratio": 1.2226030476406746,
+        "token_jaccard": 0.03355525965379494,
+        "signed_table_line_delta": -8.0,
+        "absolute_table_line_delta": 8.0,
+        "signed_formula_delta": -4.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.009389480365693426,
+        "compression_ratio_delta": 0.0674666385672581,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.08392267074774076,
+        "fold": 2
+      }
+    },
+    {
+      "id": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4",
+      "image": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.jpg",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9958734525447043,
+        "reading_order": 0.8,
+        "table": 0.6206008953168044,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9836956521739131,
+        "reading_order": 0.8,
+        "table": 0.6089321242730333,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8054914492871695,
+        "docling_quality_mean": 0.7975425921489822,
+        "docling_minus_mineru": -0.007948857138187382,
+        "axis_deltas": {
+          "text": -0.012177800370791192,
+          "reading_order": 0.0,
+          "table": -0.011668771043771065
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.699848026000312,
+        "docling_log_chars": 8.656259239539235,
+        "signed_log_char_ratio": -0.04358878646107754,
+        "absolute_log_char_ratio": 0.04358878646107754,
+        "token_jaccard": 0.7804878048780488,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.010552810388869016,
+        "compression_ratio_delta": 0.028395157271363658,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.20806849400115393,
+        "fold": 4
+      }
+    },
+    {
+      "id": "docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2",
+      "image": "docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span",
+          "table_fewer_line"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": null,
+        "reading_order": 0.6666666666666667,
+        "table": 0.7457264957264957,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.05087719298245613,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7061965811965812,
+        "docling_quality_mean": 0.025438596491228066,
+        "docling_minus_mineru": -0.6807579847053532,
+        "axis_deltas": {
+          "reading_order": -0.6666666666666667,
+          "table": -0.6948493027440397
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.742880635791903,
+        "docling_log_chars": 5.768320995793772,
+        "signed_log_char_ratio": -0.9745596399981308,
+        "absolute_log_char_ratio": 0.9745596399981308,
+        "token_jaccard": 0.9183673469387755,
+        "signed_table_line_delta": -53.0,
+        "absolute_table_line_delta": 53.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.3696209746366486,
+        "compression_ratio_delta": 0.33521963929487436,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.9304709374953954,
+        "fold": 0
+      }
+    },
+    {
+      "id": "jiaocai_71434495.pdf_0",
+      "image": "jiaocai_71434495.pdf_0.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.7777777777777778,
+        "reading_order": 0.46808510638297873,
+        "table": 1.0,
+        "formula": 0.9219230769230768
+      },
+      "docling_quality": {
+        "text": 0.5482546201232033,
+        "reading_order": 0.6170212765957447,
+        "table": 0.0,
+        "formula": 0.8937692307692308
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.7919464902709583,
+        "docling_quality_mean": 0.5147612818720446,
+        "docling_minus_mineru": -0.2771852083989137,
+        "axis_deltas": {
+          "text": -0.22952315765457454,
+          "reading_order": 0.14893617021276595,
+          "table": -1.0,
+          "formula": -0.028153846153846085
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.208764045819667,
+        "docling_log_chars": 8.265650165580329,
+        "signed_log_char_ratio": 0.05688611976066236,
+        "absolute_log_char_ratio": 0.05688611976066236,
+        "token_jaccard": 0.33181818181818185,
+        "signed_table_line_delta": -3.0,
+        "absolute_table_line_delta": 3.0,
+        "signed_formula_delta": -56.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.059964629879050546,
+        "compression_ratio_delta": -0.03021136508458455,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocai_71434495.pdf_0.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocai_71434495.pdf_0.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.8346130506734338,
+        "fold": 4
+      }
+    },
+    {
+      "id": "jiaocaineedrop_42351289.pdf_1",
+      "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.0926780341023069,
+        "reading_order": 0.6521739130434783,
+        "table": 0.15000000000000002,
+        "formula": 0.9570000000000001
+      },
+      "docling_quality": {
+        "text": 0.7044374009508716,
+        "reading_order": 0.9565217391304348,
+        "table": 0.0,
+        "formula": 0.9644999999999999
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.4629629867864463,
+        "docling_quality_mean": 0.6563647850203266,
+        "docling_minus_mineru": 0.19340179823388026,
+        "axis_deltas": {
+          "text": 0.6117593668485647,
+          "reading_order": 0.30434782608695654,
+          "table": -0.15000000000000002,
+          "formula": 0.00749999999999984
+        },
+        "docling_meaningfully_better": true
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 11.220284450598436,
+        "docling_log_chars": 12.256813287233358,
+        "signed_log_char_ratio": 1.0365288366349217,
+        "absolute_log_char_ratio": 1.0365288366349217,
+        "token_jaccard": 0.012540894220283533,
+        "signed_table_line_delta": -9.0,
+        "absolute_table_line_delta": 9.0,
+        "signed_formula_delta": -82.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.01960486773276171,
+        "compression_ratio_delta": 0.06305950034458319,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_42351289.pdf_1.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_42351289.pdf_1.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.0052845586356107515,
+        "fold": 2
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_1776",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_1776.jpg",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "table_with_img",
+          "colorful_backgroud",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.5454545454545454,
+        "reading_order": 0.5,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 0.5227272727272727,
+        "docling_minus_mineru": -0.4772727272727273,
+        "axis_deltas": {
+          "text": -0.4545454545454546,
+          "reading_order": -0.5
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 2.8903717578961645,
+        "docling_log_chars": 10.58655914439847,
+        "signed_log_char_ratio": 7.696187386502304,
+        "absolute_log_char_ratio": 7.696187386502304,
+        "token_jaccard": 0.0008045052292839903,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.31655044966620416,
+        "compression_ratio_delta": -0.6506198253484293,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_1776.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_1776.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.2689354476002295,
+        "fold": 4
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2124.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9291521486643438,
+        "reading_order": 0.9,
+        "table": 0.7916666666666666,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": 0.0,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8736062717770036,
+        "docling_quality_mean": 0.0,
+        "docling_minus_mineru": -0.8736062717770036,
+        "axis_deltas": {
+          "text": -0.9291521486643438,
+          "reading_order": -0.9,
+          "table": -0.7916666666666666
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 10.977106766813073,
+        "docling_log_chars": 11.726979834535921,
+        "signed_log_char_ratio": 0.749873067722849,
+        "absolute_log_char_ratio": 0.749873067722849,
+        "token_jaccard": 0.009708737864077669,
+        "signed_table_line_delta": -7.0,
+        "absolute_table_line_delta": 7.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 4.0,
+        "alnum_ratio_delta": 0.03830700006172749,
+        "compression_ratio_delta": 0.0652876415354896,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2124.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_2124.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.28247834746025324,
+        "fold": 4
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2360.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.8652631578947368,
+        "reading_order": 0.9411764705882353,
+        "table": 1.0,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.7068645640074211,
+        "reading_order": 0.6470588235294117,
+        "table": 0.6666666666666666,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9354798761609907,
+        "docling_quality_mean": 0.6735300180678331,
+        "docling_minus_mineru": -0.26194985809315763,
+        "axis_deltas": {
+          "text": -0.1583985938873157,
+          "reading_order": -0.2941176470588236,
+          "table": -0.33333333333333337
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.174298600628918,
+        "docling_log_chars": 10.606832558072519,
+        "signed_log_char_ratio": 1.4325339574436022,
+        "absolute_log_char_ratio": 1.4325339574436022,
+        "token_jaccard": 0.04930046635576282,
+        "signed_table_line_delta": -3.0,
+        "absolute_table_line_delta": 3.0,
+        "signed_formula_delta": -2.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.04677979992574888,
+        "compression_ratio_delta": 0.25795603884231355,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2360.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_2360.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.14434448225310031,
+        "fold": 0
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2509",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2509.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "special_issue": [
+          "watermark",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9086651053864169,
+        "reading_order": 0.9090909090909091,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.908878007238663,
+        "docling_quality_mean": 0.0,
+        "docling_minus_mineru": -0.908878007238663,
+        "axis_deltas": {
+          "text": -0.9086651053864169,
+          "reading_order": -0.9090909090909091
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.431331081933479,
+        "docling_log_chars": 12.131575366837263,
+        "signed_log_char_ratio": 5.700244284903785,
+        "absolute_log_char_ratio": 5.700244284903785,
+        "token_jaccard": 0.0024855012427506215,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 2.0,
+        "alnum_ratio_delta": 0.3418969165425255,
+        "compression_ratio_delta": 0.2263895135001195,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2509.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_2509.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.01170082358308881,
+        "fold": 3
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_3713.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "watermark"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.8959044368600683,
+        "reading_order": 0.9444444444444444,
+        "table": 1.0,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8774422735346359,
+        "reading_order": 0.6666666666666667,
+        "table": 0.9230769230769231,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9467829604348376,
+        "docling_quality_mean": 0.8223952877594085,
+        "docling_minus_mineru": -0.12438767267542905,
+        "axis_deltas": {
+          "text": -0.01846216332543238,
+          "reading_order": -0.2777777777777777,
+          "table": -0.07692307692307687
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.121290555142672,
+        "docling_log_chars": 10.862512050330492,
+        "signed_log_char_ratio": 1.7412214951878209,
+        "absolute_log_char_ratio": 1.7412214951878209,
+        "token_jaccard": 0.06466876971608833,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 4.0,
+        "alnum_ratio_delta": 0.07411067093062362,
+        "compression_ratio_delta": 0.11051999751996766,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_3713.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_3713.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.09187060006322707,
+        "fold": 2
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_397",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_397.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_span",
+          "watermark",
+          "table_full_line"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9900826446280991,
+        "reading_order": 0.9285714285714286,
+        "table": 0.3907754849251528,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.0380165289256198,
+        "reading_order": 0.2142857142857143,
+        "table": 0.0,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7698098527082268,
+        "docling_quality_mean": 0.08410074773711136,
+        "docling_minus_mineru": -0.6857091049711154,
+        "axis_deltas": {
+          "text": -0.9520661157024793,
+          "reading_order": -0.7142857142857143,
+          "table": -0.3907754849251528
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.140453043101158,
+        "docling_log_chars": 10.500371599375363,
+        "signed_log_char_ratio": 3.3599185562742053,
+        "absolute_log_char_ratio": 3.3599185562742053,
+        "token_jaccard": 0.014143094841930116,
+        "signed_table_line_delta": -8.0,
+        "absolute_table_line_delta": 8.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 3.0,
+        "alnum_ratio_delta": 0.29281158659991147,
+        "compression_ratio_delta": 0.13886523665546657,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_397.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_397.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.03196214221690367,
+        "fold": 3
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_439",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_439.jpg",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "table_span",
+          "watermark",
+          "table_with_formula",
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.8333333333333334,
+        "table": 0.7498421717171717,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 0.5,
+        "table": 0.7246685606060606,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8610585016835017,
+        "docling_quality_mean": 0.7415561868686869,
+        "docling_minus_mineru": -0.11950231481481488,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": -0.33333333333333337,
+          "table": -0.02517361111111116
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 5.634789603169249,
+        "docling_log_chars": 5.736572297479192,
+        "signed_log_char_ratio": 0.10178269430994238,
+        "absolute_log_char_ratio": 0.10178269430994238,
+        "token_jaccard": 0.5,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.015241674496293989,
+        "compression_ratio_delta": -0.0018702913439755386,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_439.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_439.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.39039232173644867,
+        "fold": 1
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_673",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_673.jpg",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.75,
+        "table": 0.9413074712643679,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 0.75,
+        "table": 0.9427676729400868,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8971024904214561,
+        "docling_quality_mean": 0.8975892243133622,
+        "docling_minus_mineru": 0.0004867338919061215,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": 0.0014602016757189196
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.075346031088684,
+        "docling_log_chars": 11.51065288461455,
+        "signed_log_char_ratio": 5.435306853525867,
+        "absolute_log_char_ratio": 5.435306853525867,
+        "token_jaccard": 0.005,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -18.0,
+        "signed_image_ref_delta": 6.0,
+        "alnum_ratio_delta": 0.3524076830657771,
+        "compression_ratio_delta": 0.2792760542480153,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_673.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_673.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.02289549578671983,
+        "fold": 0
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_85",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_85.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img",
+          "watermark",
+          "fuzzy_scan"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 1.0,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 2.9444389791664403,
+        "docling_log_chars": 3.871201010907891,
+        "signed_log_char_ratio": 0.9267620317414504,
+        "absolute_log_char_ratio": 0.9267620317414504,
+        "token_jaccard": 0.0,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.15484633569739947,
+        "compression_ratio_delta": -0.21255060728744946,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_85.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_85.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.848119690500668,
+        "fold": 4
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_854",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_854.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "watermark",
+          "fuzzy_scan",
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9847036328871893,
+        "reading_order": 0.9166666666666666,
+        "table": 0.9960858585858585,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8703527168732126,
+        "reading_order": 0.8333333333333334,
+        "table": 0.4980769230769231,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9658187193799049,
+        "docling_quality_mean": 0.7339209910944896,
+        "docling_minus_mineru": -0.23189772828541533,
+        "axis_deltas": {
+          "text": -0.11435091601397673,
+          "reading_order": -0.08333333333333326,
+          "table": -0.49800893550893544
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.37101259736508,
+        "docling_log_chars": 9.690170562039654,
+        "signed_log_char_ratio": 0.3191579646745728,
+        "absolute_log_char_ratio": 0.3191579646745728,
+        "token_jaccard": 0.13379469434832755,
+        "signed_table_line_delta": -4.0,
+        "absolute_table_line_delta": 4.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 2.0,
+        "alnum_ratio_delta": 0.024729877887569862,
+        "compression_ratio_delta": 0.02117811027737282,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_854.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\jiaocaineedrop_jiaocai_needrop_en_854.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.23192808704105755,
+        "fold": 2
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.02.24_page_076",
+      "image": "magazine_TheEconomist.2024.02.24_page_076.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_span"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.4347826086956522,
+        "reading_order": 0.8571428571428572,
+        "table": 0.8874296158794482,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.025233644859813054,
+        "reading_order": 0.7142857142857143,
+        "table": 0.8949830831356145,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.726451693905986,
+        "docling_quality_mean": 0.5448341474270473,
+        "docling_minus_mineru": -0.18161754647893869,
+        "axis_deltas": {
+          "text": -0.40954896383583916,
+          "reading_order": -0.1428571428571429,
+          "table": 0.007553467256166235
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.987071812848821,
+        "docling_log_chars": 8.905308661189288,
+        "signed_log_char_ratio": -0.08176315165953307,
+        "absolute_log_char_ratio": 0.08176315165953307,
+        "token_jaccard": 0.5476190476190477,
+        "signed_table_line_delta": -2.0,
+        "absolute_table_line_delta": 2.0,
+        "signed_formula_delta": -1.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.054662546233573306,
+        "compression_ratio_delta": 0.04120999142978732,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.02.24_page_076.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\magazine_TheEconomist.2024.02.24_page_076.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3552682524416517,
+        "fold": 1
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image": "magazine_TheEconomist.2024.03.02_page_028.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9978962131837307,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9933391761612621,
+        "reading_order": 0.9090909090909091,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9989481065918653,
+        "docling_quality_mean": 0.9512150426260856,
+        "docling_minus_mineru": -0.0477330639657797,
+        "axis_deltas": {
+          "text": -0.0045570370224685686,
+          "reading_order": -0.09090909090909094
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 11.189740559475792,
+        "docling_log_chars": 13.444528032700484,
+        "signed_log_char_ratio": 2.254787473224692,
+        "absolute_log_char_ratio": 2.254787473224692,
+        "token_jaccard": 0.0163347184410374,
+        "signed_table_line_delta": -6.0,
+        "absolute_table_line_delta": 6.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.018039704529942746,
+        "compression_ratio_delta": 0.08201398716924568,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.03.02_page_028.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\magazine_TheEconomist.2024.03.02_page_028.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.05322902335964297,
+        "fold": 2
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image": "magazine_TheEconomist.2024.03.09_page_029.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [
+          "None"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9981640146878825,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9959200326397388,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9990820073439413,
+        "docling_quality_mean": 0.9979600163198694,
+        "docling_minus_mineru": -0.0011219910240718445,
+        "axis_deltas": {
+          "text": -0.002243982048143689,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 12.30413811693908,
+        "docling_log_chars": 14.420911182265616,
+        "signed_log_char_ratio": 2.116773065326535,
+        "absolute_log_char_ratio": 2.116773065326535,
+        "token_jaccard": 0.013778807462504573,
+        "signed_table_line_delta": -11.0,
+        "absolute_table_line_delta": 11.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.00860737022627156,
+        "compression_ratio_delta": 0.09419150490593287,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.03.09_page_029.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\magazine_TheEconomist.2024.03.09_page_029.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.1503360345890721,
+        "fold": 1
+      }
+    },
+    {
+      "id": "newspaper_5e266dfd9c498cab274e12a7b4a75755_1",
+      "image": "newspaper_5e266dfd9c498cab274e12a7b4a75755_1.jpg",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9823096799840986,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.898324232724534,
+        "reading_order": 0.803921568627451,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9911548399920493,
+        "docling_quality_mean": 0.8511229006759925,
+        "docling_minus_mineru": -0.14003193931605684,
+        "axis_deltas": {
+          "text": -0.08398544725956458,
+          "reading_order": -0.196078431372549
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.790877754224164,
+        "docling_log_chars": 8.715224041915372,
+        "signed_log_char_ratio": -0.07565371230879284,
+        "absolute_log_char_ratio": 0.07565371230879284,
+        "token_jaccard": 0.41134751773049644,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -40.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.09555243125213486,
+        "compression_ratio_delta": 0.05961013559407313,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_5e266dfd9c498cab274e12a7b4a75755_1.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\newspaper_5e266dfd9c498cab274e12a7b4a75755_1.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.6871135648421373,
+        "fold": 3
+      }
+    },
+    {
+      "id": "newspaper_7d8b25729455f1d061a95ec4269d72dc_1",
+      "image": "newspaper_7d8b25729455f1d061a95ec4269d72dc_1.jpg",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9973107952362659,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8987366003062787,
+        "reading_order": 0.4307692307692308,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9986553976181329,
+        "docling_quality_mean": 0.6647529155377547,
+        "docling_minus_mineru": -0.3339024820803782,
+        "axis_deltas": {
+          "text": -0.0985741949299872,
+          "reading_order": -0.5692307692307692
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.797548488481558,
+        "docling_log_chars": 8.642062173462106,
+        "signed_log_char_ratio": -0.1554863150194508,
+        "absolute_log_char_ratio": 0.1554863150194508,
+        "token_jaccard": 0.4708860759493671,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.06473156157440729,
+        "compression_ratio_delta": 0.07460506596447658,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_7d8b25729455f1d061a95ec4269d72dc_1.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\newspaper_7d8b25729455f1d061a95ec4269d72dc_1.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3213045781749224,
+        "fold": 1
+      }
+    },
+    {
+      "id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.png",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9980913428766189,
+        "reading_order": 0.9782608695652174,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.6323001197286151,
+        "reading_order": 0.6521739130434783,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9881761062209182,
+        "docling_quality_mean": 0.6422370163860467,
+        "docling_minus_mineru": -0.34593908983487154,
+        "axis_deltas": {
+          "text": -0.36579122314800383,
+          "reading_order": -0.32608695652173914
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 12.809152876498725,
+        "docling_log_chars": 14.945813678689412,
+        "signed_log_char_ratio": 2.1366608021906854,
+        "absolute_log_char_ratio": 2.1366608021906854,
+        "token_jaccard": 0.008086253369272238,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 2.0,
+        "alnum_ratio_delta": 0.005749517900555112,
+        "compression_ratio_delta": 0.0259257110181087,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.1965281188102509,
+        "fold": 1
+      }
+    },
+    {
+      "id": "newspaper_fe5ed29024932fad071afc53807b16ba_1",
+      "image": "newspaper_fe5ed29024932fad071afc53807b16ba_1.jpg",
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9916076091010817,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9880641551659829,
+        "reading_order": 0.9333333333333333,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9958038045505408,
+        "docling_quality_mean": 0.9606987442496582,
+        "docling_minus_mineru": -0.03510506030088267,
+        "axis_deltas": {
+          "text": -0.003543453935098806,
+          "reading_order": -0.06666666666666665
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.805674944038582,
+        "docling_log_chars": 8.712430973476739,
+        "signed_log_char_ratio": -0.0932439705618443,
+        "absolute_log_char_ratio": 0.0932439705618443,
+        "token_jaccard": 0.36923076923076925,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.07832790042404636,
+        "compression_ratio_delta": 0.05499599076888201,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_fe5ed29024932fad071afc53807b16ba_1.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\newspaper_fe5ed29024932fad071afc53807b16ba_1.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3749432317620796,
+        "fold": 2
+      }
+    },
+    {
+      "id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image": "notes_9e951846094758afac08c620144e3a76_9.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.7352941176470589,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.8676470588235294,
+        "docling_quality_mean": 0.0,
+        "docling_minus_mineru": -0.8676470588235294,
+        "axis_deltas": {
+          "text": -0.7352941176470589,
+          "reading_order": -1.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 10.471553253474193,
+        "docling_log_chars": 14.472577090203133,
+        "signed_log_char_ratio": 4.0010238367289395,
+        "absolute_log_char_ratio": 4.0010238367289395,
+        "token_jaccard": 0.007076663858466723,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -8.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.006177111762242338,
+        "compression_ratio_delta": -0.0005695976055115626,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_9e951846094758afac08c620144e3a76_9.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\notes_9e951846094758afac08c620144e3a76_9.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.03777060548975788,
+        "fold": 2
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_50",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_50.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9923954372623575,
+        "reading_order": 0.75,
+        "table": 0.6530562574226272,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.903041825095057,
+        "reading_order": 0.5,
+        "table": 0.2008164415088204,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7984838982283282,
+        "docling_quality_mean": 0.5346194222012924,
+        "docling_minus_mineru": -0.2638644760270358,
+        "axis_deltas": {
+          "text": -0.08935361216730042,
+          "reading_order": -0.25,
+          "table": -0.4522398159138068
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.322510433997394,
+        "docling_log_chars": 7.0925737159746784,
+        "signed_log_char_ratio": -0.22993671802271523,
+        "absolute_log_char_ratio": 0.22993671802271523,
+        "token_jaccard": 0.3148148148148148,
+        "signed_table_line_delta": -2.0,
+        "absolute_table_line_delta": 2.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.07578743512959785,
+        "compression_ratio_delta": 0.09595386540038708,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_50.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\notes_f7f010b78016aeebd76e56d9283eb67f_50.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.39225766769751846,
+        "fold": 4
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_69.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.03716216216216217,
+        "reading_order": 0.020408163265306145,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.016891891891891886,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.028785162713734158,
+        "docling_quality_mean": 0.008445945945945943,
+        "docling_minus_mineru": -0.020339216767788215,
+        "axis_deltas": {
+          "text": -0.020270270270270285,
+          "reading_order": -0.020408163265306145
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.023758954738443,
+        "docling_log_chars": 6.920671504248683,
+        "signed_log_char_ratio": -0.10308745048975977,
+        "absolute_log_char_ratio": 0.10308745048975977,
+        "token_jaccard": 0.6363636363636364,
+        "signed_table_line_delta": 1.0,
+        "absolute_table_line_delta": 1.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.02078973882042945,
+        "compression_ratio_delta": 0.06026780071148674,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_69.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\notes_f7f010b78016aeebd76e56d9283eb67f_69.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.5787134122616828,
+        "fold": 0
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_70.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.003012048192771122,
+        "reading_order": 0.019607843137254943,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.0,
+        "docling_quality_mean": 0.011309945665013033,
+        "docling_minus_mineru": 0.011309945665013033,
+        "axis_deltas": {
+          "text": 0.003012048192771122,
+          "reading_order": 0.019607843137254943
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.040536390215956,
+        "docling_log_chars": 6.999422467507961,
+        "signed_log_char_ratio": -0.041113922707994646,
+        "absolute_log_char_ratio": 0.041113922707994646,
+        "token_jaccard": 0.41624365482233505,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.010108892704068784,
+        "compression_ratio_delta": 0.06088868711892004,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_70.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\notes_f7f010b78016aeebd76e56d9283eb67f_70.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3914999355559297,
+        "fold": 1
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_71.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.0,
+        "docling_quality_mean": 0.0,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.002155954403621,
+        "docling_log_chars": 0.0,
+        "signed_log_char_ratio": -7.002155954403621,
+        "absolute_log_char_ratio": 7.002155954403621,
+        "token_jaccard": 0.0,
+        "signed_table_line_delta": -27.0,
+        "absolute_table_line_delta": 27.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.5646630236794171,
+        "compression_ratio_delta": -0.6089385474860335,
+        "docling_empty": 1.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_71.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\notes_f7f010b78016aeebd76e56d9283eb67f_71.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.9907899455700364,
+        "fold": 2
+      }
+    },
+    {
+      "id": "page-014dee5d-dfce-406b-925e-4ec8ffe4ac16",
+      "image": "page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.png",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "geometric_deformation"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8938906752411575,
+        "reading_order": 0.9512195121951219,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.7820299500831946,
+        "reading_order": 0.8292682926829268,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9225550937181397,
+        "docling_quality_mean": 0.8056491213830608,
+        "docling_minus_mineru": -0.11690597233507893,
+        "axis_deltas": {
+          "text": -0.11186072515796286,
+          "reading_order": -0.12195121951219512
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.70073110954781,
+        "docling_log_chars": 9.575469478561473,
+        "signed_log_char_ratio": 2.8747383690136625,
+        "absolute_log_char_ratio": 2.8747383690136625,
+        "token_jaccard": 0.10084033613445378,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -2.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.2114719920339705,
+        "compression_ratio_delta": 0.16727660270867462,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.12092704033925912,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2",
+      "image": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "geometric_deformation"
+        ],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.6666666666666667,
+        "table": 0.7142857142857143,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 0.6666666666666667,
+        "table": 0.7096064599668157,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7936507936507936,
+        "docling_quality_mean": 0.7920910422111609,
+        "docling_minus_mineru": -0.0015597514396327172,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": -0.004679254318898596
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.5998704992128365,
+        "docling_log_chars": 6.606650186198215,
+        "signed_log_char_ratio": 0.006779686985378769,
+        "absolute_log_char_ratio": 0.006779686985378769,
+        "token_jaccard": 0.7362637362637363,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.004830151946993655,
+        "compression_ratio_delta": -0.01127563099394091,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.5725195118538525,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 1.0,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.92172453036431,
+        "docling_log_chars": 9.94063881816692,
+        "signed_log_char_ratio": 1.01891428780261,
+        "absolute_log_char_ratio": 1.01891428780261,
+        "token_jaccard": 0.04838709677419355,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.010613852437653781,
+        "compression_ratio_delta": 0.005734688372901031,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.37239711584979696,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "other",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.6771653543307087,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 0.8385826771653544,
+        "docling_minus_mineru": -0.1614173228346456,
+        "axis_deltas": {
+          "text": -0.3228346456692913,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 12.132404576604838,
+        "docling_log_chars": 13.788530856979976,
+        "signed_log_char_ratio": 1.6561262803751386,
+        "absolute_log_char_ratio": 1.6561262803751386,
+        "token_jaccard": 0.007768666378938282,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 2.0,
+        "alnum_ratio_delta": -0.007144230548833508,
+        "compression_ratio_delta": 0.06650358612519913,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-19300c18-7995-4099-a94c-b4c61d7622cb.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-19300c18-7995-4099-a94c-b4c61d7622cb.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.13458430344153355,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-205e4273-5b94-43e5-bfaf-dc882416b067",
+      "image": "page-205e4273-5b94-43e5-bfaf-dc882416b067.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8945686900958466,
+        "reading_order": 0.8947368421052632,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9735973597359736,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.8946527661005549,
+        "docling_quality_mean": 0.9867986798679869,
+        "docling_minus_mineru": 0.09214591376743198,
+        "axis_deltas": {
+          "text": 0.079028669640127,
+          "reading_order": 0.10526315789473684
+        },
+        "docling_meaningfully_better": true
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.0867747269123065,
+        "docling_log_chars": 6.091309882077698,
+        "signed_log_char_ratio": 0.004535155165391363,
+        "absolute_log_char_ratio": 0.004535155165391363,
+        "token_jaccard": 0.5666666666666667,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.033171658944519344,
+        "compression_ratio_delta": 0.015266505462583901,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-205e4273-5b94-43e5-bfaf-dc882416b067.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-205e4273-5b94-43e5-bfaf-dc882416b067.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3804977203159274,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-21967f5d-667d-488e-a5b3-76b9d6f53656",
+      "image": "page-21967f5d-667d-488e-a5b3-76b9d6f53656.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9995454545454545
+      },
+      "docling_quality": {
+        "text": 0.7777777777777778,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9608636363636364
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9998484848484849,
+        "docling_quality_mean": 0.9128804713804713,
+        "docling_minus_mineru": -0.08696801346801353,
+        "axis_deltas": {
+          "text": -0.2222222222222222,
+          "reading_order": 0.0,
+          "formula": -0.03868181818181815
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.699514748210191,
+        "docling_log_chars": 8.70334075304372,
+        "signed_log_char_ratio": 0.003826004833529043,
+        "absolute_log_char_ratio": 0.003826004833529043,
+        "token_jaccard": 0.6888888888888889,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -4.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.10410226125919692,
+        "compression_ratio_delta": 0.0062339683882683405,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-21967f5d-667d-488e-a5b3-76b9d6f53656.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-21967f5d-667d-488e-a5b3-76b9d6f53656.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.5837293277612681,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-219a47e5-3b78-4fa4-9066-3b95bb342a87",
+      "image": "page-219a47e5-3b78-4fa4-9066-3b95bb342a87.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.8333333333333334,
+        "table": 0.9465029486203329,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.997134670487106,
+        "reading_order": 0.8333333333333334,
+        "table": 0.9439375182018204,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9266120939845554,
+        "docling_quality_mean": 0.9248018406740867,
+        "docling_minus_mineru": -0.0018102533104686902,
+        "axis_deltas": {
+          "text": -0.002865329512893977,
+          "reading_order": 0.0,
+          "table": -0.0025654304185125376
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.035268599281097,
+        "docling_log_chars": 10.211927678072419,
+        "signed_log_char_ratio": 3.176659078791322,
+        "absolute_log_char_ratio": 3.176659078791322,
+        "token_jaccard": 0.08410138248847926,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.1543096159836248,
+        "compression_ratio_delta": 0.21773109920579747,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-219a47e5-3b78-4fa4-9066-3b95bb342a87.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-219a47e5-3b78-4fa4-9066-3b95bb342a87.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.034666752168839195,
+        "fold": 2
+      }
+    },
+    {
+      "id": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+      "image": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.png",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "other_layout",
+        "special_issue": [
+          "handwriting"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.6588235294117647,
+        "reading_order": 0.6666666666666667,
+        "table": null,
+        "formula": 0.9133333333333334
+      },
+      "docling_quality": {
+        "text": 0.0,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": 0.0
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.7462745098039217,
+        "docling_quality_mean": 0.0,
+        "docling_minus_mineru": -0.7462745098039217,
+        "axis_deltas": {
+          "text": -0.6588235294117647,
+          "reading_order": -0.6666666666666667,
+          "formula": -0.9133333333333334
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.7464121285733745,
+        "docling_log_chars": 3.828641396489095,
+        "signed_log_char_ratio": -2.917770732084279,
+        "absolute_log_char_ratio": 2.917770732084279,
+        "token_jaccard": 0.0,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -4.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.36993464052287583,
+        "compression_ratio_delta": 0.65359477124183,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.11530836091864294,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40",
+      "image": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.png",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.6237864077669903,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.047477744807121636,
+        "reading_order": 0.3846153846153846,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.8118932038834952,
+        "docling_quality_mean": 0.2160465647112531,
+        "docling_minus_mineru": -0.5958466391722421,
+        "axis_deltas": {
+          "text": -0.5763086629598687,
+          "reading_order": -0.6153846153846154
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.580937944755272,
+        "docling_log_chars": 10.309119313423613,
+        "signed_log_char_ratio": 0.7281813686683417,
+        "absolute_log_char_ratio": 0.7281813686683417,
+        "token_jaccard": 0.03134328358208955,
+        "signed_table_line_delta": 1.0,
+        "absolute_table_line_delta": 1.0,
+        "signed_formula_delta": -36.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.06397663604581183,
+        "compression_ratio_delta": -0.021328577890981304,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.669692817650359,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53",
+      "image": "page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.png",
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9553571428571429,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8125,
+        "reading_order": 0.33333333333333337,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9776785714285714,
+        "docling_quality_mean": 0.5729166666666667,
+        "docling_minus_mineru": -0.40476190476190466,
+        "axis_deltas": {
+          "text": -0.1428571428571429,
+          "reading_order": -0.6666666666666666
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 4.997212273764115,
+        "docling_log_chars": 4.9344739331306915,
+        "signed_log_char_ratio": -0.06273834063342336,
+        "absolute_log_char_ratio": 0.06273834063342336,
+        "token_jaccard": 0.25925925925925924,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.008873114463176623,
+        "compression_ratio_delta": 0.054707036509829554,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.40401767906018504,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099",
+      "image": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "fuzzy_content"
+        ],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9940298507462687,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.970375
+      },
+      "docling_quality": {
+        "text": 0.9283582089552239,
+        "reading_order": 0.8095238095238095,
+        "table": null,
+        "formula": 0.599625
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9881349502487562,
+        "docling_quality_mean": 0.7791690061596778,
+        "docling_minus_mineru": -0.20896594408907843,
+        "axis_deltas": {
+          "text": -0.06567164179104479,
+          "reading_order": -0.19047619047619047,
+          "formula": -0.37075
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.311218384419629,
+        "docling_log_chars": 7.641564441260972,
+        "signed_log_char_ratio": 0.3303460568413437,
+        "absolute_log_char_ratio": 0.3303460568413437,
+        "token_jaccard": 0.32,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -16.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.028070371454843368,
+        "compression_ratio_delta": -0.03475509800811005,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.5372231340849267,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-617783f8-bbd6-4faf-bca6-a05222c29314",
+      "image": "page-617783f8-bbd6-4faf-bca6-a05222c29314.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8283712784588442,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9961499999999999
+      },
+      "docling_quality": {
+        "text": 0.33153638814016173,
+        "reading_order": 0.9259259259259259,
+        "table": null,
+        "formula": 0.9240999999999999
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9415070928196148,
+        "docling_quality_mean": 0.7271874380220291,
+        "docling_minus_mineru": -0.21431965479758563,
+        "axis_deltas": {
+          "text": -0.49683489031868244,
+          "reading_order": -0.07407407407407407,
+          "formula": -0.07204999999999995
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.648747631156539,
+        "docling_log_chars": 8.895492631451633,
+        "signed_log_char_ratio": 0.24674500029509344,
+        "absolute_log_char_ratio": 0.24674500029509344,
+        "token_jaccard": 0.5294117647058824,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 21.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.04149755764974172,
+        "compression_ratio_delta": -0.008968272756463336,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-617783f8-bbd6-4faf-bca6-a05222c29314.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-617783f8-bbd6-4faf-bca6-a05222c29314.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.7609200025775624,
+        "fold": 2
+      }
+    },
+    {
+      "id": "page-8524b54d-6372-4f9e-a662-5254349cfda3",
+      "image": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.7777777777777778,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9982777777777778
+      },
+      "docling_quality": {
+        "text": 0.6263345195729537,
+        "reading_order": 0.8260869565217391,
+        "table": null,
+        "formula": 0.6511666666666667
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9253518518518519,
+        "docling_quality_mean": 0.7011960475871198,
+        "docling_minus_mineru": -0.22415580426473203,
+        "axis_deltas": {
+          "text": -0.15144325820482407,
+          "reading_order": -0.17391304347826086,
+          "formula": -0.34711111111111115
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.519989278718239,
+        "docling_log_chars": 8.57338447106598,
+        "signed_log_char_ratio": 0.05339519234774124,
+        "absolute_log_char_ratio": 0.05339519234774124,
+        "token_jaccard": 0.624,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -14.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.10618100201201536,
+        "compression_ratio_delta": -0.006119802798438351,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8524b54d-6372-4f9e-a662-5254349cfda3.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-8524b54d-6372-4f9e-a662-5254349cfda3.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.6696401742752293,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+      "image": "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.5310810628722344,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.477132383745287,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.2655405314361172,
+        "docling_quality_mean": 0.2385661918726435,
+        "docling_minus_mineru": -0.026974339563473726,
+        "axis_deltas": {
+          "reading_order": 0.0,
+          "table": -0.05394867912694745
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.355379895253634,
+        "docling_log_chars": 10.144863872111397,
+        "signed_log_char_ratio": 1.789483976857764,
+        "absolute_log_char_ratio": 1.789483976857764,
+        "token_jaccard": 0.3480492813141684,
+        "signed_table_line_delta": -2.0,
+        "absolute_table_line_delta": 2.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.39448822165031217,
+        "compression_ratio_delta": 0.39173282594573644,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8d707810-de48-43ba-81a7-b976918e7be2.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-8d707810-de48-43ba-81a7-b976918e7be2.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.09508138493417749,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64",
+      "image": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "geometric_deformation"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8790560471976401,
+        "reading_order": 0.6774193548387097,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.314540059347181,
+        "reading_order": 0.12903225806451613,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.7782377010181749,
+        "docling_quality_mean": 0.22178615870584856,
+        "docling_minus_mineru": -0.5564515423123264,
+        "axis_deltas": {
+          "text": -0.5645159878504591,
+          "reading_order": -0.5483870967741936
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.049232211581426,
+        "docling_log_chars": 5.771441123130016,
+        "signed_log_char_ratio": -3.27779108845141,
+        "absolute_log_char_ratio": 3.27779108845141,
+        "token_jaccard": 0.14414414414414414,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.5929466278933145,
+        "compression_ratio_delta": 0.6527589134421385,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.01648924415579151,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+      "image": "page-92062914-ea02-4640-8f54-24623dba4388.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark"
+        ],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.8819073083778967,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.9414546640574037,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.44095365418894833,
+        "docling_quality_mean": 0.4707273320287019,
+        "docling_minus_mineru": 0.029773677839753543,
+        "axis_deltas": {
+          "reading_order": 0.0,
+          "table": 0.059547355679507086
+        },
+        "docling_meaningfully_better": true
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.029432840581244,
+        "docling_log_chars": 7.952966790923131,
+        "signed_log_char_ratio": -0.0764660496581114,
+        "absolute_log_char_ratio": 0.0764660496581114,
+        "token_jaccard": 0.8253968253968254,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -16.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.023828082602888878,
+        "compression_ratio_delta": 0.006185615921820847,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-92062914-ea02-4640-8f54-24623dba4388.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-92062914-ea02-4640-8f54-24623dba4388.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.3198000500150422,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-942ac90d-4704-43f3-9286-719c7be9e655",
+      "image": "page-942ac90d-4704-43f3-9286-719c7be9e655.png",
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "traditional_chinese",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9719827586206896,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.2944915254237288,
+        "reading_order": 0.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9859913793103448,
+        "docling_quality_mean": 0.1472457627118644,
+        "docling_minus_mineru": -0.8387456165984803,
+        "axis_deltas": {
+          "text": -0.6774912331969608,
+          "reading_order": -1.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.450470422144176,
+        "docling_log_chars": 5.986452005284438,
+        "signed_log_char_ratio": -0.46401841685973844,
+        "absolute_log_char_ratio": 0.46401841685973844,
+        "token_jaccard": 0.16326530612244897,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.05003905876351111,
+        "compression_ratio_delta": 0.16566357329489145,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-942ac90d-4704-43f3-9286-719c7be9e655.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-942ac90d-4704-43f3-9286-719c7be9e655.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.37493069623550246,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77",
+      "image": "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "with_watermark"
+        ],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.7272727272727273,
+        "table": 0.8918142043142043,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.9738562091503268,
+        "reading_order": 0.7272727272727273,
+        "table": 0.8788125763125764,
+        "formula": 0.9464
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9047717328967328,
+        "docling_quality_mean": 0.8815853781839076,
+        "docling_minus_mineru": -0.023186354712825263,
+        "axis_deltas": {
+          "text": -0.02614379084967322,
+          "reading_order": 0.0,
+          "table": -0.013001628001627963,
+          "formula": -0.05359999999999998
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.494129251817686,
+        "docling_log_chars": 10.783487674309246,
+        "signed_log_char_ratio": 2.2893584224915595,
+        "absolute_log_char_ratio": 2.2893584224915595,
+        "token_jaccard": 0.05809698078682525,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -14.0,
+        "signed_image_ref_delta": 2.0,
+        "alnum_ratio_delta": 0.32572743628371137,
+        "compression_ratio_delta": 0.2694003962843598,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.0711238523965978,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-a6d06208-475c-4c6e-9d84-858f7e2ecf72",
+      "image": "page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8467908902691511,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.4005649717514125,
+        "reading_order": 0.6153846153846154,
+        "table": null,
+        "formula": 0.5136666666666667
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9489302967563837,
+        "docling_quality_mean": 0.5098720846008983,
+        "docling_minus_mineru": -0.43905821215548546,
+        "axis_deltas": {
+          "text": -0.44622591851773863,
+          "reading_order": -0.3846153846153846,
+          "formula": -0.4863333333333333
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.670429167315095,
+        "docling_log_chars": 8.750207862525711,
+        "signed_log_char_ratio": 0.07977869521061473,
+        "absolute_log_char_ratio": 0.07977869521061473,
+        "token_jaccard": 0.5526315789473685,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -32.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.07112718192051887,
+        "compression_ratio_delta": -0.0072810781260331525,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.728984655267966,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.png",
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 1.0,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 11.088568015130239,
+        "docling_log_chars": 12.207266932085995,
+        "signed_log_char_ratio": 1.1186989169557564,
+        "absolute_log_char_ratio": 1.1186989169557564,
+        "token_jaccard": 0.011683195218041027,
+        "signed_table_line_delta": -3.0,
+        "absolute_table_line_delta": 3.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": -13.0,
+        "alnum_ratio_delta": 0.023094484453347275,
+        "compression_ratio_delta": 0.18416898485385857,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.2541371239918577,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image": "page-b3394f89-fe60-4f69-a0ee-aca79889950d.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.9816700610997964,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9240833333333334
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 0.9685844648110432,
+        "docling_minus_mineru": -0.03141553518895679,
+        "axis_deltas": {
+          "text": -0.018329938900203624,
+          "reading_order": 0.0,
+          "formula": -0.07591666666666663
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.149601735736155,
+        "docling_log_chars": 11.33733321551424,
+        "signed_log_char_ratio": 3.1877314797780865,
+        "absolute_log_char_ratio": 3.1877314797780865,
+        "token_jaccard": 0.030685161832702815,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -12.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": 0.44944967480866327,
+        "compression_ratio_delta": 0.4563383778125786,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b3394f89-fe60-4f69-a0ee-aca79889950d.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-b3394f89-fe60-4f69-a0ee-aca79889950d.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.017873222075446678,
+        "fold": 4
+      }
+    },
+    {
+      "id": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8",
+      "image": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8888888888888888,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8888888888888888,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.9444444444444444,
+        "docling_quality_mean": 0.9444444444444444,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 2.8903717578961645,
+        "docling_log_chars": 2.6390573296152584,
+        "signed_log_char_ratio": -0.25131442828090605,
+        "absolute_log_char_ratio": 0.25131442828090605,
+        "token_jaccard": 1.0,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.16289592760180993,
+        "compression_ratio_delta": 0.029493087557603603,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.6887824998564787,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9",
+      "image": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9678770949720671,
+        "reading_order": 0.875,
+        "table": 0.6513157894736842,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.8884239888423989,
+        "reading_order": 0.875,
+        "table": 0.640759738328873,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8313976281485838,
+        "docling_quality_mean": 0.8013945757237573,
+        "docling_minus_mineru": -0.030003052424826482,
+        "axis_deltas": {
+          "text": -0.07945310612966816,
+          "reading_order": 0.0,
+          "table": -0.010556051144811174
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.160845906664299,
+        "docling_log_chars": 7.138866999945524,
+        "signed_log_char_ratio": -0.02197890671877523,
+        "absolute_log_char_ratio": 0.02197890671877523,
+        "token_jaccard": 0.2907801418439716,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.012574575719929149,
+        "compression_ratio_delta": 0.014752880940963775,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b9d507e7-1239-42de-b70a-d7ca65393dc9.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-b9d507e7-1239-42de-b70a-d7ca65393dc9.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.37069646995521194,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+      "image": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.png",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.003913894324853229,
+        "reading_order": 0.7777777777777778,
+        "table": null,
+        "formula": 0.7776666666666667
+      },
+      "docling_quality": {
+        "text": 0.34545454545454546,
+        "reading_order": 0.6666666666666667,
+        "table": null,
+        "formula": 0.85
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.5197861129230993,
+        "docling_quality_mean": 0.6207070707070708,
+        "docling_minus_mineru": 0.10092095778397148,
+        "axis_deltas": {
+          "text": 0.34154065112969223,
+          "reading_order": -0.11111111111111105,
+          "formula": 0.07233333333333325
+        },
+        "docling_meaningfully_better": true
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.594173179957233,
+        "docling_log_chars": 6.706862336602747,
+        "signed_log_char_ratio": -2.887310843354486,
+        "absolute_log_char_ratio": 2.887310843354486,
+        "token_jaccard": 0.03687943262411347,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -4.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.4459868248019543,
+        "compression_ratio_delta": -0.1241528236221735,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.27968250815536516,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+      "image": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.49367088607594933,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": null,
+        "reading_order": 0.0,
+        "table": 0.7352231268298266,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.24683544303797467,
+        "docling_quality_mean": 0.3676115634149133,
+        "docling_minus_mineru": 0.12077612037693863,
+        "axis_deltas": {
+          "reading_order": 0.0,
+          "table": 0.24155224075387727
+        },
+        "docling_meaningfully_better": true
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.90975328164481,
+        "docling_log_chars": 6.9874902470009905,
+        "signed_log_char_ratio": 0.07773696535618053,
+        "absolute_log_char_ratio": 0.07773696535618053,
+        "token_jaccard": 0.39568345323741005,
+        "signed_table_line_delta": 2.0,
+        "absolute_table_line_delta": 2.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.04751071479352442,
+        "compression_ratio_delta": -0.010716697118597407,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.44304345196567513,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834",
+      "image": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.7966101694915254,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9872962962962963
+      },
+      "docling_quality": {
+        "text": 0.5520581113801453,
+        "reading_order": 0.6176470588235294,
+        "table": null,
+        "formula": 0.9275185185185185
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9279688219292739,
+        "docling_quality_mean": 0.6990745629073977,
+        "docling_minus_mineru": -0.2288942590218762,
+        "axis_deltas": {
+          "text": -0.24455205811138014,
+          "reading_order": -0.38235294117647056,
+          "formula": -0.05977777777777782
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.991064332188461,
+        "docling_log_chars": 9.09918532261002,
+        "signed_log_char_ratio": 0.10812099042155812,
+        "absolute_log_char_ratio": 0.10812099042155812,
+        "token_jaccard": 0.4965986394557823,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -28.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.14220680495531945,
+        "compression_ratio_delta": -0.021786518906411756,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.7110060545698352,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-d271a2ab-4523-44c4-94b5-303bf54b69e9",
+      "image": "page-d271a2ab-4523-44c4-94b5-303bf54b69e9.png",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [
+          "transparent_pages"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.7898936170212766,
+        "reading_order": 0.6086956521739131,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.032786885245901676,
+        "reading_order": 0.08695652173913049,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 0.6992946345975948,
+        "docling_quality_mean": 0.05987170349251608,
+        "docling_minus_mineru": -0.6394229311050788,
+        "axis_deltas": {
+          "text": -0.7571067317753749,
+          "reading_order": -0.5217391304347826
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 6.186208623900494,
+        "docling_log_chars": 3.332204510175204,
+        "signed_log_char_ratio": -2.85400411372529,
+        "absolute_log_char_ratio": 2.85400411372529,
+        "token_jaccard": 0.01639344262295082,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.003360061092019806,
+        "compression_ratio_delta": 0.41073080481036084,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d271a2ab-4523-44c4-94b5-303bf54b69e9.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-d271a2ab-4523-44c4-94b5-303bf54b69e9.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.2554058064336431,
+        "fold": 1
+      }
+    },
+    {
+      "id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.5,
+        "table": 0.775,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.987012987012987,
+        "reading_order": 0.5,
+        "table": 0.0,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7583333333333333,
+        "docling_quality_mean": 0.49567099567099565,
+        "docling_minus_mineru": -0.26266233766233765,
+        "axis_deltas": {
+          "text": -0.012987012987012991,
+          "reading_order": 0.0,
+          "table": -0.775
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.176254532017144,
+        "docling_log_chars": 9.297893268984044,
+        "signed_log_char_ratio": 2.1216387369669003,
+        "absolute_log_char_ratio": 2.1216387369669003,
+        "token_jaccard": 0.14974619289340102,
+        "signed_table_line_delta": -5.0,
+        "absolute_table_line_delta": 5.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 5.0,
+        "alnum_ratio_delta": 0.10825415479637068,
+        "compression_ratio_delta": 0.3553543393493016,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.07827779740589154,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-d8376ede-3935-4a80-8acb-525b14796774",
+      "image": "page-d8376ede-3935-4a80-8acb-525b14796774.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.9230769230769231,
+        "table": 0.9504357298474946,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9253521126760563,
+        "reading_order": 0.8461538461538461,
+        "table": 0.9317849361967009,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9578375509748058,
+        "docling_quality_mean": 0.9010969650088678,
+        "docling_minus_mineru": -0.056740585965938006,
+        "axis_deltas": {
+          "text": -0.07464788732394367,
+          "reading_order": -0.07692307692307698,
+          "table": -0.018650793650793696
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.257002707092073,
+        "docling_log_chars": 7.237059026124737,
+        "signed_log_char_ratio": -0.019943680967335335,
+        "absolute_log_char_ratio": 0.019943680967335335,
+        "token_jaccard": 0.7432432432432432,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.013686526813917022,
+        "compression_ratio_delta": 0.012003122346536388,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d8376ede-3935-4a80-8acb-525b14796774.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-d8376ede-3935-4a80-8acb-525b14796774.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.5882509791893297,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89",
+      "image": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "geometric_deformation"
+        ],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9940239043824701,
+        "reading_order": 0.8857142857142857,
+        "table": null,
+        "formula": 0.9726363636363636
+      },
+      "docling_quality": {
+        "text": 0.7757009345794392,
+        "reading_order": 0.48571428571428577,
+        "table": null,
+        "formula": 0.6425454545454545
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9507915179110399,
+        "docling_quality_mean": 0.6346535582797265,
+        "docling_minus_mineru": -0.3161379596313134,
+        "axis_deltas": {
+          "text": -0.2183229698030309,
+          "reading_order": -0.3999999999999999,
+          "formula": -0.3300909090909091
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.255308811785596,
+        "docling_log_chars": 9.087720658428273,
+        "signed_log_char_ratio": 0.832411846642675,
+        "absolute_log_char_ratio": 0.832411846642675,
+        "token_jaccard": 0.48299319727891155,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -48.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.08900577090677131,
+        "compression_ratio_delta": -0.11643780363110781,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.7957041013412289,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-e6c5454d-90ad-495c-85db-a416b7cd6452",
+      "image": "page-e6c5454d-90ad-495c-85db-a416b7cd6452.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.8571428571428572,
+        "table": 0.8619909174148431,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 0.8571428571428572,
+        "table": 0.7713942932333736,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.9063779248525669,
+        "docling_quality_mean": 0.8761790501254102,
+        "docling_minus_mineru": -0.030198874727156655,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": -0.09059662418146952
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.252053951852814,
+        "docling_log_chars": 7.301822342137932,
+        "signed_log_char_ratio": 0.04976839028511816,
+        "absolute_log_char_ratio": 0.04976839028511816,
+        "token_jaccard": 0.8435374149659864,
+        "signed_table_line_delta": 1.0,
+        "absolute_table_line_delta": 1.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.014460045367100216,
+        "compression_ratio_delta": 0.017514636760946667,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-e6c5454d-90ad-495c-85db-a416b7cd6452.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-e6c5454d-90ad-495c-85db-a416b7cd6452.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.7612969169448811,
+        "fold": 2
+      }
+    },
+    {
+      "id": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309",
+      "image": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "double_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9545229856648542,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 0.9889411764705883
+      },
+      "docling_quality": {
+        "text": 0.9074537268634317,
+        "reading_order": 0.8484848484848485,
+        "table": null,
+        "formula": 0.6813529411764706
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9811547207118142,
+        "docling_quality_mean": 0.8124305055082504,
+        "docling_minus_mineru": -0.16872421520356384,
+        "axis_deltas": {
+          "text": -0.04706925880142243,
+          "reading_order": -0.1515151515151515,
+          "formula": -0.3075882352941177
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.787067645218054,
+        "docling_log_chars": 8.699181359308954,
+        "signed_log_char_ratio": -0.08788628590909923,
+        "absolute_log_char_ratio": 0.08788628590909923,
+        "token_jaccard": 0.7420634920634921,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -64.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.06025704259174991,
+        "compression_ratio_delta": 0.021925321813214216,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f108020f-edc5-4a27-85d9-d9d9c5d67309.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-f108020f-edc5-4a27-85d9-d9d9c5d67309.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.9174563008953396,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+      "image": "page-f8c08102-a96d-4533-b3a1-dac6020513b5.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 0.993421052631579,
+        "reading_order": 0.75,
+        "table": 0.5626120333567142,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9933774834437086,
+        "reading_order": 0.75,
+        "table": 0.5583975120981052,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7686776953294311,
+        "docling_quality_mean": 0.7672583318472713,
+        "docling_minus_mineru": -0.0014193634821597634,
+        "axis_deltas": {
+          "text": -4.356918787040698e-05,
+          "reading_order": 0.0,
+          "table": -0.004214521258608994
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.39479954320217,
+        "docling_log_chars": 8.32579052588609,
+        "signed_log_char_ratio": -0.06900901731608056,
+        "absolute_log_char_ratio": 0.06900901731608056,
+        "token_jaccard": 0.8967391304347826,
+        "signed_table_line_delta": -3.0,
+        "absolute_table_line_delta": 3.0,
+        "signed_formula_delta": -2.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.05056351839485984,
+        "compression_ratio_delta": 0.048759348067947905,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.648021255226397,
+        "fold": 2
+      }
+    },
+    {
+      "id": "page-f9583127-1277-4424-be9d-35430e0aedd6",
+      "image": "page-f9583127-1277-4424-be9d-35430e0aedd6.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "equation_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9991353220925205,
+        "reading_order": 0.7142857142857143,
+        "table": 0.9349206349206349,
+        "formula": 0.983
+      },
+      "docling_quality": {
+        "text": 0.9036300777873811,
+        "reading_order": 0.7142857142857143,
+        "table": 0.8939393939393939,
+        "formula": 0.9635
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9078354178247174,
+        "docling_quality_mean": 0.8688387965031223,
+        "docling_minus_mineru": -0.03899662132159509,
+        "axis_deltas": {
+          "text": -0.0955052443051394,
+          "reading_order": 0.0,
+          "table": -0.04098124098124101,
+          "formula": -0.019499999999999962
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 8.204124932574041,
+        "docling_log_chars": 8.135346948906706,
+        "signed_log_char_ratio": -0.06877798366733358,
+        "absolute_log_char_ratio": 0.06877798366733358,
+        "token_jaccard": 0.7768115942028986,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -28.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.004428884615816364,
+        "compression_ratio_delta": 0.01778371901541337,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f9583127-1277-4424-be9d-35430e0aedd6.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-f9583127-1277-4424-be9d-35430e0aedd6.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.7837373168643388,
+        "fold": 3
+      }
+    },
+    {
+      "id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ],
+        "subset": "layout_hard"
+      },
+      "mineru_quality": {
+        "text": 0.8948194662480377,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 1.0
+      },
+      "docling_quality": {
+        "text": 0.8445839874411303,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": 1.0
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "formula"
+        ],
+        "mineru_quality_mean": 0.9649398220826791,
+        "docling_quality_mean": 0.9481946624803768,
+        "docling_minus_mineru": -0.016745159602302384,
+        "axis_deltas": {
+          "text": -0.050235478806907374,
+          "reading_order": 0.0,
+          "formula": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 9.886646535340102,
+        "docling_log_chars": 10.817916552462334,
+        "signed_log_char_ratio": 0.931270017122233,
+        "absolute_log_char_ratio": 0.931270017122233,
+        "token_jaccard": 0.033268101761252444,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": -62.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.014166656706420921,
+        "compression_ratio_delta": 0.1058221320799635,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.6210230227402154,
+        "fold": 0
+      }
+    },
+    {
+      "id": "page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474",
+      "image": "page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "special_issue": [],
+        "subset": "table_hard"
+      },
+      "mineru_quality": {
+        "text": 0.9979508196721312,
+        "reading_order": 0.875,
+        "table": 0.7601190476190476,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.889344262295082,
+        "reading_order": 0.875,
+        "table": 0.7137406183560029,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8776899557637262,
+        "docling_quality_mean": 0.8260282935503617,
+        "docling_minus_mineru": -0.051661662213364545,
+        "axis_deltas": {
+          "text": -0.10860655737704916,
+          "reading_order": 0.0,
+          "table": -0.046378429263044696
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 7.1459844677143876,
+        "docling_log_chars": 7.093404625868766,
+        "signed_log_char_ratio": -0.05257984184562128,
+        "absolute_log_char_ratio": 0.05257984184562128,
+        "token_jaccard": 0.38414634146341464,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": -0.010586048023998873,
+        "compression_ratio_delta": 0.012006812375816134,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.4607042939273752,
+        "fold": 0
+      }
+    },
+    {
+      "id": "yanbaopptmerge_yanbaoPPT_1695",
+      "image": "yanbaopptmerge_yanbaoPPT_1695.jpg",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "special_issue": [
+          "colorful_backgroud",
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 0.5,
+        "table": 0.6145833333333334,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 1.0,
+        "reading_order": 0.5,
+        "table": 0.3629610978219817,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.7048611111111112,
+        "docling_quality_mean": 0.6209870326073272,
+        "docling_minus_mineru": -0.08387407850378392,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": -0.25162223551135166
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 5.247024072160486,
+        "docling_log_chars": 5.099866427824199,
+        "signed_log_char_ratio": -0.1471576443362877,
+        "absolute_log_char_ratio": 0.1471576443362877,
+        "token_jaccard": 0.7142857142857143,
+        "signed_table_line_delta": -1.0,
+        "absolute_table_line_delta": 1.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 0.0,
+        "alnum_ratio_delta": 0.00019476093095727176,
+        "compression_ratio_delta": 0.056800659805644194,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaopptmerge_yanbaoPPT_1695.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\yanbaopptmerge_yanbaoPPT_1695.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.47601956261310946,
+        "fold": 4
+      }
+    },
+    {
+      "id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.jpg",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "colorful_backgroud"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9864864864864865,
+        "reading_order": 1.0,
+        "table": null,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order"
+        ],
+        "mineru_quality_mean": 1.0,
+        "docling_quality_mean": 0.9932432432432432,
+        "docling_minus_mineru": -0.006756756756756799,
+        "axis_deltas": {
+          "text": -0.013513513513513487,
+          "reading_order": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 11.907956325156244,
+        "docling_log_chars": 13.616111609045127,
+        "signed_log_char_ratio": 1.7081552838888825,
+        "absolute_log_char_ratio": 1.7081552838888825,
+        "token_jaccard": 0.008808053077099061,
+        "signed_table_line_delta": -15.0,
+        "absolute_table_line_delta": 15.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": -1.0,
+        "alnum_ratio_delta": 0.016924217785685425,
+        "compression_ratio_delta": 0.07754184149199927,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.03871428457305118,
+        "fold": 2
+      }
+    },
+    {
+      "id": "yanbaor2_yanbaoPPT_916",
+      "image": "yanbaor2_yanbaoPPT_916.jpg",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal"
+        ],
+        "subset": "v1.5"
+      },
+      "mineru_quality": {
+        "text": 0.9854014598540146,
+        "reading_order": 0.6666666666666667,
+        "table": 1.0,
+        "formula": null
+      },
+      "docling_quality": {
+        "text": 0.9854014598540146,
+        "reading_order": 0.6666666666666667,
+        "table": 1.0,
+        "formula": null
+      },
+      "comparison": {
+        "axes": [
+          "text",
+          "reading_order",
+          "table"
+        ],
+        "mineru_quality_mean": 0.8840227088402272,
+        "docling_quality_mean": 0.8840227088402272,
+        "docling_minus_mineru": 0.0,
+        "axis_deltas": {
+          "text": 0.0,
+          "reading_order": 0.0,
+          "table": 0.0
+        },
+        "docling_meaningfully_better": false
+      },
+      "gold_free_disagreement_features": {
+        "mineru_log_chars": 12.046766197542567,
+        "docling_log_chars": 13.710145597852128,
+        "signed_log_char_ratio": 1.6633794003095599,
+        "absolute_log_char_ratio": 1.6633794003095599,
+        "token_jaccard": 0.011925907130170008,
+        "signed_table_line_delta": 0.0,
+        "absolute_table_line_delta": 0.0,
+        "signed_formula_delta": 0.0,
+        "signed_image_ref_delta": 1.0,
+        "alnum_ratio_delta": -0.012989914281123283,
+        "compression_ratio_delta": 0.007534841795542091,
+        "docling_empty": 0.0
+      },
+      "mineru_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaor2_yanbaoPPT_916.md",
+      "docling_prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-input\\predictions\\yanbaor2_yanbaoPPT_916.md",
+      "development_router_candidate": {
+        "out_of_fold_docling_better_probability": 0.11839865424642632,
+        "fold": 2
+      }
+    }
+  ],
+  "inputs": {
+    "mineru_metrics_root": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\official-eval-recovery-20260803",
+    "docling_metrics_root": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev70-docling-20260803\\20260803T110008Z-source-docling-standard-accurate-249301a9\\official-evaluation",
+    "ground_truth": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\dev-70.json",
+    "mineru_official": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\omnidocbench-dev-mineru-3.4.4-hybrid-high-official-20260803.json",
+    "mineru_official_sha256": "89cf92a79db097011a7685e857a903ba5b878a750b76c724bc36cdbd3249e77f",
+    "docling_official": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\omnidocbench-dev-docling-2.114.0-standard-accurate-official-20260803.json",
+    "docling_official_sha256": "2d630df5d5c1f7381d3913b9e6038216474329a1d5276c2b351c8bc16d372210"
+  },
+  "claim_boundary": "All page labels, oracle gains, model weights, and thresholds were derived from development Gold. The disagreement features themselves require no Gold at inference, but this router is not deployable until frozen on an unseen holdout. The oracle is an upper bound, not an attainable automatic-routing result."
+}

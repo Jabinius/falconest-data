@@ -1,0 +1,41 @@
+{
+  "schema_version": "falconest-docling-candidate-cpu-smoke-1.0",
+  "created_at": "2026-08-07T02:05:41.454696+00:00",
+  "status": "COMPLETED_CANDIDATE_CPU_SMOKE_NOT_PROMOTED",
+  "framework": "Docling",
+  "version": "2.115.0",
+  "mode": "standard-accurate-cpu",
+  "device": "cpu",
+  "offline": true,
+  "source_pdf": "tmp/docling-public-gap-23-cpu-v1-20260807/input/p004.pdf",
+  "source_sha256": "20e52ec1e3e26dca51fca2443e56a513d86ce34f98a8fa6da12178f5dfb20f3",
+  "run_dir": "tmp/docling-2115-adapter-cpu-smoke-20260807/docling-2115-cpu-smoke",
+  "elapsed_seconds": 60.734000000025844,
+  "equivalent_seconds_per_100_pages": 6073.400000002584,
+  "validation_summary": {
+    "pass": 20,
+    "warn": 2,
+    "fail": 0
+  },
+  "raw_output_shape": {
+    "text_segments": 16,
+    "pictures": 3,
+    "tables": 1,
+    "table_cells": 20,
+    "nonempty_table_cells": 20,
+    "markdown_characters": 2530,
+    "replacement_characters": 0
+  },
+  "normalized_output_shape": {
+    "blocks": 15,
+    "headings": 4,
+    "paragraphs": 6,
+    "lists": 1,
+    "tables": 1,
+    "images": 3,
+    "nonempty_natural_language_blocks": 15
+  },
+  "score_eligible": false,
+  "promoted": false,
+  "claim_boundary": "One-page same-source candidate smoke only. It confirms offline 2.115.0 CPU execution and healthy normalized exports, but it has no official semantic score, no holdout authority, and its observed CPU cost is far above the 1800-second-per-100-page budget projection; keep 2.114.0 as the measured CPU baseline until a full candidate benchmark is justified."
+}

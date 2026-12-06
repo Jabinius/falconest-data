@@ -1,0 +1,47 @@
+# Falconest Compute Worker protocol 2.0 / output protocol 3.0.1.
+# Copy to worker.local.yaml and replace CHANGE_ME values.
+schema_version: "2.0"
+
+worker:
+  id: "CHANGE_ME_WORKER_ID"
+  output_protocol_version: "3.0.1"
+  enabled_profiles:
+    - "mineru-3.4.4-hybrid-high"
+    - "mineru-3.4.4-vlm-engine"
+    - "mineru-3.4.4-pipeline-ocr"
+    - "docling-2.114.0-standard-accurate"
+    - "docling-2.114.0-standard-fast"
+    - "docling-2.114.0-standard-accurate-cpu"
+    - "docling-2.114.0-standard-fast-cpu"
+    - "docling-2.114.0-standard-accurate-cuda"
+    - "docling-2.114.0-standard-fast-cuda"
+    - "paddleocr-vl-3.4.0-paddle-vl"
+  poll_interval_seconds: 60
+  poll_jitter_seconds: 10
+  heartbeat_seconds: 300
+  lease_renew_seconds: 120
+  lease_ttl_seconds: 600
+  progress_min_interval_seconds: 60
+  retry_delays_seconds: [60, 300, 900]
+  local_work_root: "worker/data"
+
+mysql:
+  host: "CHANGE_ME_MYSQL_HOST"
+  port: 3306
+  database: "falconest_documents"
+  user: "CHANGE_ME_MYSQL_USER"
+  password: "CHANGE_ME_MYSQL_PASSWORD"
+  ssl_mode: "required"
+  ssl_ca: "CHANGE_ME_RDS_CA_PATH"
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 30
+  write_timeout_seconds: 30
+
+oss:
+  endpoint: "https://oss-cn-hangzhou.aliyuncs.com"
+  bucket: "CHANGE_ME_OSS_BUCKET"
+  access_key_id: "CHANGE_ME_OSS_ACCESS_KEY_ID"
+  access_key_secret: "CHANGE_ME_OSS_ACCESS_KEY_SECRET"
+  security_token: ""
+  result_prefix: "documents"
+  multipart_threshold_mb: 64

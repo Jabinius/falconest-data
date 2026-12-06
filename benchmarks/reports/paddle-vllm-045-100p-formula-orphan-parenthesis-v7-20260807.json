@@ -1,0 +1,95 @@
+{
+  "schema_version": "falconest-formula-repair-candidate-v1",
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "created_at": "2026-08-07T00:00:00+08:00",
+  "gold_used_for_repairs": false,
+  "holdout_used": false,
+  "promoted": false,
+  "same_source_sha256": true,
+  "source": {
+    "sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "pages": 100
+  },
+  "baseline": {
+    "run": "benchmarks/runs/paddle-vllm-045-100p-confidence-routed-v6-20260804/linear-algebra-strang-100p",
+    "formulas": 3735,
+    "formula_structural_failures": 3,
+    "katex_failures": 2,
+    "katex_pass_rate": 0.9994645247657296
+  },
+  "candidate": {
+    "run": "benchmarks/runs/paddle-vllm-045-100p-formula-orphan-parenthesis-v7-20260807/linear-algebra-strang-100p",
+    "formulas": 3735,
+    "formula_structural_failures": 2,
+    "katex_failures": 2,
+    "katex_pass_rate": 0.9994645247657296,
+    "selected_repairs": 1,
+    "rejected_repairs": 1,
+    "validation": {
+      "pass": 18,
+      "warn": 4,
+      "fail": 0
+    }
+  },
+  "selected": [
+    {
+      "block_id": "p70-b12",
+      "page": 70,
+      "original": "$A + 2I)?$",
+      "replacement": "$A + 2I$?",
+      "latex": "A + 2I",
+      "transform": "remove-orphan-trailing-parenthesis",
+      "gold_used": false
+    }
+  ],
+  "rejected_complex_residual": {
+    "block_id": "p17-b2",
+    "page": 17,
+    "reason": "complex matrix environment remains invalid after delimiter-only candidate; source crop retained"
+  },
+  "public_dev": {
+    "status": "NOT_RUN",
+    "score_eligible": false,
+    "summary_regressions": null,
+    "claim_boundary": "A public-development zero-regression probe is still required before any promotion decision."
+  },
+  "synthetic_dev": {
+    "status": "NOT_RUN",
+    "score_eligible": false
+  },
+  "development_scan": {
+    "status": "READ_ONLY_SCAN_NOT_SCORE_ELIGIBLE",
+    "documents_scanned": 34,
+    "new_rule_triggers": 0,
+    "evaluation_errors": 0,
+    "scope": [
+      "omnidocbench-dev-20260730",
+      "omnidocbench-dev70-docling-20260803",
+      "public-sample-gap-opendataloader-official-eval-20260807",
+      "public-sample-gap-rapidocr-official-eval-20260807",
+      "native-ocr-hybrid-public-20260807-v1",
+      "native-ocr-hybrid-public-gap-20260807-v6",
+      "native-pdf-layout-dev-20260807",
+      "paddle-vllm-cpu-layout-holdout50-table-repair-20260806"
+    ],
+    "interpretation": "A read-only scan found no trigger for the new orphan-parenthesis transform in 34 existing document artifacts. It is not a public-dev or synthetic score and does not replace the required frozen zero-regression probes."
+  },
+  "visual_fallback": {
+    "status": "PASS_DISPLAY_RESIDUAL_FALLBACK_COVERAGE",
+    "display_formula_residual_blocks": 2,
+    "display_formula_fallback_blocks": 2,
+    "display_formula_fallback_coverage": 1.0,
+    "katex_failures": 2,
+    "score_eligible": false,
+    "report": "benchmarks/reports/paddle-vllm-045-100p-formula-orphan-parenthesis-v7-visual-fallback-coverage-20260807.json",
+    "interpretation": "Both remaining display-formula residuals have hash-verified source-PDF visual fallbacks in HTML; this does not prove LaTeX semantics or inline-formula accuracy."
+  },
+  "blocking_gaps": [
+    "two_remaining_formula_structural_failures",
+    "two_remaining_katex_failures",
+    "public_dev_and_synthetic_zero_regression_probes_not_run",
+    "no_exact_formula_gold_for_actual_100_page_case",
+    "complex_2d_formula_recognition_still_unsafe"
+  ],
+  "claim_boundary": "This candidate removes one punctuation-adjacent OCR boundary defect on the same 100-page development artifact. It does not establish formula semantic correctness, public-dev non-regression, holdout performance, or universal 100% conversion, and it is not promoted."
+}

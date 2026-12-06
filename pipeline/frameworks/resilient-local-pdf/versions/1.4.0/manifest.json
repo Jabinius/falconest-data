@@ -1,0 +1,37 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.4.0",
+    "status":  "experimental-page-fusion",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "internal-docker-only"
+                },
+    "hardware":  {
+                     "gpu":  "optional for native-only documents; NVIDIA GPU required when scan-candidate pages invoke PaddleOCR-VL"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback",
+                  "semantic-first-formula-specialist",
+                  "semantic-first-scan-document-fallback",
+                  "semantic-first-page-fusion"
+              ],
+    "default_mode":  "semantic-first-page-fusion",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "native-text-coverage-supplements",
+                    "scan-profile",
+                    "page-fusion-provenance"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Page-fusion mode keeps OpenDataLoader blocks on native-text pages and substitutes PaddleOCR-VL blocks only on Gold-free scan candidates. The threshold is a routing heuristic, not a semantic confidence score."
+}

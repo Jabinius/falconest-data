@@ -1,0 +1,38 @@
+{
+  "schema_version": "falconest-richtext-export-audit-1.0",
+  "status": "PASS_LOCAL_EXPORT_CONTRACTS",
+  "created_at": "2026-08-06T14:50:56.871462+00:00",
+  "run_dir": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\derived-export",
+  "blocks": 1536,
+  "formats": {
+    "json": true,
+    "html": true,
+    "markdown": true,
+    "plain_text": true,
+    "docx": true
+  },
+  "html_block_ids": 1536,
+  "docx_block_ids": 1536,
+  "segmented_copy_controls": 1536,
+  "formula_blocks": 106,
+  "formula_visual_fallback_blocks": 3,
+  "docx_review_markers": 3,
+  "image_visual_fallback_blocks": 92,
+  "html_visual_fallback_images": 92,
+  "docx_visual_fallback_markers": 92,
+  "docx_media_parts": 95,
+  "checks": {
+    "json_block_ids_unique": true,
+    "html_block_ids_exact": true,
+    "docx_block_ids_exact": true,
+    "docx_zip_integrity": true,
+    "markdown_nonempty": true,
+    "plain_text_nonempty": true,
+    "all_outputs_no_replacement_characters": true,
+    "html_contains_segmented_copy_controls": true,
+    "html_formula_fallback_traceable": true,
+    "visual_fallback_exported_in_html_and_docx": true
+  },
+  "score_eligible": false,
+  "claim_boundary": "This audit proves only local export/package integrity, block traceability, segmented-copy controls and no replacement characters for this run. It does not prove PDF semantic accuracy, table/formula correctness, pixel equivalence, or cross-platform renderer parity."
+}

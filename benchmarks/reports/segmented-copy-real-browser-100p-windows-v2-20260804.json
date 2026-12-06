@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0",
+  "status": "PASSED",
+  "audit": "SEGMENTED_COPY_REAL_BROWSER_CONTRACT",
+  "started_at": "2026-08-03T21:31:35.643Z",
+  "completed_at": "2026-08-03T21:31:47.295Z",
+  "execution_profile": "windows",
+  "host_platform": "win32-x64",
+  "runtime_provenance": {
+    "playwright_version": "1.62.0",
+    "container_image": null,
+    "container_digest": null,
+    "network_mode": "host"
+  },
+  "audit_script": "scripts/audit_segmented_copy_browser.mjs",
+  "audit_script_sha256": "6055f666ea00967bb1a09784baa079335411b9f3f34402d6eafdb01d100bdf3d",
+  "input": "benchmarks/runs/paddle-vllm-045-100p-dev-oracle-region-fusion-v4-20260803/linear-algebra-strang-100p/document.html",
+  "input_sha256": "1fb5ab9663901eaf3e75fcdb67b6f5d70e1b76380c8e88d665802627eb6e6acc",
+  "input_bytes": 1393468,
+  "browsers": [
+    {
+      "browser": "Google Chrome",
+      "engine": "chromium",
+      "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "version": "150.0.7871.187",
+      "status": "PASSED",
+      "structure": {
+        "schema": "3.0.1",
+        "blocks": 1868,
+        "selectedBlocks": 1868,
+        "suppressedBlocks": 0,
+        "buttons": 1868,
+        "blockTypes": [
+          "code",
+          "formula",
+          "heading",
+          "image",
+          "paragraph",
+          "table"
+        ],
+        "representativeIndexes": [
+          45,
+          1,
+          36,
+          485,
+          0,
+          1471,
+          12
+        ],
+        "replacementCharacters": 0,
+        "formulaBlocks": 384,
+        "renderedKatex": 384,
+        "formulaVisualFallbacks": 0,
+        "reviewOnlyCopyBlocks": 0,
+        "fallbackImagesComplete": true
+      },
+      "representativeRichCopies": [
+        {
+          "id": "p3-b3",
+          "type": "code",
+          "plainBytes": 992,
+          "htmlBytes": 1089,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b2",
+          "type": "formula",
+          "plainBytes": 192,
+          "htmlBytes": 10757,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p2-b16",
+          "type": "heading",
+          "plainBytes": 18,
+          "htmlBytes": 27,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p27-b3",
+          "type": "image",
+          "plainBytes": 16,
+          "htmlBytes": 148,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b1",
+          "type": "paragraph",
+          "plainBytes": 59,
+          "htmlBytes": 67,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p79-b11",
+          "type": "table",
+          "plainBytes": 159,
+          "htmlBytes": 337,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b13",
+          "type": "paragraph",
+          "plainBytes": 76,
+          "htmlBytes": 83,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        }
+      ],
+      "fallbackPlainCopy": {
+        "exactMatch": true,
+        "bytes": 59
+      },
+      "actualBrowserClipboard": {
+        "origin": "http://127.0.0.1:57953",
+        "method": "clipboard-api-readback",
+        "richHtmlSupported": true,
+        "types": [
+          "text/html",
+          "text/plain"
+        ],
+        "exactPlainMatch": true,
+        "exactHtmlMatch": true,
+        "plainBytes": 59,
+        "htmlBytes": 67
+      },
+      "externalHttpRequests": [],
+      "pageErrors": [],
+      "consoleErrors": []
+    },
+    {
+      "browser": "Microsoft Edge",
+      "engine": "chromium",
+      "executable": "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+      "version": "151.0.4129.59",
+      "status": "PASSED",
+      "structure": {
+        "schema": "3.0.1",
+        "blocks": 1868,
+        "selectedBlocks": 1868,
+        "suppressedBlocks": 0,
+        "buttons": 1868,
+        "blockTypes": [
+          "code",
+          "formula",
+          "heading",
+          "image",
+          "paragraph",
+          "table"
+        ],
+        "representativeIndexes": [
+          45,
+          1,
+          36,
+          485,
+          0,
+          1471,
+          12
+        ],
+        "replacementCharacters": 0,
+        "formulaBlocks": 384,
+        "renderedKatex": 384,
+        "formulaVisualFallbacks": 0,
+        "reviewOnlyCopyBlocks": 0,
+        "fallbackImagesComplete": true
+      },
+      "representativeRichCopies": [
+        {
+          "id": "p3-b3",
+          "type": "code",
+          "plainBytes": 992,
+          "htmlBytes": 1089,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b2",
+          "type": "formula",
+          "plainBytes": 192,
+          "htmlBytes": 10757,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p2-b16",
+          "type": "heading",
+          "plainBytes": 18,
+          "htmlBytes": 27,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p27-b3",
+          "type": "image",
+          "plainBytes": 16,
+          "htmlBytes": 148,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b1",
+          "type": "paragraph",
+          "plainBytes": 59,
+          "htmlBytes": 67,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p79-b11",
+          "type": "table",
+          "plainBytes": 159,
+          "htmlBytes": 337,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        },
+        {
+          "id": "p1-b13",
+          "type": "paragraph",
+          "plainBytes": 76,
+          "htmlBytes": 83,
+          "exactPlainMatch": true,
+          "exactHtmlMatch": true
+        }
+      ],
+      "fallbackPlainCopy": {
+        "exactMatch": true,
+        "bytes": 59
+      },
+      "actualBrowserClipboard": {
+        "origin": "http://127.0.0.1:57953",
+        "method": "clipboard-api-readback",
+        "richHtmlSupported": true,
+        "types": [
+          "text/html",
+          "text/plain"
+        ],
+        "exactPlainMatch": true,
+        "exactHtmlMatch": true,
+        "plainBytes": 59,
+        "htmlBytes": 67
+      },
+      "externalHttpRequests": [],
+      "pageErrors": [],
+      "consoleErrors": []
+    }
+  ],
+  "gates": {
+    "two_installed_browsers": true,
+    "required_browser_engines": true,
+    "every_block_has_copy_control": true,
+    "representative_plain_and_html_exact": true,
+    "legacy_plain_fallback_exact": true,
+    "actual_browser_clipboard_plain_exact": true,
+    "actual_browser_clipboard_plain_and_html_exact": true,
+    "rich_html_clipboard_capability_recorded": true,
+    "every_formula_block_has_katex_or_source_fallback": true,
+    "every_formula_source_fallback_loaded": true,
+    "no_unicode_replacement_character": true,
+    "no_external_http_requests": true,
+    "no_page_errors": true,
+    "no_console_errors": true
+  },
+  "claim_boundary": "This is a real headless-browser behavioral contract on one Windows host using installed Chrome and Edge. It proves offline file execution, exact injected clipboard payload construction, actual permitted browser clipboard read-back, plain-text fallback, and complete formula presentation by KaTeX or explicitly labeled source-facsimile fallback for the audited 100-page artifact. It does not prove semantic correctness, a desktop application's paste behavior, or macOS/Linux browser compatibility."
+}

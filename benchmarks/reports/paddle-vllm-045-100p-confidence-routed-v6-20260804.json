@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "candidate": "paddle-vllm-045-100p-confidence-routed-v6",
+  "source": {
+    "file_name": "source.pdf",
+    "sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "size_bytes": 11842059,
+    "page_count": 100
+  },
+  "run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-confidence-routed-v6-20260804\\linear-algebra-strang-100p",
+  "artifacts": {
+    "document_json": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-confidence-routed-v6-20260804\\linear-algebra-strang-100p\\document.json",
+    "document_json_sha256": "43462a00b52a3a6ae3764b3fd3f716280820bc1a4c02c080d43b80548916ffb6",
+    "html": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-confidence-routed-v6-20260804\\linear-algebra-strang-100p\\document.html",
+    "html_sha256": "cad835f4b6ccfcfb15794ea45961276ae5462e165a190cc25bbd24a7a39802de",
+    "browser_report": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\segmented-copy-confidence-routed-v6-windows-20260804.json",
+    "browser_report_sha256": "65cd6deafe21e23584ad4b4ea176a4b690ee379571a21f076ce83bcfa6be184c"
+  },
+  "routing": {
+    "policy_version": "1.0",
+    "status": "ANNOTATED_NO_SEMANTIC_REPLACEMENT",
+    "gold_used": false,
+    "confidence_thresholds_frozen": false,
+    "semantic_candidate_replacements": 0,
+    "block_count": 1866,
+    "review_block_count": 5,
+    "stage_counts": {
+      "formula-specialist-or-review": 2,
+      "primary-preserved": 1861,
+      "source-facsimile": 3
+    },
+    "claim_boundary": "Routing annotations preserve primary content and expose review or specialist paths. They are not accuracy scores and do not authorize promotion before independent Gold and holdout."
+  },
+  "formula_presentation": {
+    "formula_blocks": 383,
+    "rendered_katex": 380,
+    "source_fallbacks": 3,
+    "review_only_copy_blocks": 3,
+    "complete": true,
+    "semantic_accuracy_proved": false
+  },
+  "browser_contract": {
+    "status": "PASSED",
+    "browsers": [
+      {
+        "name": "Google Chrome",
+        "version": "150.0.7871.187",
+        "blocks": 1866,
+        "copy_controls": 1866,
+        "replacement_characters": 0
+      },
+      {
+        "name": "Microsoft Edge",
+        "version": "151.0.4129.59",
+        "blocks": 1866,
+        "copy_controls": 1866,
+        "replacement_characters": 0
+      }
+    ],
+    "gates": {
+      "two_installed_browsers": true,
+      "required_browser_engines": true,
+      "every_block_has_copy_control": true,
+      "representative_plain_and_html_exact": true,
+      "legacy_plain_fallback_exact": true,
+      "actual_browser_clipboard_plain_exact": true,
+      "actual_browser_clipboard_plain_and_html_exact": true,
+      "rich_html_clipboard_capability_recorded": true,
+      "every_formula_block_has_katex_or_source_fallback": true,
+      "every_formula_source_fallback_loaded": true,
+      "no_unicode_replacement_character": true,
+      "no_external_http_requests": true,
+      "no_page_errors": true,
+      "no_console_errors": true
+    }
+  },
+  "validation": {
+    "summary": {
+      "pass": 17,
+      "warn": 4,
+      "fail": 0
+    },
+    "metrics": {
+      "formula_count": 3735,
+      "formula_structural_failures": 3,
+      "katex_failures": 2,
+      "katex_pass_rate": 0.9994645247657296
+    }
+  },
+  "gold_used": false,
+  "holdout_used": false,
+  "score_eligible": false,
+  "promoted": false,
+  "blocking_gaps": [
+    "confidence thresholds are not frozen before independent Gold",
+    "five routed formula regions still require Gold or human review",
+    "formula visual fallback proves presentation, not semantics",
+    "frozen holdout has not been opened"
+  ],
+  "claim_boundary": "This candidate proves a primary-preserving routing and abstention contract on one real 100-page development document. It performs zero semantic candidate replacements and passes the Windows browser behavior gates. It does not prove semantic accuracy, promotion readiness, macOS compatibility or holdout performance."
+}

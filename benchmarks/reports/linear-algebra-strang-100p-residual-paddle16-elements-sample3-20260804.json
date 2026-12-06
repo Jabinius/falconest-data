@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+  "created_at": "2026-08-04T05:35:34.180621+00:00",
+  "framework": "paddleocr-vl",
+  "version": "1.6",
+  "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "mode": "isolated-vllm-residual-elements",
+  "endpoint": "http://paddle-vllm:8118/v1",
+  "input_count": 3,
+  "inputs": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0027-residual-image-semantics-003.png",
+      "sha256": "c9003a7a8e0e8cd917f462640eee6558f81e05205b4e0e170344b86e3408f62a"
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-006",
+      "block_id": "p33-b7",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0033-residual-image-semantics-006.png",
+      "sha256": "e288aae53d3439abb9fb7d6b17bfd99c0682fd4bc20dd06cbcce7dc194bf1d01"
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-020",
+      "block_id": "p87-b3",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0087-residual-image-semantics-020.png",
+      "sha256": "57258bfd9035b3545abb20111b543fbea71f4836503dbfec03f44a2df8273d2e"
+    }
+  ],
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "automatic_replacement_performed": false,
+  "results": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "sha256": "c9003a7a8e0e8cd917f462640eee6558f81e05205b4e0e170344b86e3408f62a",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 2.4627540330038755,
+          "content": "D | Number of Explainable Particles\n1 | 1\n2 | 2\n3 | 3\n1 | 1\n2 | 2\n4 | 4\n5 | 5\n7 | 7\n8 | 8\n9 | 9\n7 | 7\n8 | 8",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 657,
+            "completion_tokens": 70,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.08371376799914287,
+          "content": "Explain without determinants why this particular matrix is or is not invertible.",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 603,
+            "completion_tokens": 16,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-006",
+      "block_id": "p33-b7",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "sha256": "e288aae53d3439abb9fb7d6b17bfd99c0682fd4bc20dd06cbcce7dc194bf1d01",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.37767700599943055,
+          "content": "Point | X | Y\n(1, 0) | 0 | 0\n(2, 1) | 1 | 1\n(3, 2) | 2 | 2\n(4, 3) | 3 | 3",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 292,
+            "completion_tokens": 58,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.07993022099981317,
+          "content": "(1,3)\n(0,0)\n(4,1)",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 252,
+            "completion_tokens": 18,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-020",
+      "block_id": "p87-b3",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "sha256": "57258bfd9035b3545abb20111b543fbea71f4836503dbfec03f44a2df8273d2e",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.20295532499585534,
+          "content": "t | Value\n0 | 0\n1 | 1\n2 | -3\n3 | 1\n4 | 0",
+          "usage": {
+            "prompt_tokens": 438,
+            "total_tokens": 467,
+            "completion_tokens": 29,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.09164815700205509,
+          "content": "t=0\n0 1 2 3 4\nt > 0",
+          "usage": {
+            "prompt_tokens": 438,
+            "total_tokens": 457,
+            "completion_tokens": 19,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Element outputs are independent review candidates. OCR/chart/formula syntax does not prove semantic equivalence and cannot automatically replace rich text.",
+  "elapsed_seconds": 3.3148246359996847,
+  "output_health": {
+    "tasks": 6,
+    "completed": 6,
+    "failed": 0,
+    "empty": 0,
+    "replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_ADJUDICATION"
+  }
+}

@@ -1,0 +1,436 @@
+{
+  "schema_version": "falconest-native-ocr-hybrid-public-gap-1.0",
+  "created_at": "2026-08-06T22:00:25.921703+00:00",
+  "status": "COMPLETED_CANDIDATE_ONLY",
+  "framework": "native-ocr-hybrid",
+  "version": "1.0.0",
+  "mode": "native-first-cpu-ocr-fallback",
+  "input_modality": "raster_wrapped_single_page_pdf",
+  "pages": 23,
+  "documents": 23,
+  "pages_completed": 23,
+  "route_totals": {
+    "native_pdf_layout": 0,
+    "rapidocr_cpu": 23
+  },
+  "native_route_rate": 0.0,
+  "ocr_fallback_rate": 1.0,
+  "blocks": 534,
+  "replacement_characters": 0,
+  "validation_failures": 0,
+  "validation_warnings": 0,
+  "elapsed_seconds": 123.92399999994086,
+  "seconds_per_100_pages": 538.7999999997429,
+  "official_evaluation": {
+    "status": "COMPLETED",
+    "prediction_inventory": {
+      "expected_count": 23,
+      "present_count": 23,
+      "missing": [],
+      "unexpected": [],
+      "invalid_utf8": [],
+      "invalid_unicode_sentinels": []
+    },
+    "text_block_edit_dist": 0.24697212987948722,
+    "reading_order_edit_dist": 0.3277704392793907,
+    "display_formula_cdm": 0.2538181818181818,
+    "table_teds": 0.8764609926684462,
+    "evaluator_seconds": 22.52151849999791,
+    "report": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\pdf-public-sample-gap-native-ocr-hybrid-official-20260807-v5.json"
+  },
+  "per_page": [
+    {
+      "run_id": "gap-01",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\color_textbook_zhonggaokao_小学_13.人教新起点英语（4-5年级）_人教新起点四年级英语下册_课本_人教新起点英语4B电子课本_page_087.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 6.530999999988126,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 26,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-02",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\color_textbook_zhonggaokao_小学_KET听说读写逐项突破_KET听说读写逐项突破之轻松搞定KET写作25分 【10讲 褚连一】_第08讲第八课写作Part8训练_第八课写作Part8训练_page_003.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.812000000005355,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 26,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-03",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\color_textbook_zhonggaokao_小学_KET听说读写逐项突破_KET听说读写逐项突破之轻松搞定KET写作25分 【10讲 褚连一】_第09讲第九课写作Part9小作文详解_【8054】第九课写作Part9小作文详解_page_001.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.625,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 28,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-04",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\color_textbook_教材全解1+1二年级下册英语上海牛津版_page_066.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.375,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 26,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-05",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\docstructbench_llm-raw-scihub-o.O-j.jcp.2010.12.006.pdf_14.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.453000000008615,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 31,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-06",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\docstructbench_llm-raw-scihub-o.O-j.physletb.2004.11.060.pdf_2.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 7.1560000000172295,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 48,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-07",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\docstructbench_llm-raw-scihub-o.O-j.snb.2004.05.025.pdf_5.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 7.140999999974156,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 46,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-08",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\exam_paper_2016年安徽省中考英语试题（解析）_page_012.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.23499999998603,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 18,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-09",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\jiaocaineedrop_jiaocai_needrop_en_2374.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 9.765999999974156,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 27,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-10",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\jiaocaineedrop_jiaocai_needrop_en_467.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 6.921999999991385,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 36,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-11",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-01700769-1314-4880-83ab-af23bee36da3.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.407000000006519,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 41,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-12",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-0b011030-84e4-49e3-adfb-437c96b9947d.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 4.26500000001397,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 18,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-13",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-2d8358c5-114a-4bda-92c3-e8480d9ab082.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 3.8910000000032596,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 11,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-14",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-422d6037-0834-47e5-932a-408286b37ec5.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 4.0939999999827705,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 10,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-15",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-423cdc11-af52-4e41-8feb-a40741b15855.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 6.125,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 22,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-16",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-4319d401-c9e8-4326-9869-7572cf2e0e96.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 3.812999999994645,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 9,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-17",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-4c92c2ac-d7f7-43a5-b323-f242f31ddbf8.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 4.421999999991385,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 13,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-18",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-bd83d09b-302b-4cc6-999d-19fe668b6577.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.25,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 28,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-19",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\page-d0b2bb59-ce8e-4a1c-9ba1-a805606a477f.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.0,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 11,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-20",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\PPT_CalculusReview_page_014.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 3.562000000005355,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 6,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-21",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\PPT_fundamental_theorem_of_calculus___page_013.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 3.4219999999913853,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 12,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-22",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\yanbaopptmerge_yanbaoPPT_1615.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 3.75,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 4,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "gap-23",
+      "source": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf-gap-v1-20260807\\yanbaor2_f832cad1f46c067198e9df95ae7b150213f16805037c1a5725e72245010d3e97.pdf_3.pdf",
+      "status": "COMPLETED",
+      "elapsed_seconds": 5.907000000006519,
+      "route_counts": {
+        "native_pdf_layout": 0,
+        "rapidocr_cpu": 1
+      },
+      "blocks": 37,
+      "replacement_characters": 0,
+      "validation": {
+        "pass": 22,
+        "warn": 0,
+        "fail": 0
+      }
+    }
+  ],
+  "score_eligible": false,
+  "claim_boundary": "This is a candidate-only diagnosis on 23 raster-wrapped public gap pages. The official metrics are comparable diagnostics, not a native-PDF or universal 100% accuracy claim; image semantics, visual equivalence and unseen holdout remain unscored."
+}

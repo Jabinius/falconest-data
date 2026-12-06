@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "status": "DEVELOPMENT_DIAGNOSTIC",
+  "suite_id": "pdf-richtext-adversarial-v1.1",
+  "audit": "underline geometry in PDF source versus semantic Gold",
+  "official_result": {
+    "passed": 707,
+    "total": 720,
+    "fact_check_rate": 0.9819444444444444,
+    "failed": 13,
+    "rewritten_by_this_audit": false
+  },
+  "summary": {
+    "audited_underline_checks": 13,
+    "source_supported": 0,
+    "source_gold_disagreements": 13,
+    "all_disagreements_have_line_above_text": true
+  },
+  "non_disputed_fact_inventory": {
+    "passed": 707,
+    "total": 707,
+    "is_official_score": false,
+    "interpretation": "All non-disputed facts pass on this synthetic development set; this does not establish real-world 100% conversion."
+  },
+  "items": [
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 1,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 2,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 3,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 4,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 5,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 6,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 7,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 8,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 9,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 10,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 11,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 12,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    },
+    {
+      "document_id": "mixed-script-adversarial-13",
+      "page_number": 13,
+      "gold_style": "underline",
+      "text": "underlined span",
+      "text_bbox": [
+        292.5119934082031,
+        340.4159851074219,
+        348.3599853515625,
+        347.7279968261719
+      ],
+      "nearest_horizontal_line": [
+        291.3999938964844,
+        352.3999938964844,
+        390.6000061035156,
+        353.6000061035156
+      ],
+      "line_y": 353.0,
+      "line_position": "above_text_bbox",
+      "distance_above_text_top": 5.272003173828125,
+      "source_supports_gold": false,
+      "classification": "synthetic-source-gold-disagreement"
+    }
+  ],
+  "claim_boundary": "The official 707/720 development result remains unchanged. The audit documents a generator/Gold geometry disagreement and does not convert disputed failures into passes.",
+  "inputs": {
+    "manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\challenges\\pdf-richtext-adversarial-v1.1\\manifest.json",
+    "manifest_sha256": "3af3281dd4c86932d58561665f5fea9dd0cf6331e3771b1518a1cf99457ada8d",
+    "fact_report": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\reports\\pdf-richtext-adversarial-v1.1-opendataloader-2.5.0-local-fast-normalizer-pdf-object-rtl-formula-v5-fact-v8-20260731.json",
+    "fact_report_sha256": "a03dc658a2a282fd7a0ad080ef923fa1a5499d9020c46b44d3eb5aa3ea28a2dd"
+  }
+}

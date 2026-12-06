@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "2d0477d2e0bce847f3edfdd8139f163ade37db08da86c99700561c10b9235bd9",
+  "runs": [
+    {
+      "run_id": "20260724T125132Z-source-mineru-hybrid-high-19db2094",
+      "framework": "mineru",
+      "version": "3.4.4",
+      "mode": "hybrid-high",
+      "status": "COMPLETED",
+      "metrics": {
+        "markdown_characters": 236,
+        "word_count": 33,
+        "sentence_count": 2,
+        "short_sentence_count": 0,
+        "long_sentence_count": 0,
+        "repeated_word_count": 0,
+        "formula_count": 1,
+        "formula_structural_failures": 0,
+        "katex_available": true,
+        "katex_pass_rate": 1.0,
+        "katex_failures": 0
+      },
+      "summary": {
+        "pass": 12,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "docling-smoke-formula",
+      "framework": "docling",
+      "version": "2.114.0",
+      "mode": "standard-accurate",
+      "status": "COMPLETED",
+      "metrics": {
+        "markdown_characters": 133,
+        "word_count": 21,
+        "sentence_count": 2,
+        "short_sentence_count": 0,
+        "long_sentence_count": 0,
+        "repeated_word_count": 0,
+        "formula_count": 0,
+        "formula_structural_failures": 0,
+        "katex_available": true,
+        "katex_pass_rate": null,
+        "katex_failures": 0
+      },
+      "summary": {
+        "pass": 11,
+        "warn": 0,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "paddleocr-vl15-smoke-fixed",
+      "framework": "paddleocr-vl",
+      "version": "3.4.0",
+      "mode": "paddle-vl",
+      "status": "COMPLETED",
+      "metrics": {
+        "markdown_characters": 462,
+        "word_count": 73,
+        "sentence_count": 2,
+        "short_sentence_count": 0,
+        "long_sentence_count": 0,
+        "repeated_word_count": 0,
+        "formula_count": 1,
+        "formula_structural_failures": 0,
+        "katex_available": true,
+        "katex_pass_rate": 1.0,
+        "katex_failures": 0
+      },
+      "summary": {
+        "pass": 11,
+        "warn": 0,
+        "fail": 0
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "left": "20260724T125132Z-source-mineru-hybrid-high-19db2094",
+      "right": "docling-smoke-formula",
+      "markdown_similarity": 0.688347,
+      "word_count_delta": -12,
+      "formula_count_delta": -1,
+      "elapsed_ratio": 0.47
+    },
+    {
+      "left": "20260724T125132Z-source-mineru-hybrid-high-19db2094",
+      "right": "paddleocr-vl15-smoke-fixed",
+      "markdown_similarity": 0.275072,
+      "word_count_delta": 40,
+      "formula_count_delta": 0,
+      "elapsed_ratio": 0.428
+    },
+    {
+      "left": "docling-smoke-formula",
+      "right": "paddleocr-vl15-smoke-fixed",
+      "markdown_similarity": 0.420168,
+      "word_count_delta": 52,
+      "formula_count_delta": 1,
+      "elapsed_ratio": 0.91
+    }
+  ],
+  "caveat": "CER/WER is omitted unless the benchmark case supplies human-verified gold text."
+}

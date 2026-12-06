@@ -1,0 +1,3 @@
+# Captured installed versions; restoration must be validated.
+opendataloader-pdf==2.5.0
+pip==25.0.1

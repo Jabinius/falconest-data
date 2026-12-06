@@ -1,0 +1,42 @@
+{
+    "framework":  "rapidocr",
+    "version":  "3.9.2",
+    "status":  "candidate-cpu-not-promoted",
+    "runtime":  {
+                    "kind":  "python-onnxruntime",
+                    "device":  "cpu",
+                    "rapidocr_site_packages":  "pipeline/frameworks/docling/versions/2.115.0/.venv/Lib/site-packages",
+                    "onnxruntime_site_packages":  "pipeline/frameworks/mineru/versions/3.4.4/runtime/.venv/Lib/site-packages"
+                },
+    "modes":  [
+                  "cpu-raster-ocr"
+              ],
+    "default_mode":  "cpu-raster-ocr",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw",
+                    "facsimile"
+                ],
+    "offline":  true,
+    "model":  "RapidOCR default bundled ONNX detector/recognizer",
+    "render":  {
+                   "renderer":  "pypdfium2",
+                   "dpi":  144,
+                   "source_pixels_preserved":  false
+               },
+    "claim_boundary":  "CPU raster OCR candidate path. It does not prove formula LaTeX, table topology, image semantics, reading order, native-PDF fidelity or universal 100% conversion.",
+    "promotion":  {
+                      "score_eligible":  false,
+                      "requires":  [
+                                       "same-source Gold evaluation",
+                                       "cross-format export audit",
+                                       "unseen holdout"
+                                   ],
+                      "promoted":  false
+                  }
+}

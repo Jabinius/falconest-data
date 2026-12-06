@@ -1,0 +1,230 @@
+{
+  "schema_version": "falconest-pdf-richtext-completion-audit-1.0",
+  "as_of": "2026-08-06",
+  "overall": "NOT_READY",
+  "release_ready": false,
+  "claim_boundary": "PASS entries are scoped to the named development evidence. UNMEASURED entries are never coerced to PASS, and this audit does not authorize a universal 100% claim.",
+  "latest_non_scoring_development_diagnostics": [
+    {
+      "id": "selected8_vllm_doctor_fix",
+      "status": "COMPLETED_NON_SCORING_DEVELOPMENT_DIAGNOSTIC",
+      "evidence": "The vLLM mode now checks its pinned service image and running container; the 8-page rerun completed the formula specialist and added 5 formula blocks.",
+      "resource_profile": "benchmarks/reports/resilient-selected8-composite-vllm-fixed-resource-profile-20260806.json",
+      "formula_alignment": "benchmarks/reports/resilient-selected8-composite-vllm-fixed-formula-alignment-20260806.json",
+      "score_eligible": false,
+      "claim_boundary": "Development-only evidence; no Human Gold, holdout promotion, or semantic correctness claim."
+    },
+    {
+      "id": "post_holdout_vllm_resource_contention",
+      "status": "ABORTED_NO_PAGE_OUTPUT_RESOURCE_CONTENTION",
+      "evidence": "A same-input post-holdout diagnostic used the repaired vLLM route without opening or rescoring Gold; after 938 seconds it produced no page-level semantic output while client and service contended for the shared GPU.",
+      "report": "benchmarks/reports/omnidocbench-holdout50-vllm-fixed-diagnostic-20260806.json",
+      "score_eligible": false,
+      "official_holdout_unchanged": true,
+      "claim_boundary": "Resource/availability diagnostic only; it does not alter the sealed holdout score or prove semantic accuracy."
+    },
+    {
+      "id": "vllm_cpu_layout_selected8",
+      "status": "COMPLETED_NON_SCORING_DEVELOPMENT_DIAGNOSTIC",
+      "evidence": "An experimental CPU-layout plus vLLM client completed the same 8-page composite in 33.80 seconds with 218 blocks, 5 formula blocks, 3 tables, 25 images, 20/2/0 validation, 0 replacement characters and only 128 MiB observed whole-GPU delta.",
+      "resource_profile": "benchmarks/reports/paddle-vllm-cpu-layout-selected8-diagnostic-20260806.json",
+      "score_eligible": false,
+      "holdout": false,
+      "claim_boundary": "One Windows development run; semantic accuracy, process-exclusive resources, cold-start behavior, fresh holdout performance and cross-platform parity remain unproven."
+    },
+    {
+      "id": "vllm_cpu_layout_post_holdout50_throughput",
+      "status": "COMPLETED_NON_SCORING_DEVELOPMENT_DIAGNOSTIC",
+      "evidence": "After inline and table-cell OCR repair, the CPU-layout plus vLLM mode completed all 50 pages in 161.00 seconds (linear 100-page projection 322.00 seconds), represented all pages and emitted 1536 blocks; formula structural failures fell to 3, KaTeX failures to 6, image-description coverage remained 0%, and U+FFFD remained 0%.",
+      "resource_profile": "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-table-repair-20260806.json",
+      "score_eligible": false,
+      "holdout": false,
+      "official_holdout_unchanged": true,
+      "claim_boundary": "Same sealed input used only for resource and failure-mode diagnosis; no Gold was read at runtime and no official score was changed. The projection is not an authoritative 100-page timing."
+    },
+    {
+      "id": "synthetic_v12_numeric_script_candidate",
+      "status": "COMPLETED_NON_SCORING_DEVELOPMENT_DIAGNOSTIC",
+      "evidence": "On the deterministic v1.2 synthetic semantic suite, the OpenDataLoader numeric-script normalization candidate passed 720/720 normalized fact checks; raw output was 478/720. This is a controlled development result, not real-world or holdout evidence.",
+      "report": "benchmarks/reports/pdf-richtext-adversarial-v1.2-opendataloader-2.5.0-local-fast-normalizer-numeric-script-v8-fact-v11-20260801.json",
+      "score_eligible": false,
+      "holdout": false,
+      "claim_boundary": "Single-tool synthetic development evidence only; it does not establish a universal 100% conversion rate or authorize promotion."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "runtime_budget",
+      "label": "100-page wall-clock budget",
+      "status": "PASS",
+      "scope": "Windows development document",
+      "evidence": "actual 100-page cold-start total 211.11 s < 1800 s",
+      "report": "benchmarks/reports/resilient-v16-docling-primary-actual100-resource-profile-20260805.json"
+    },
+    {
+      "id": "input_integrity",
+      "label": "source identity and page coverage",
+      "status": "PASS",
+      "scope": "audited 100-page and frozen challenge artifacts",
+      "evidence": "source SHA-256, page accounting and replacement-character checks are retained",
+      "report": "benchmarks/reports/pdf-evaluation-coverage-v2-20260804.json"
+    },
+    {
+      "id": "text_semantics",
+      "label": "text and natural-language semantics",
+      "status": "UNMEASURED",
+      "scope": "real cross-domain Human Gold",
+      "evidence": "24-item queue has 0 human-verified and 0 score-eligible items",
+      "report": "benchmarks/gold-candidates/real-crossdomain-human-gold-v1-20260806/manifest.json"
+    },
+    {
+      "id": "formula_semantics",
+      "label": "formula semantic accuracy",
+      "status": "UNMEASURED",
+      "scope": "two-reviewer formula Gold and fresh holdout",
+      "evidence": "formula candidates remain review-only; renderability is not semantic proof",
+      "report": "benchmarks/reports/paddle-100p-formula-residual-three-provider-mfr-audit-20260804.json"
+    },
+    {
+      "id": "table_semantics",
+      "label": "table cells, spans and continuation",
+      "status": "UNMEASURED",
+      "scope": "human-verified table Gold",
+      "evidence": "development structure matrix is diagnostic only",
+      "report": "benchmarks/reports/structure40-mineru-docling-same-page-matrix-v1-20260805.json"
+    },
+    {
+      "id": "image_semantics",
+      "label": "image text and natural-language description",
+      "status": "UNMEASURED",
+      "scope": "two-reviewer image Gold",
+      "evidence": "100-page image-description coverage is 0; local candidates are attached only as unselected review evidence and are not auto-selected",
+      "report": "benchmarks/reports/picture-region-candidate-bundle-fixed20-v2-20260805.json"
+    },
+    {
+      "id": "reading_order",
+      "label": "columns, captions, footnotes and reading order",
+      "status": "UNMEASURED",
+      "scope": "fresh holdout",
+      "evidence": "routing and same-page comparisons are development-only",
+      "report": "benchmarks/reports/structure40-mineru-docling-same-page-matrix-v1-20260805.json"
+    },
+    {
+      "id": "visual_fidelity",
+      "label": "rendered visual fidelity",
+      "status": "UNMEASURED",
+      "scope": "pinned renderer matrix",
+      "evidence": "Windows WPS visual path renders the smoke fixture; LibreOffice, macOS and Safari are not measured",
+      "report": "benchmarks/reports/docx-export-readiness-20260806.json"
+    },
+    {
+      "id": "richtext_editability",
+      "label": "editable HTML/DOCX structure",
+      "status": "PASS",
+      "scope": "local output contracts",
+      "evidence": "HTML block traceability, formulas, images, tables, Markdown span preservation and DOCX OOXML structure tests pass; current 50-page export audit traces 1536/1536 blocks, 151/151 tables, 22/22 non-trivial-span tables preserved as inline HTML in Markdown, 37/37 HTML rowspans, 37 DOCX vMerge restarts and 104 continuations, plus segmented-copy controls",
+      "report": "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-richtext-export-audit-20260806.json"
+    },
+    {
+      "id": "segmented_copy",
+      "label": "segmented copy",
+      "status": "PASS",
+      "scope": "Windows browser evidence",
+      "evidence": "per-block copy controls and browser read-back are covered by the existing segmented-copy suite",
+      "report": "benchmarks/reports/segmented-copy-confidence-routed-v6-windows-20260804.json"
+    },
+    {
+      "id": "encoding",
+      "label": "UTF-8 and no replacement characters",
+      "status": "PASS",
+      "scope": "audited artifacts",
+      "evidence": "strict UTF-8 checks report zero U+FFFD in current audited outputs",
+      "report": "benchmarks/reports/pdf-evaluation-coverage-v2-20260804.json"
+    },
+    {
+      "id": "resource_budget",
+      "label": "RAM, VRAM and disk resource envelope",
+      "status": "PASS",
+      "scope": "Windows development profile",
+      "evidence": "resource profile completed without OOM and retained peak RAM/VRAM/disk measurements",
+      "report": "benchmarks/reports/resilient-v16-docling-primary-actual100-resource-profile-20260805.json"
+    },
+    {
+      "id": "platform_matrix",
+      "label": "Windows/Linux/macOS and browser matrix",
+      "status": "UNMEASURED",
+      "scope": "full required matrix",
+      "evidence": "Windows and Linux evidence exists; macOS and Safari/desktop paste remain unmeasured",
+      "report": "benchmarks/reports/platform-compatibility-matrix-v3-20260805.json"
+    },
+    {
+      "id": "provenance",
+      "label": "pinned models, versions and artifact hashes",
+      "status": "PASS",
+      "scope": "local benchmark registry",
+      "evidence": "framework/model revisions, source hashes and artifact boundaries are recorded",
+      "report": "frameworks/registry.json"
+    },
+    {
+      "id": "holdout_integrity",
+      "label": "frozen holdout promotion gate",
+      "status": "UNMEASURED",
+      "scope": "fresh unseen holdout",
+      "evidence": "development reports explicitly prohibit promotion; holdout aggregate is not complete",
+      "report": "benchmarks/policies/pdf-richtext-acceptance-contract-v1.json"
+    }
+  ],
+  "blocking_conditions": [
+    "selected-8 authoritative timing is blocked by shared GPU utilization >10%; conversion was not started",
+    "24 real cross-domain Human Gold items have no valid independent reviewer submissions",
+    "DOCX cross-platform visual matrix is incomplete; Windows WPS is verified but soffice/libreoffice, macOS and Pages/WebKit remain unavailable",
+    "formula, table, image-semantic, reading-order and holdout gates remain unmeasured",
+    "macOS, Safari/WebKit and desktop paste targets remain unmeasured"
+  ],
+  "evidence_files": [
+    "benchmarks/reports/docx-export-readiness-20260806.json",
+    "benchmarks/reports/budgeted-structure-selected8-runtime-gate-20260806-rerun.json",
+    "benchmarks/reports/resilient-selected8-composite-vllm-fixed-resource-profile-20260806.json",
+    "benchmarks/reports/resilient-selected8-composite-vllm-fixed-formula-alignment-20260806.json",
+    "benchmarks/reports/omnidocbench-holdout50-vllm-fixed-diagnostic-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-selected8-diagnostic-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-diagnostic-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-selected8-inline-repair-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-inline-repair-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-table-repair-20260806.json",
+    "benchmarks/gold-candidates/real-crossdomain-human-gold-v1-20260806/manifest.json",
+    "benchmarks/policies/pdf-richtext-acceptance-contract-v1.json",
+    "pipeline/fusion/image_candidates.py",
+    "pipeline/cli.py --image-candidate-bundle",
+    "tests/test_fusion.py::test_image_candidate_bundle_is_attached_as_review_only_and_rendered_outside_copy",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-inline-underline-repair-probe-20260806.json",
+    "pipeline/fusion/image_caption_candidates.py",
+    "scripts/probe_nearby_image_caption_candidates.py",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-nearby-image-caption-probe-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-nearby-image-caption-probe-v2-20260806.json",
+    "tests/test_image_caption_candidates.py",
+    "scripts/audit_formula_visual_fallback_coverage.py",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-formula-visual-fallback-coverage-20260806.json",
+    "scripts/audit_real_crossdomain_human_gold_queue.py",
+    "benchmarks/reports/real-crossdomain-human-gold-queue-audit-20260806.json",
+    "pipeline/export/docx_export.py",
+    "scripts/audit_richtext_exports.py",
+    "pipeline/export/unified.py",
+    "tests/test_fusion.py::test_infinity_normalization_preserves_structure_and_suppressed_evidence",
+    "scripts/audit_pdf_evaluation_readiness.py",
+    "benchmarks/reports/pdf-richtext-evaluation-readiness-20260807.json",
+    "tests/test_pdf_evaluation_readiness.py",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-richtext-export-audit-20260806.json",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-image-crop-fallback-probe-20260806.json",
+    "scripts/probe_image_crop_fallbacks.py",
+    "scripts/build_image_crop_fallback_exports.py",
+    "benchmarks/reports/paddle-vllm-cpu-layout-holdout50-image-crop-fallback-export-audit-20260806.json",
+    "tests/test_docx_export.py",
+    "admin_api/services.py",
+    "scripts/audit_synthetic_suite_binding.py",
+    "benchmarks/reports/pdf-richtext-adversarial-v1.2-suite-binding-audit-20260806.json",
+    "benchmarks/reports/pdf-richtext-adversarial-v1.2-source-validation-20260731.json",
+    "benchmarks/reports/pdf-richtext-adversarial-v1.2-visual-qa-20260731.json",
+    "benchmarks/reports/pdf-richtext-adversarial-v1.2-opendataloader-2.5.0-local-fast-normalizer-numeric-script-v8-fact-v11-20260801.json"
+  ]
+}

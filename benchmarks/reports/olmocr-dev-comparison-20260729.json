@@ -1,0 +1,1716 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-07-29T20:33:11.733997+00:00",
+  "benchmark": {
+    "name": "allenai/olmOCR-bench",
+    "dataset_revision": "54a96a6fb6a2bd3b297e59869491db4d3625b711",
+    "split": "dev",
+    "expected_pages": 14,
+    "total_tests": 191,
+    "frozen_holdout_used": false
+  },
+  "interpretation": {
+    "scope": "Exact comparison of official fact-test results on the named development subset.",
+    "oracle_warning": "The oracle selects a passing output after reading Gold outcomes. It is a diagnostic upper bound, not a deployable router or conversion score.",
+    "claim_boundary": "These fact tests do not measure pixel-perfect visual fidelity, image placement, typography, or arbitrary future PDFs. No universal 100% claim is supported."
+  },
+  "profiles": [
+    {
+      "name": "opendataloader-fast",
+      "framework": "opendataloader-pdf",
+      "version": "2.5.0",
+      "mode": "local-fast",
+      "report": "benchmarks/reports/olmocr-dev-opendataloader-2.5.0-local-fast-20260729.json",
+      "report_sha256": "5f70f1a58ce79cb7fa755d74ba16e8a56c14ebe51cc26121ba06a548e0aa1edf",
+      "experiment": "benchmarks/runs/olmocr-dev-20260729/opendataloader-pdf-local-fast/experiment.json",
+      "experiment_sha256": "097c768ccd179064299656b34013587e3977d484d483e28e3c9522619a94bfdd",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 58,
+      "score": 0.3036649214659686,
+      "verified_score": 0.31521739130434784,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 21,
+          "failed": 10,
+          "score": 0.6774193548387096
+        },
+        "math": {
+          "total": 61,
+          "passed": 0,
+          "failed": 61,
+          "score": 0.0
+        },
+        "order": {
+          "total": 17,
+          "passed": 5,
+          "failed": 12,
+          "score": 0.29411764705882354
+        },
+        "present": {
+          "total": 51,
+          "passed": 32,
+          "failed": 19,
+          "score": 0.6274509803921569
+        },
+        "table": {
+          "total": 31,
+          "passed": 0,
+          "failed": 31,
+          "score": 0.0
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 0,
+          "failed": 11,
+          "score": 0.0
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 17,
+          "failed": 10,
+          "score": 0.6296296296296297
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 32,
+          "failed": 11,
+          "score": 0.7441860465116279
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 5,
+          "failed": 5,
+          "score": 0.5
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 4,
+          "failed": 15,
+          "score": 0.21052631578947367
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 0,
+          "failed": 50,
+          "score": 0.0
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 0,
+          "failed": 31,
+          "score": 0.0
+        }
+      },
+      "elapsed_seconds": 30.83991580000111,
+      "mean_seconds_per_page": 2.2028511285715076,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "opendataloader-cluster",
+      "framework": "opendataloader-pdf",
+      "version": "2.5.0",
+      "mode": "local-cluster",
+      "report": "benchmarks/reports/olmocr-dev-opendataloader-2.5.0-local-cluster-20260729.json",
+      "report_sha256": "29b315c398cadc7cff5c6a855e373a5964d04574c8ed1113fc0b4bc17ed70189",
+      "experiment": "benchmarks/runs/olmocr-dev-20260729/opendataloader-pdf-local-cluster/experiment.json",
+      "experiment_sha256": "cc915018f1d26d6564f5e0636348fd71d0e5fcafe7dd5b477f943e8948fd241c",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 58,
+      "score": 0.3036649214659686,
+      "verified_score": 0.31521739130434784,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 21,
+          "failed": 10,
+          "score": 0.6774193548387096
+        },
+        "math": {
+          "total": 61,
+          "passed": 0,
+          "failed": 61,
+          "score": 0.0
+        },
+        "order": {
+          "total": 17,
+          "passed": 5,
+          "failed": 12,
+          "score": 0.29411764705882354
+        },
+        "present": {
+          "total": 51,
+          "passed": 32,
+          "failed": 19,
+          "score": 0.6274509803921569
+        },
+        "table": {
+          "total": 31,
+          "passed": 0,
+          "failed": 31,
+          "score": 0.0
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 0,
+          "failed": 11,
+          "score": 0.0
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 17,
+          "failed": 10,
+          "score": 0.6296296296296297
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 32,
+          "failed": 11,
+          "score": 0.7441860465116279
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 5,
+          "failed": 5,
+          "score": 0.5
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 4,
+          "failed": 15,
+          "score": 0.21052631578947367
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 0,
+          "failed": 50,
+          "score": 0.0
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 0,
+          "failed": 31,
+          "score": 0.0
+        }
+      },
+      "elapsed_seconds": 31.064018199998827,
+      "mean_seconds_per_page": 2.218858442857059,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "docling-accurate",
+      "framework": "docling",
+      "version": "2.114.0",
+      "mode": "standard-accurate",
+      "report": "benchmarks/reports/olmocr-dev-docling-2.114.0-standard-accurate-20260729.json",
+      "report_sha256": "7a2d3991e1bb1236c2e88848793857b3245587d32bfd247a62a4292bec3d6d13",
+      "experiment": "benchmarks/runs/olmocr-dev-20260729/docling-standard-accurate/experiment.json",
+      "experiment_sha256": "3bdf7fb2f232e609079796818d386d2d5a479f871713d908a9cfe6d92ecde02f",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 90,
+      "score": 0.4712041884816754,
+      "verified_score": 0.483695652173913,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 26,
+          "failed": 5,
+          "score": 0.8387096774193549
+        },
+        "math": {
+          "total": 61,
+          "passed": 7,
+          "failed": 54,
+          "score": 0.11475409836065574
+        },
+        "order": {
+          "total": 17,
+          "passed": 7,
+          "failed": 10,
+          "score": 0.4117647058823529
+        },
+        "present": {
+          "total": 51,
+          "passed": 36,
+          "failed": 15,
+          "score": 0.7058823529411765
+        },
+        "table": {
+          "total": 31,
+          "passed": 14,
+          "failed": 17,
+          "score": 0.45161290322580644
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 1,
+          "failed": 10,
+          "score": 0.09090909090909091
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 22,
+          "failed": 5,
+          "score": 0.8148148148148148
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 34,
+          "failed": 9,
+          "score": 0.7906976744186046
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 7,
+          "failed": 3,
+          "score": 0.7
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 6,
+          "failed": 13,
+          "score": 0.3157894736842105
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 6,
+          "failed": 44,
+          "score": 0.12
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 14,
+          "failed": 17,
+          "score": 0.45161290322580644
+        }
+      },
+      "elapsed_seconds": 290.8066891999988,
+      "mean_seconds_per_page": 20.771906371428486,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "mineru-hybrid",
+      "framework": "mineru",
+      "version": "3.4.4",
+      "mode": "hybrid-high",
+      "report": "benchmarks/reports/olmocr-dev-mineru-3.4.4-hybrid-high-20260729.json",
+      "report_sha256": "f2cf337f4854c1e3634b6e84c850837cc7880e276f0e757733fb3e4fabeeffc1",
+      "experiment": "benchmarks/runs/olmocr-dev-20260729/mineru-hybrid-high/experiment.json",
+      "experiment_sha256": "b110794f8f2ead8acc6665a7c7ce4e49a0c199a2f8c0abbd0153e903875fded3",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 151,
+      "score": 0.7905759162303665,
+      "verified_score": 0.782608695652174,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 24,
+          "failed": 7,
+          "score": 0.7741935483870968
+        },
+        "math": {
+          "total": 61,
+          "passed": 43,
+          "failed": 18,
+          "score": 0.7049180327868853
+        },
+        "order": {
+          "total": 17,
+          "passed": 14,
+          "failed": 3,
+          "score": 0.8235294117647058
+        },
+        "present": {
+          "total": 51,
+          "passed": 47,
+          "failed": 4,
+          "score": 0.9215686274509803
+        },
+        "table": {
+          "total": 31,
+          "passed": 23,
+          "failed": 8,
+          "score": 0.7419354838709677
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 10,
+          "failed": 1,
+          "score": 0.9090909090909091
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 20,
+          "failed": 7,
+          "score": 0.7407407407407407
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 39,
+          "failed": 4,
+          "score": 0.9069767441860465
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 8,
+          "failed": 2,
+          "score": 0.8
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "score": 0.9473684210526315
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 33,
+          "failed": 17,
+          "score": 0.66
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 23,
+          "failed": 8,
+          "score": 0.7419354838709677
+        }
+      },
+      "elapsed_seconds": 702.3302406000003,
+      "mean_seconds_per_page": 50.166445757142874,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "infinity-parser2-flash",
+      "framework": "infinity-parser2-flash",
+      "version": "cfddc4106b0a",
+      "mode": "transformers-doc2json-fp16-p8388608",
+      "report": "benchmarks/reports/olmocr-dev-infinity-parser2-flash-cfddc4106b0a-transformers-doc2json-fp16-p8388608-20260729.json",
+      "report_sha256": "16485bc759292c1e4ad66e4fdcfff9d531b48fa86ca7a9619d38c1ffc6df3cac",
+      "experiment": "benchmarks/runs/olmocr-dev-20260729/infinity-parser2-flash-doc2json-p8388608/experiment.json",
+      "experiment_sha256": "0d1bceefe204087083e3fd4c245e595227d1e4ec2925851974f1c7bd13abf90a",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 169,
+      "score": 0.8848167539267016,
+      "verified_score": 0.8804347826086957,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 29,
+          "failed": 2,
+          "score": 0.9354838709677419
+        },
+        "math": {
+          "total": 61,
+          "passed": 50,
+          "failed": 11,
+          "score": 0.819672131147541
+        },
+        "order": {
+          "total": 17,
+          "passed": 14,
+          "failed": 3,
+          "score": 0.8235294117647058
+        },
+        "present": {
+          "total": 51,
+          "passed": 48,
+          "failed": 3,
+          "score": 0.9411764705882353
+        },
+        "table": {
+          "total": 31,
+          "passed": 28,
+          "failed": 3,
+          "score": 0.9032258064516129
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 11,
+          "failed": 0,
+          "score": 1.0
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 25,
+          "failed": 2,
+          "score": 0.9259259259259259
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 40,
+          "failed": 3,
+          "score": 0.9302325581395349
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 8,
+          "failed": 2,
+          "score": 0.8
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "score": 0.9473684210526315
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 39,
+          "failed": 11,
+          "score": 0.78
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 28,
+          "failed": 3,
+          "score": 0.9032258064516129
+        }
+      },
+      "elapsed_seconds": 1398.7601527000006,
+      "mean_seconds_per_page": 99.91143947857147,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "falconest-infinity-syntax-repair",
+      "framework": "falconest-fusion",
+      "version": "1.1",
+      "mode": "infinity-primary-conservative-katex-syntax-repair",
+      "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.1-conservative-katex-syntax-repair-v2-20260730.json",
+      "report_sha256": "3cb6815b21a399f0f3dc365e9b6b3d21cad8d565a279afc62e557519c519bb7e",
+      "experiment": "benchmarks/runs/olmocr-dev-20260730/formula-syntax-repair-v2/experiment.json",
+      "experiment_sha256": "3ba6bc0a74a6e01721c6e2f748166abce571b18121d89ca015214d05f01c3d30",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 173,
+      "score": 0.9057591623036649,
+      "verified_score": 0.9021739130434783,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 29,
+          "failed": 2,
+          "score": 0.9354838709677419
+        },
+        "math": {
+          "total": 61,
+          "passed": 54,
+          "failed": 7,
+          "score": 0.8852459016393442
+        },
+        "order": {
+          "total": 17,
+          "passed": 14,
+          "failed": 3,
+          "score": 0.8235294117647058
+        },
+        "present": {
+          "total": 51,
+          "passed": 48,
+          "failed": 3,
+          "score": 0.9411764705882353
+        },
+        "table": {
+          "total": 31,
+          "passed": 28,
+          "failed": 3,
+          "score": 0.9032258064516129
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 11,
+          "failed": 0,
+          "score": 1.0
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 25,
+          "failed": 2,
+          "score": 0.9259259259259259
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 40,
+          "failed": 3,
+          "score": 0.9302325581395349
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 8,
+          "failed": 2,
+          "score": 0.8
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "score": 0.9473684210526315
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 43,
+          "failed": 7,
+          "score": 0.86
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 28,
+          "failed": 3,
+          "score": 0.9032258064516129
+        }
+      },
+      "elapsed_seconds": 1398.989781,
+      "mean_seconds_per_page": 99.9278415,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "falconest-infinity-table-structure-repair",
+      "framework": "falconest-fusion",
+      "version": "1.2-experimental",
+      "mode": "infinity-primary-conservative-katex-and-table-structure-repair-v2",
+      "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.2-conservative-katex-table-structure-repair-v2-allchecked-20260730.json",
+      "report_sha256": "a80640c60e7801264468c09cd0a0cb996ffc8cc752fc4f9245b3f2bb2bdc06c4",
+      "experiment": "benchmarks/runs/olmocr-dev-20260730/table-structure-repair-v2-full/experiment.json",
+      "experiment_sha256": "b6d443a3dd8eca8685c8233cc3912ce6981127807b1ccfd84f2cdce8917633a2",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 176,
+      "score": 0.9214659685863874,
+      "verified_score": 0.9184782608695652,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 29,
+          "failed": 2,
+          "score": 0.9354838709677419
+        },
+        "math": {
+          "total": 61,
+          "passed": 54,
+          "failed": 7,
+          "score": 0.8852459016393442
+        },
+        "order": {
+          "total": 17,
+          "passed": 14,
+          "failed": 3,
+          "score": 0.8235294117647058
+        },
+        "present": {
+          "total": 51,
+          "passed": 48,
+          "failed": 3,
+          "score": 0.9411764705882353
+        },
+        "table": {
+          "total": 31,
+          "passed": 31,
+          "failed": 0,
+          "score": 1.0
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 11,
+          "failed": 0,
+          "score": 1.0
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 25,
+          "failed": 2,
+          "score": 0.9259259259259259
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 40,
+          "failed": 3,
+          "score": 0.9302325581395349
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 8,
+          "failed": 2,
+          "score": 0.8
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "score": 0.9473684210526315
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 43,
+          "failed": 7,
+          "score": 0.86
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 31,
+          "failed": 0,
+          "score": 1.0
+        }
+      },
+      "elapsed_seconds": 1398.860573,
+      "mean_seconds_per_page": 99.91861235714285,
+      "completed_documents": 14,
+      "failed_documents": 0
+    },
+    {
+      "name": "paddleocr-vl-1.6",
+      "framework": "paddleocr-vl",
+      "version": "3.7.0",
+      "mode": "paddle-vl-vllm",
+      "report": "benchmarks/reports/olmocr-dev-paddleocr-vl-3.7.0-paddle-vl-vllm-20260730.json",
+      "report_sha256": "56929f2ba8be4ea6c8343a9017d6fd7be72167e632ec1474ec08baf5a92f8899",
+      "experiment": "benchmarks/runs/olmocr-dev-20260730/paddleocr-vl-paddle-vl-vllm/experiment.json",
+      "experiment_sha256": "2815f2179edd42c22ae35ed89128ec2ee940b180e8f3e0ed64847b383deb812b",
+      "expected_pages": 14,
+      "present_pages": 14,
+      "missing_pages": 0,
+      "invalid_utf8_pages": 0,
+      "evaluation_errors": 0,
+      "total_tests": 191,
+      "passed": 134,
+      "score": 0.7015706806282722,
+      "verified_score": 0.6956521739130435,
+      "by_test_type": {
+        "absent": {
+          "total": 31,
+          "passed": 25,
+          "failed": 6,
+          "score": 0.8064516129032258
+        },
+        "math": {
+          "total": 61,
+          "passed": 35,
+          "failed": 26,
+          "score": 0.5737704918032787
+        },
+        "order": {
+          "total": 17,
+          "passed": 14,
+          "failed": 3,
+          "score": 0.8235294117647058
+        },
+        "present": {
+          "total": 51,
+          "passed": 41,
+          "failed": 10,
+          "score": 0.803921568627451
+        },
+        "table": {
+          "total": 31,
+          "passed": 19,
+          "failed": 12,
+          "score": 0.6129032258064516
+        }
+      },
+      "by_category": {
+        "arxiv_math": {
+          "total": 11,
+          "passed": 10,
+          "failed": 1,
+          "score": 0.9090909090909091
+        },
+        "headers_footers": {
+          "total": 27,
+          "passed": 21,
+          "failed": 6,
+          "score": 0.7777777777777778
+        },
+        "long_tiny_text": {
+          "total": 43,
+          "passed": 33,
+          "failed": 10,
+          "score": 0.7674418604651163
+        },
+        "multi_column": {
+          "total": 10,
+          "passed": 8,
+          "failed": 2,
+          "score": 0.8
+        },
+        "old_scans": {
+          "total": 19,
+          "passed": 18,
+          "failed": 1,
+          "score": 0.9473684210526315
+        },
+        "old_scans_math": {
+          "total": 50,
+          "passed": 25,
+          "failed": 25,
+          "score": 0.5
+        },
+        "table_tests": {
+          "total": 31,
+          "passed": 19,
+          "failed": 12,
+          "score": 0.6129032258064516
+        }
+      },
+      "elapsed_seconds": 166.600214399994,
+      "mean_seconds_per_page": 11.900015314285286,
+      "completed_documents": 14,
+      "failed_documents": 0
+    }
+  ],
+  "pairwise_pass_complementarity": [
+    {
+      "left": "opendataloader-fast",
+      "right": "opendataloader-cluster",
+      "intersection_passed": 58,
+      "union_passed": 58,
+      "jaccard": 1.0,
+      "left_only_passed": 0,
+      "right_only_passed": 0
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "docling-accurate",
+      "intersection_passed": 56,
+      "union_passed": 92,
+      "jaccard": 0.6086956521739131,
+      "left_only_passed": 2,
+      "right_only_passed": 34
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "mineru-hybrid",
+      "intersection_passed": 53,
+      "union_passed": 156,
+      "jaccard": 0.33974358974358976,
+      "left_only_passed": 5,
+      "right_only_passed": 98
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "infinity-parser2-flash",
+      "intersection_passed": 57,
+      "union_passed": 170,
+      "jaccard": 0.3352941176470588,
+      "left_only_passed": 1,
+      "right_only_passed": 112
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "falconest-infinity-syntax-repair",
+      "intersection_passed": 57,
+      "union_passed": 174,
+      "jaccard": 0.3275862068965517,
+      "left_only_passed": 1,
+      "right_only_passed": 116
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 57,
+      "union_passed": 177,
+      "jaccard": 0.3220338983050847,
+      "left_only_passed": 1,
+      "right_only_passed": 119
+    },
+    {
+      "left": "opendataloader-fast",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 51,
+      "union_passed": 141,
+      "jaccard": 0.3617021276595745,
+      "left_only_passed": 7,
+      "right_only_passed": 83
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "docling-accurate",
+      "intersection_passed": 56,
+      "union_passed": 92,
+      "jaccard": 0.6086956521739131,
+      "left_only_passed": 2,
+      "right_only_passed": 34
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "mineru-hybrid",
+      "intersection_passed": 53,
+      "union_passed": 156,
+      "jaccard": 0.33974358974358976,
+      "left_only_passed": 5,
+      "right_only_passed": 98
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "infinity-parser2-flash",
+      "intersection_passed": 57,
+      "union_passed": 170,
+      "jaccard": 0.3352941176470588,
+      "left_only_passed": 1,
+      "right_only_passed": 112
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "falconest-infinity-syntax-repair",
+      "intersection_passed": 57,
+      "union_passed": 174,
+      "jaccard": 0.3275862068965517,
+      "left_only_passed": 1,
+      "right_only_passed": 116
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 57,
+      "union_passed": 177,
+      "jaccard": 0.3220338983050847,
+      "left_only_passed": 1,
+      "right_only_passed": 119
+    },
+    {
+      "left": "opendataloader-cluster",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 51,
+      "union_passed": 141,
+      "jaccard": 0.3617021276595745,
+      "left_only_passed": 7,
+      "right_only_passed": 83
+    },
+    {
+      "left": "docling-accurate",
+      "right": "mineru-hybrid",
+      "intersection_passed": 84,
+      "union_passed": 157,
+      "jaccard": 0.535031847133758,
+      "left_only_passed": 6,
+      "right_only_passed": 67
+    },
+    {
+      "left": "docling-accurate",
+      "right": "infinity-parser2-flash",
+      "intersection_passed": 88,
+      "union_passed": 171,
+      "jaccard": 0.5146198830409356,
+      "left_only_passed": 2,
+      "right_only_passed": 81
+    },
+    {
+      "left": "docling-accurate",
+      "right": "falconest-infinity-syntax-repair",
+      "intersection_passed": 88,
+      "union_passed": 175,
+      "jaccard": 0.5028571428571429,
+      "left_only_passed": 2,
+      "right_only_passed": 85
+    },
+    {
+      "left": "docling-accurate",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 89,
+      "union_passed": 177,
+      "jaccard": 0.5028248587570622,
+      "left_only_passed": 1,
+      "right_only_passed": 87
+    },
+    {
+      "left": "docling-accurate",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 72,
+      "union_passed": 152,
+      "jaccard": 0.47368421052631576,
+      "left_only_passed": 18,
+      "right_only_passed": 62
+    },
+    {
+      "left": "mineru-hybrid",
+      "right": "infinity-parser2-flash",
+      "intersection_passed": 144,
+      "union_passed": 176,
+      "jaccard": 0.8181818181818182,
+      "left_only_passed": 7,
+      "right_only_passed": 25
+    },
+    {
+      "left": "mineru-hybrid",
+      "right": "falconest-infinity-syntax-repair",
+      "intersection_passed": 148,
+      "union_passed": 176,
+      "jaccard": 0.8409090909090909,
+      "left_only_passed": 3,
+      "right_only_passed": 25
+    },
+    {
+      "left": "mineru-hybrid",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 149,
+      "union_passed": 178,
+      "jaccard": 0.8370786516853933,
+      "left_only_passed": 2,
+      "right_only_passed": 27
+    },
+    {
+      "left": "mineru-hybrid",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 124,
+      "union_passed": 161,
+      "jaccard": 0.7701863354037267,
+      "left_only_passed": 27,
+      "right_only_passed": 10
+    },
+    {
+      "left": "infinity-parser2-flash",
+      "right": "falconest-infinity-syntax-repair",
+      "intersection_passed": 169,
+      "union_passed": 173,
+      "jaccard": 0.976878612716763,
+      "left_only_passed": 0,
+      "right_only_passed": 4
+    },
+    {
+      "left": "infinity-parser2-flash",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 169,
+      "union_passed": 176,
+      "jaccard": 0.9602272727272727,
+      "left_only_passed": 0,
+      "right_only_passed": 7
+    },
+    {
+      "left": "infinity-parser2-flash",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 129,
+      "union_passed": 174,
+      "jaccard": 0.7413793103448276,
+      "left_only_passed": 40,
+      "right_only_passed": 5
+    },
+    {
+      "left": "falconest-infinity-syntax-repair",
+      "right": "falconest-infinity-table-structure-repair",
+      "intersection_passed": 173,
+      "union_passed": 176,
+      "jaccard": 0.9829545454545454,
+      "left_only_passed": 0,
+      "right_only_passed": 3
+    },
+    {
+      "left": "falconest-infinity-syntax-repair",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 133,
+      "union_passed": 174,
+      "jaccard": 0.764367816091954,
+      "left_only_passed": 40,
+      "right_only_passed": 1
+    },
+    {
+      "left": "falconest-infinity-table-structure-repair",
+      "right": "paddleocr-vl-1.6",
+      "intersection_passed": 134,
+      "union_passed": 176,
+      "jaccard": 0.7613636363636364,
+      "left_only_passed": 42,
+      "right_only_passed": 0
+    }
+  ],
+  "unique_passes_across_all_profiles": {
+    "opendataloader-fast": 0,
+    "opendataloader-cluster": 0,
+    "docling-accurate": 1,
+    "mineru-hybrid": 2,
+    "infinity-parser2-flash": 0,
+    "falconest-infinity-syntax-repair": 0,
+    "falconest-infinity-table-structure-repair": 2,
+    "paddleocr-vl-1.6": 0
+  },
+  "failure_frontier": {
+    "common_failure_count": 11,
+    "common_failures": [
+      {
+        "id": "07c14b471fd33c56b988cc7a58dae211d16f_page_13.pdf_order_87cde7ba",
+        "pdf_id": "009fd5fc925eee086690",
+        "pdf": "pdfs/multi_column/07c14b471fd33c56b988cc7a58dae211d16f_page_13_pg1.pdf",
+        "category": "multi_column",
+        "type": "order",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "11_pg146_pg1_text_00",
+        "pdf_id": "24ef28f26e5e96568639",
+        "pdf": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+        "category": "long_tiny_text",
+        "type": "present",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "11_pg146_pg1_text_10",
+        "pdf_id": "24ef28f26e5e96568639",
+        "pdf": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+        "category": "long_tiny_text",
+        "type": "present",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "11_pg146_pg1_text_20",
+        "pdf_id": "24ef28f26e5e96568639",
+        "pdf": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+        "category": "long_tiny_text",
+        "type": "present",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "3_pg39_equation_15",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "3_pg39_equation_25",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "5_pg174_equation_00",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "5_pg174_equation_01",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "5_pg174_equation_22",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "64_259565",
+        "pdf_id": "b70e4d45edd48adba927",
+        "pdf": "pdfs/old_scans/64.pdf",
+        "category": "old_scans",
+        "type": "order",
+        "checked": "verified",
+        "passed_profiles": []
+      },
+      {
+        "id": "96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1_header_06",
+        "pdf_id": "ea5308b1dbbedf35b57d",
+        "pdf": "pdfs/headers_footers/96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": []
+      }
+    ],
+    "mineru_only_vs_infinity_count": 7,
+    "mineru_only_vs_infinity": [
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_09",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "docling-accurate",
+          "mineru-hybrid",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_20",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_21",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_23",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_24",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_02",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_23",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "mineru-hybrid"
+        ]
+      }
+    ],
+    "infinity_only_vs_mineru_count": 25,
+    "infinity_only_vs_mineru": [
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_03",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_04",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_10",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_13",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_table_15",
+        "pdf_id": "7ee3309b11394179f511",
+        "pdf": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "11_pg146_pg1_text_31",
+        "pdf_id": "24ef28f26e5e96568639",
+        "pdf": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+        "category": "long_tiny_text",
+        "type": "present",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "2503.08553_pg25_math_005",
+        "pdf_id": "bbdd7a3e4bad0a6afced",
+        "pdf": "pdfs/arxiv_math/2503.08553_pg25.pdf",
+        "category": "arxiv_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_05",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_06",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_08",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_17",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_18",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_19",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "3_pg39_equation_22",
+        "pdf_id": "dd70da3a28a44803921f",
+        "pdf": "pdfs/old_scans_math/3_pg39.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "451431d13066daad9f4ba592952451dd07f542d9_page_1_header_00",
+        "pdf_id": "01436299d1e3ecd71a4b",
+        "pdf": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": [
+          "opendataloader-fast",
+          "opendataloader-cluster",
+          "docling-accurate",
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "451431d13066daad9f4ba592952451dd07f542d9_page_1_header_01",
+        "pdf_id": "01436299d1e3ecd71a4b",
+        "pdf": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": [
+          "opendataloader-fast",
+          "opendataloader-cluster",
+          "docling-accurate",
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "451431d13066daad9f4ba592952451dd07f542d9_page_1_header_02",
+        "pdf_id": "01436299d1e3ecd71a4b",
+        "pdf": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": [
+          "docling-accurate",
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "451431d13066daad9f4ba592952451dd07f542d9_page_1_header_03",
+        "pdf_id": "01436299d1e3ecd71a4b",
+        "pdf": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": [
+          "opendataloader-fast",
+          "opendataloader-cluster",
+          "docling-accurate",
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair",
+          "paddleocr-vl-1.6"
+        ]
+      },
+      {
+        "id": "4c77cbf4de004721c9da33c7f3843716c9a6_pg4_table_07",
+        "pdf_id": "2a2a24c81037bbed7850",
+        "pdf": "pdfs/tables/4c77cbf4de004721c9da33c7f3843716c9a6_pg4_pg1.pdf",
+        "category": "table_tests",
+        "type": "table",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_06",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_08",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_10",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_18",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "5_pg174_equation_19",
+        "pdf_id": "5a217f1d2a479db574ee",
+        "pdf": "pdfs/old_scans_math/5_pg174.pdf",
+        "category": "old_scans_math",
+        "type": "math",
+        "checked": "verified",
+        "passed_profiles": [
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      },
+      {
+        "id": "96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1_header_10",
+        "pdf_id": "ea5308b1dbbedf35b57d",
+        "pdf": "pdfs/headers_footers/96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1.pdf",
+        "category": "headers_footers",
+        "type": "absent",
+        "checked": "verified",
+        "passed_profiles": [
+          "opendataloader-fast",
+          "opendataloader-cluster",
+          "docling-accurate",
+          "infinity-parser2-flash",
+          "falconest-infinity-syntax-repair",
+          "falconest-infinity-table-structure-repair"
+        ]
+      }
+    ]
+  },
+  "three_tool_oracle": {
+    "profiles": [
+      "opendataloader-fast",
+      "docling-accurate",
+      "mineru-hybrid",
+      "infinity-parser2-flash",
+      "falconest-infinity-syntax-repair",
+      "falconest-infinity-table-structure-repair",
+      "paddleocr-vl-1.6"
+    ],
+    "passed": 180,
+    "failed": 11,
+    "total": 191,
+    "score": 0.9424083769633508,
+    "by_test_type": {
+      "absent": {
+        "total": 31,
+        "passed": 30,
+        "score": 0.967741935483871
+      },
+      "math": {
+        "total": 61,
+        "passed": 56,
+        "score": 0.9180327868852459
+      },
+      "order": {
+        "total": 17,
+        "passed": 15,
+        "score": 0.8823529411764706
+      },
+      "present": {
+        "total": 51,
+        "passed": 48,
+        "score": 0.9411764705882353
+      },
+      "table": {
+        "total": 31,
+        "passed": 31,
+        "score": 1.0
+      }
+    },
+    "by_category": {
+      "arxiv_math": {
+        "total": 11,
+        "passed": 11,
+        "score": 1.0
+      },
+      "headers_footers": {
+        "total": 27,
+        "passed": 26,
+        "score": 0.9629629629629629
+      },
+      "long_tiny_text": {
+        "total": 43,
+        "passed": 40,
+        "score": 0.9302325581395349
+      },
+      "multi_column": {
+        "total": 10,
+        "passed": 9,
+        "score": 0.9
+      },
+      "old_scans": {
+        "total": 19,
+        "passed": 18,
+        "score": 0.9473684210526315
+      },
+      "old_scans_math": {
+        "total": 50,
+        "passed": 45,
+        "score": 0.9
+      },
+      "table_tests": {
+        "total": 31,
+        "passed": 31,
+        "score": 1.0
+      }
+    }
+  },
+  "opendataloader_mode_equivalence": {
+    "fact_pass_ids_equal": true,
+    "fast_passed": 58,
+    "cluster_passed": 58,
+    "fast_output_file_count": 14,
+    "cluster_output_file_count": 14,
+    "matching_relative_paths": 14,
+    "byte_identical_output_count": 13,
+    "differing_outputs": [
+      "pdfs/tables/4c77cbf4de004721c9da33c7f3843716c9a6_pg4_pg1.md"
+    ]
+  }
+}

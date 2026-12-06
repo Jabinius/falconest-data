@@ -1,0 +1,39 @@
+{
+    "schema_version":  "1.0",
+    "framework":  "florence-2",
+    "version":  "7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "status":  "experimental_not_promoted",
+    "source":  {
+                   "repository":  "microsoft/Florence-2-large-ft",
+                   "revision":  "7c0fd5647b7d9dc0670820f053197167946cc26f",
+                   "upstream_status":  "unmerged_huggingface_pr_42_kv_cache_fix",
+                   "license":  "MIT"
+               },
+    "model":  {
+                  "path":  "pipeline/models/florence-2/7c0fd5647b7d9dc0670820f053197167946cc26f",
+                  "weights":  "model.safetensors",
+                  "weights_size_bytes":  1540980506,
+                  "weights_sha256":  "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+                  "modeling_code_sha256":  "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+                  "trust_remote_code":  true
+              },
+    "runtime":  {
+                    "base":  "pipeline/frameworks/mineru/versions/3.4.4/runtime/.venv",
+                    "python":  "3.12.13",
+                    "torch":  "2.8.0+cu128",
+                    "transformers":  "4.57.6",
+                    "timm_overlay":  "0.9.16",
+                    "dtype":  "float16",
+                    "attention":  "eager",
+                    "isolation":  "versioned base runtime plus revision-scoped dependency overlay"
+                },
+    "evidence":  {
+                     "experiment":  "benchmarks/reports/florence-2-picture-semantics-fixed5-20260803.json",
+                     "visual_diagnostic":  "benchmarks/reports/florence-2-picture-semantics-fixed5-qualitative-audit-20260803.json",
+                     "items":  5,
+                     "tasks":  15,
+                     "score_eligible":  false,
+                     "obvious_material_error_items":  5
+                 },
+    "promotion_gate":  "Do not promote before two independent region-Gold reviews agree, formal scoring shows a material gain, and the unmerged code/security boundary is resolved."
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": "1.0",
+  "status": "DRY_RUN",
+  "experiment": "florence-2-post-normalization-image-residuals",
+  "created_at": "2026-08-04T04:44:41.699427+00:00",
+  "score_eligible": false,
+  "holdout": false,
+  "promoted": false,
+  "automatic_replacement_performed": false,
+  "crop_manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\residual-region-crops.json",
+  "crop_manifest_sha256": "bf65cf341e8ced61d70c44ec3d0a141d21d91c8b9809c1e32ee592b367dfa7e6",
+  "selection_policy": "post-normalization placeholder-image-description only",
+  "model": {
+    "repository": "microsoft/Florence-2-large-ft",
+    "revision": "7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "path": "D:\\workspace\\ai_workspace\\falconest-data\\models\\florence-2\\7c0fd5647b7d9dc0670820f053197167946cc26f",
+    "weights_sha256": "8b4e610c952eef90a836c56cda0f398a672a3a6ca7b4d96b0e09a86dee42e2c3",
+    "modeling_code_sha256": "9fd1b4659a6623a075750bf18d8df3dd906ab186f4c4a110411d6c380a9a5617",
+    "upstream_status": "UNMERGED_HUGGINGFACE_PR_42_KV_CACHE_FIX",
+    "dtype": "float16",
+    "attention": "eager"
+  },
+  "generation": {
+    "tasks": [
+      "<MORE_DETAILED_CAPTION>",
+      "<OCR>"
+    ],
+    "max_new_tokens": 384,
+    "num_beams": 3,
+    "do_sample": false
+  },
+  "input_count": 18,
+  "inputs": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "bbox_pdf": [
+        121.98079854596622,
+        486.70569858835705,
+        395.9414955697408,
+        583.1552554457935
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0027-residual-image-semantics-003.png",
+      "image_sha256": "c9003a7a8e0e8cd917f462640eee6558f81e05205b4e0e170344b86e3408f62a"
+    },
+    {
+      "job_id": "p0032-residual-image-semantics-004",
+      "block_id": "p32-b9",
+      "page": 32,
+      "bbox_pdf": [
+        117.98139859140478,
+        228.36001281738282,
+        426.936845217592,
+        321.3116590357538
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0032-residual-image-semantics-004.png",
+      "image_sha256": "3c23bd68b27670ecaa4e65f26552962f765715471e2c9decd5e292c16db29327"
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-005",
+      "block_id": "p33-b6",
+      "page": 33,
+      "bbox_pdf": [
+        74.48792408554908,
+        331.29849516455806,
+        190.47232290414664,
+        417.7540148379198
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0033-residual-image-semantics-005.png",
+      "image_sha256": "e0614393965850df03294c30231ff0b0daaba89d2fd3d5aad1e4387a8ade573c"
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-006",
+      "block_id": "p33-b7",
+      "page": 33,
+      "bbox_pdf": [
+        200.96894764855477,
+        331.79819663887594,
+        317.95319645579264,
+        417.2543133636019
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0033-residual-image-semantics-006.png",
+      "image_sha256": "e288aae53d3439abb9fb7d6b17bfd99c0682fd4bc20dd06cbcce7dc194bf1d01"
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-007",
+      "block_id": "p34-b1",
+      "page": 34,
+      "bbox_pdf": [
+        84.48642397195268,
+        468.7164438731635,
+        463.4313698029652,
+        620.1331679159136
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0034-residual-image-semantics-007.png",
+      "image_sha256": "2c223f3d40c6db7d63b75c6a2546911e827f4f43e9fdcfb526a5e6a46652a229"
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-008",
+      "block_id": "p34-b4",
+      "page": 34,
+      "bbox_pdf": [
+        133.9789984096506,
+        190.88239882739623,
+        405.93999545614446,
+        361.78748214493936
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0034-residual-image-semantics-008.png",
+      "image_sha256": "05a00a5905541c122b980ef3ce47c7910b60dece34ad7b1e50e52ce5b5cfb371"
+    },
+    {
+      "job_id": "p0036-residual-image-semantics-009",
+      "block_id": "p36-b12",
+      "page": 36,
+      "bbox_pdf": [
+        122.48072354028642,
+        235.85553561538012,
+        421.9375952743903,
+        317.3140468768219
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0036-residual-image-semantics-009.png",
+      "image_sha256": "3d0cd3649197074075258b07f68f6697974242b603a8f741e15941186f3b5035"
+    },
+    {
+      "job_id": "p0046-residual-image-semantics-010",
+      "block_id": "p46-b1",
+      "page": 46,
+      "bbox_pdf": [
+        92.98514887539575,
+        442.7319239374417,
+        465.93099477456616,
+        613.1372912962045
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0046-residual-image-semantics-010.png",
+      "image_sha256": "9f70c0c4fb322b5fc62b565cced6acf4366461f11f065f5509fe4e06321618f7"
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-011",
+      "block_id": "p47-b19",
+      "page": 47,
+      "bbox_pdf": [
+        77.48747405147016,
+        125.42148774559814,
+        213.46887264287494,
+        201.38327645828474
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0047-residual-image-semantics-011.png",
+      "image_sha256": "12ce30c790a0e7caf7f50df26e2a55433bb08bd410f142d5ade443f0bd32177b"
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "block_id": "p47-b21",
+      "page": 47,
+      "bbox_pdf": [
+        267.4589718931388,
+        115.4274582592409,
+        432.93594514943425,
+        201.8829779326026
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0047-residual-image-semantics-012.png",
+      "image_sha256": "df21f7dbf64a3c01700a5e32e97ae84627a47ae592cae3dc60cb7d80c8a37e08"
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-013",
+      "block_id": "p59-b17",
+      "page": 59,
+      "bbox_pdf": [
+        99.98409879587828,
+        139.41312902649838,
+        238.96504735320414,
+        248.85491651848184
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0059-residual-image-semantics-013.png",
+      "image_sha256": "2da8276a1b733343b89075609b88774e4ed0be343cf67b7dc169d9ac8e6f7699"
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-014",
+      "block_id": "p59-b19",
+      "page": 59,
+      "bbox_pdf": [
+        241.46287218848937,
+        128.41969659150539,
+        411.4391703936665,
+        248.85491651848184
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0059-residual-image-semantics-014.png",
+      "image_sha256": "bfa2b2e143b389ecc2843da09a78de619f3a841523035373ee1599087f7d9f78"
+    },
+    {
+      "job_id": "p0080-residual-image-semantics-015",
+      "block_id": "p80-b5",
+      "page": 80,
+      "bbox_pdf": [
+        89.98559890947467,
+        371.77434901906486,
+        456.93234487680286,
+        502.7033107472889
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0080-residual-image-semantics-015.png",
+      "image_sha256": "c0ef77d2ac724b6febb976bd6200c8e9185bdb6f1de402eaf0e48ab2726d2435"
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-016",
+      "block_id": "p81-b1",
+      "page": 81,
+      "bbox_pdf": [
+        77.4874644896774,
+        473.71341534514926,
+        252.96291890958463,
+        616.6352016164295
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0081-residual-image-semantics-016.png",
+      "image_sha256": "844e8197d5bde0f17735a9a2398b1ef7951b740703ef4d59d106f312170ab2b6"
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-017",
+      "block_id": "p81-b2",
+      "page": 81,
+      "bbox_pdf": [
+        77.98738942674133,
+        473.2137138708314,
+        442.93439499388046,
+        615.6357986677939
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0081-residual-image-semantics-017.png",
+      "image_sha256": "540be0ea5d6aed59e7290c5bbb51633d91634833be917727880fd7c356fbb327"
+    },
+    {
+      "job_id": "p0082-residual-image-semantics-018",
+      "block_id": "p82-b2",
+      "page": 82,
+      "bbox_pdf": [
+        109.9825986822819,
+        404.2549104149662,
+        433.43587014375436,
+        547.6763981605643
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0082-residual-image-semantics-018.png",
+      "image_sha256": "02b4104189cefec929fa46d4fbe9c6e37b877fd55edee2c9e0d366e1a3710b97"
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-019",
+      "block_id": "p87-b2",
+      "page": 87,
+      "bbox_pdf": [
+        75.98768967848558,
+        507.69311559876405,
+        243.46434510536983,
+        616.1355001421117
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0087-residual-image-semantics-019.png",
+      "image_sha256": "6dcaf31514bbf96ec524a53ac392a4a59e3b766c7e305e3995ca1ffa2433ae3a"
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-020",
+      "block_id": "p87-b3",
+      "page": 87,
+      "bbox_pdf": [
+        270.9584151334208,
+        501.6966979069496,
+        440.9346952456247,
+        616.1355001421117
+      ],
+      "image_path": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\linear-algebra-strang-100p-residual-regions-v1-20260804\\crops\\p0087-residual-image-semantics-020.png",
+      "image_sha256": "57258bfd9035b3545abb20111b543fbea71f4836503dbfec03f44a2df8273d2e"
+    }
+  ],
+  "runtime": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "results": [],
+  "claim_boundary": "Florence outputs are independent local review candidates. Prior diagnostics found material caption errors, so no candidate is written into rich text until a stronger agreement or human-Gold gate authorizes the exact field."
+}

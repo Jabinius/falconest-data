@@ -1,0 +1,32 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.1.0",
+    "status":  "candidate-needs-semantic-review",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "none"
+                },
+    "hardware":  {
+                     "gpu":  "not required"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback"
+              ],
+    "default_mode":  "semantic-first-safe-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "native-text-coverage-supplements"
+                ],
+    "offline":  true,
+    "compatibility_note":  "OpenDataLoader remains primary and native object extraction handles process failure. Gold-free semantic probes require review for XFA/tag semantics and add auditable native-text supplements only on severe born-digital omission; primary content is never silently replaced."
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "falconest-platform-preflight-1.0",
+  "status": "PASSED",
+  "observed_at": "2026-08-04T20:03:20.542882+00:00",
+  "platform": {
+    "system": "linux",
+    "release": "6.6.87.2-microsoft-standard-WSL2",
+    "machine": "x86_64",
+    "python": "3.12.11",
+    "executable": "/usr/bin/python3"
+  },
+  "summary": {
+    "required_passed": 7,
+    "required_total": 7,
+    "optional_passed": 0,
+    "optional_total": 2
+  },
+  "gates": [
+    {
+      "id": "supported-operating-system",
+      "required": true,
+      "passed": true,
+      "detail": "observed linux",
+      "evidence": {}
+    },
+    {
+      "id": "python-3.12-runtime",
+      "required": true,
+      "passed": true,
+      "detail": "3.12.11",
+      "evidence": {}
+    },
+    {
+      "id": "core-python-dependencies",
+      "required": true,
+      "passed": true,
+      "detail": "all pinned core imports available",
+      "evidence": {
+        "versions": {
+          "pypdf": "6.7.2",
+          "pypdfium2": "4.30.0",
+          "pillow": "11.3.0",
+          "markdown-it-py": "4.0.0",
+          "jsonschema": "4.25.1",
+          "jinja2": "3.1.6"
+        }
+      }
+    },
+    {
+      "id": "unicode-and-long-path-roundtrip",
+      "required": true,
+      "passed": true,
+      "detail": "UTF-8 non-ASCII path and payload round-tripped exactly",
+      "evidence": {
+        "path_characters": 165,
+        "bytes": 64
+      }
+    },
+    {
+      "id": "utf8-subprocess-contract",
+      "required": true,
+      "passed": true,
+      "detail": "explicit UTF-8 subprocess output decoded exactly",
+      "evidence": {
+        "returncode": 0,
+        "stdout": "中文|café|مرحبا|αβγ"
+      }
+    },
+    {
+      "id": "pdf-read-render-roundtrip",
+      "required": true,
+      "passed": true,
+      "detail": "pypdf output reopened and rendered by PDFium",
+      "evidence": {
+        "pages": 1,
+        "rendered_pixels": [
+          300,
+          400
+        ],
+        "source_sha256": "34021cf5dd9fe1cf2ef2da413880d92e69b0791b2d24f39158497bbe3e744001"
+      }
+    },
+    {
+      "id": "offline-katex-strict-validation",
+      "required": true,
+      "passed": true,
+      "detail": "vendored KaTeX rendered a non-ASCII formula in strict mode",
+      "evidence": {
+        "node": "/usr/local/bin/node",
+        "katex_version": "0.18.1",
+        "validator_sha256": "cd7ca62effcf679b60f9a415bc3b2ae7129f0356e3061cab962a4cbab235eb80"
+      }
+    },
+    {
+      "id": "container-runtime",
+      "required": false,
+      "passed": false,
+      "detail": "not detected",
+      "evidence": {
+        "executable": null
+      }
+    },
+    {
+      "id": "native-nvidia-specialists",
+      "required": false,
+      "passed": false,
+      "detail": "not detected",
+      "evidence": {
+        "executable": null
+      }
+    }
+  ],
+  "specialist_policy": {
+    "core_result_must_exist_without_gpu_specialist": true,
+    "cuda_vllm_expected_platform": "Linux with NVIDIA GPU",
+    "macos_policy": "Run the deterministic core locally; use an explicitly configured local-network Linux specialist service only when needed. Core preflight does not prove specialist parity or semantic accuracy."
+  },
+  "claim_boundary": "This report proves only executable core prerequisites on the observed host. It does not prove 100-page performance, browser clipboard behavior, GPU specialist availability, semantic accuracy, or any unexecuted operating system."
+}

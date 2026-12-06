@@ -1,0 +1,37 @@
+{
+  "schema_version": "native-pdf-object-100p-dual-layer-report-v2",
+  "status": "FAILED_100P_GATES",
+  "summary": {
+    "pages": 100,
+    "represented_pages": 100,
+    "blocks": 100,
+    "copy_controls": 100,
+    "facsimile_pages": 100,
+    "adapter_seconds": 10.25,
+    "end_to_end_seconds": 17.020359,
+    "pages_per_second_end_to_end": 5.875316730980821,
+    "pages_requiring_ocr": 0,
+    "replacement_characters": 714,
+    "facsimile_hash_failures": []
+  },
+  "gates": {
+    "run_completed": true,
+    "validation_has_zero_failures": true,
+    "all_pages_have_editable_representation": true,
+    "every_block_has_copy_control": true,
+    "every_page_has_verified_facsimile": true,
+    "no_unicode_replacement_characters": false,
+    "under_1800_seconds_per_100_pages": true
+  },
+  "unmeasured": [
+    "semantic text accuracy",
+    "formula reconstruction accuracy",
+    "table topology accuracy",
+    "reading-order accuracy",
+    "cross-renderer pixel equivalence",
+    "browser clipboard round-trip",
+    "peak RAM and VRAM",
+    "Linux and macOS execution"
+  ],
+  "claim_boundary": "This run proves completion, page representation, segmented-copy controls, fixed-PDFium facsimile integrity, UTF-8 cleanliness and wall-clock budget on one 100-page development document. It does not prove semantic accuracy or universal 100% conversion."
+}

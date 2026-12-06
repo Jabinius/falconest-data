@@ -1,0 +1,8 @@
+{
+  "core": ".venv",
+  "docling-2.114.0": "pipeline/frameworks/docling/versions/2.114.0/.venv",
+  "docling-2.115.0": "pipeline/frameworks/docling/versions/2.115.0/.venv",
+  "mineru-3.4.4": "pipeline/frameworks/mineru/versions/3.4.4/runtime/.venv",
+  "olmocr-evaluator": "pipeline/frameworks/olmocr-bench-evaluator/.venv",
+  "opendataloader": "pipeline/frameworks/opendataloader-pdf/.venv"
+}

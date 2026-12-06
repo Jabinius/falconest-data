@@ -1,0 +1,76 @@
+{
+  "schema_version": "gold-free-ocr-text-fusion-evaluation-v1",
+  "status": "COMPLETED_DEVELOPMENT_NOT_HOLDOUT",
+  "created_at": "2026-08-04T00:52:53.758540+00:00",
+  "generation_gold_used": false,
+  "evaluation_gold_used": true,
+  "profiles": [
+    {
+      "name": "line-dedup-0.90",
+      "similarity_threshold": 0.9,
+      "spans": 1784,
+      "strict": 1482,
+      "fuzzy_90": 1558,
+      "strict_recall": 0.8307174887892377,
+      "fuzzy_90_recall": 0.8733183856502242,
+      "supplement_totals": {
+        "paddle_lines": 589,
+        "glm_lines": 797,
+        "appended_lines": 273,
+        "skipped_contained": 411,
+        "skipped_fuzzy": 113
+      }
+    },
+    {
+      "name": "line-dedup-0.95",
+      "similarity_threshold": 0.95,
+      "spans": 1784,
+      "strict": 1489,
+      "fuzzy_90": 1565,
+      "strict_recall": 0.8346412556053812,
+      "fuzzy_90_recall": 0.8772421524663677,
+      "supplement_totals": {
+        "paddle_lines": 589,
+        "glm_lines": 797,
+        "appended_lines": 318,
+        "skipped_contained": 411,
+        "skipped_fuzzy": 68
+      }
+    },
+    {
+      "name": "line-dedup-0.98",
+      "similarity_threshold": 0.98,
+      "spans": 1784,
+      "strict": 1494,
+      "fuzzy_90": 1567,
+      "strict_recall": 0.8374439461883408,
+      "fuzzy_90_recall": 0.8783632286995515,
+      "supplement_totals": {
+        "paddle_lines": 589,
+        "glm_lines": 797,
+        "appended_lines": 354,
+        "skipped_contained": 411,
+        "skipped_fuzzy": 32
+      }
+    },
+    {
+      "name": "line-dedup-1.00",
+      "similarity_threshold": 1.0,
+      "spans": 1784,
+      "strict": 1497,
+      "fuzzy_90": 1571,
+      "strict_recall": 0.8391255605381166,
+      "fuzzy_90_recall": 0.8806053811659192,
+      "supplement_totals": {
+        "paddle_lines": 589,
+        "glm_lines": 797,
+        "appended_lines": 386,
+        "skipped_contained": 411,
+        "skipped_fuzzy": 0
+      }
+    }
+  ],
+  "promoted": false,
+  "holdout": false,
+  "claim_boundary": "Development scores compare frozen candidate profiles. Choosing one is a development decision; the chosen policy must be frozen before holdout use."
+}

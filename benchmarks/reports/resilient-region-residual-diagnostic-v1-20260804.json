@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_REGION_ROUTING_NOT_PROMOTED",
+  "created_at": "2026-08-04T07:33:22.934862+00:00",
+  "source_case": "linear-algebra-strang-100p",
+  "gold_used": false,
+  "holdout": false,
+  "promoted": false,
+  "baseline": {
+    "version": "resilient-local-pdf-1.5",
+    "actual_pages": 100,
+    "elapsed_seconds": 381.14100000000326,
+    "old_whole_page_risk_pages": 100
+  },
+  "region_risk_v1": {
+    "full_page_ocr_pages": 0,
+    "page_audit_pages": 0,
+    "region_jobs": 1056,
+    "deferred_region_jobs": 398,
+    "region_roles": {
+      "formula-candidate": 995,
+      "left-column-candidate": 1,
+      "right-column-candidate": 1,
+      "table-line-envelope": 1,
+      "tiny-text-candidate": 58
+    },
+    "equivalent_full_page_area": 1.6874665154473547,
+    "equivalent_full_page_area_ratio": 0.016874665154473546,
+    "gold_used": false,
+    "multi_column_pages": 1,
+    "previous_multi_column_pages": 100,
+    "policy_version": "pdf-region-execution-v1"
+  },
+  "post_normalization_residuals": {
+    "candidate_jobs": 20,
+    "selected_jobs": 20,
+    "deferred_jobs": 0,
+    "unresolved_jobs": 0,
+    "roles": {
+      "residual-formula": 2,
+      "residual-image-semantics": 18
+    },
+    "equivalent_full_page_area": 1.641755046266565,
+    "jobs_with_text_exclusions": 2,
+    "excluded_text_blocks": 2,
+    "gold_used": false,
+    "automatic_replacement_allowed": false,
+    "rendered_regions": 20,
+    "dpi": 300,
+    "coordinate_and_hash_manifest": true,
+    "representative_visual_crop_checks": 3,
+    "representative_visual_crop_failures": 0
+  },
+  "florence2_image_candidates": {
+    "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+    "inputs": 18,
+    "outputs": 18,
+    "tasks": 36,
+    "nonempty_outputs": 36,
+    "replacement_characters": 0,
+    "model_load_seconds": 39.181256,
+    "experiment_seconds": 196.633372,
+    "total_specialist_seconds": 235.814628,
+    "observed_material_errors": [
+      "page 33 parallelogram described as triangle",
+      "page 27 matrix/diagonal-rule semantics omitted or distorted"
+    ],
+    "automatic_replacement_performed": false
+  },
+  "paddle16_element_candidates": {
+    "inputs": 20,
+    "tasks": 38,
+    "completed": 38,
+    "elapsed_seconds": 35.61401061400102,
+    "image_ocr_items": 18,
+    "image_ocr_near_consensus": 5,
+    "formula_items": 2,
+    "formula_structure_gate_passed": 0,
+    "chart_sample_material_errors": 3,
+    "automatic_replacement_performed": false
+  },
+  "source_grounded_visible_text": {
+    "image_ocr_candidates": 18,
+    "source_grounded_accepted": 0,
+    "overlapping_text_duplicates": 1,
+    "retained_unselected": 18,
+    "gold_used": false,
+    "status": "ALL_CANDIDATES_ABSTAINED",
+    "policy": "source+two-model-agreement+overlapping-text-dedup-v2",
+    "discarded_candidate_run": "benchmarks/runs/resilient-v1.6-region-residual-candidate-20260804/linear-algebra-strang-100p",
+    "automatic_replacement_performed": false
+  },
+  "input_decontamination": {
+    "changed_jobs": 2,
+    "before_text_leaks": 2,
+    "after_text_leaks": 0,
+    "eliminated_text_leaks": 2,
+    "chart_candidates": 2,
+    "chart_fields_selected": 0,
+    "changed_jobs_elapsed_seconds": 12.053110056003788,
+    "gold_used": false,
+    "holdout": false,
+    "promoted": false,
+    "status": "DIAGNOSTIC_INPUT_DECONTAMINATION_NOT_SEMANTIC_ACCEPTANCE",
+    "automatic_replacement_performed": false
+  },
+  "time_budget": {
+    "hard_seconds_100p": 1800.0,
+    "baseline_plus_florence_and_crop_seconds": 655.5696386140042,
+    "within_budget": true,
+    "measured_baseline_100p": true,
+    "specialist_measured_on_all_18_image_residuals": true,
+    "interpretation": "This combines the measured 100-page baseline, measured model load and all 18 image residual inference tasks, all 20 Paddle element tasks, plus a conservative 3-second crop allowance."
+  },
+  "next_model_candidate": {
+    "repository": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": "89644892e4d85e24eaac8bacfd4f463576704203",
+    "expected_weights_bytes": 4255140312,
+    "expected_weights_sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0",
+    "weights_present": false,
+    "status": "METADATA_ONLY_NETWORK_TIMEOUT",
+    "failure": "huggingface.co:443 connection timeout"
+  },
+  "acceptance": {
+    "whole_page_ocr_reduction_proven": true,
+    "crop_traceability_proven": true,
+    "runtime_budget_proven_for_this_case": true,
+    "image_semantic_accuracy_proven": false,
+    "formula_semantic_accuracy_proven": false,
+    "new_holdout_passed": false
+  },
+  "artifacts": {
+    "region_plan": "benchmarks/diagnostics/linear-algebra-strang-100p-region-plan-v1-20260804/region-execution-plan.json",
+    "residual_plan": "benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v2-20260804/residual-region-plan.json",
+    "crop_manifest": "benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v2-20260804/residual-region-crops.json",
+    "florence": "benchmarks/reports/linear-algebra-strang-100p-residual-florence2-candidates-20260804.json",
+    "element_comparison": "benchmarks/reports/linear-algebra-strang-100p-residual-element-comparison-v1-20260804.json",
+    "source_grounded_visible_text": "benchmarks/reports/linear-algebra-strang-100p-source-grounded-image-text-v3-20260804.json",
+    "input_decontamination": "benchmarks/reports/linear-algebra-strang-100p-residual-decontamination-v1-20260804.json"
+  },
+  "claim_boundary": "The 100-page region plan and residual runtime are real, Gold-free measurements. Florence captions contain material errors and are not selected. The sole initially source-grounded image OCR candidate duplicated an overlapping paragraph and was rejected, leaving 0/18 selected visible-text fields. Masked specialist crops removed both observed duplicated-text leaks in a same-model rerun, but chart candidates remain unselected. No unseen holdout was used, so this diagnostic cannot promote a framework or support 100% claims."
+}

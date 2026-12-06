@@ -1,0 +1,36 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.3.0",
+    "status":  "experimental-scan-aware",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "internal-docker-only"
+                },
+    "hardware":  {
+                     "gpu":  "optional for safe fallback; NVIDIA GPU required for scan-aware PaddleOCR-VL"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback",
+                  "semantic-first-formula-specialist",
+                  "semantic-first-scan-document-fallback"
+              ],
+    "default_mode":  "semantic-first-scan-document-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "native-text-coverage-supplements",
+                    "formula-specialist-supplements",
+                    "scan-profile"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Scan-aware mode uses a Gold-free native-text profile and routes mostly scanned documents to whole-document PaddleOCR-VL. Mixed native/scan documents remain explicitly unresolved pending page-level fusion."
+}

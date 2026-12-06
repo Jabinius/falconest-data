@@ -1,0 +1,53 @@
+{
+    "framework":  "mineru",
+    "version":  "3.4.4",
+    "status":  "stable",
+    "runtime":  {
+                    "kind":  "windows-venv",
+                    "path":  "pipeline/frameworks/mineru/versions/3.4.4/runtime/.venv",
+                    "python":  "3.12.13",
+                    "cuda":  "12.8",
+                    "torch":  "2.8.0+cu128",
+                    "observed_driver":  "591.86"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA",
+                     "validated_gpu":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validated_vram_mib":  16376
+                 },
+    "models":  [
+                   {
+                       "name":  "OpenDataLab/MinerU2.5-Pro-2605-1.2B",
+                       "revision":  "master",
+                       "path":  "pipeline/frameworks/mineru/versions/3.4.4/runtime/models/modelscope/models/OpenDataLab--MinerU2.5-Pro-2605-1.2B/snapshots/master"
+                   },
+                   {
+                       "name":  "OpenDataLab/PDF-Extract-Kit-1.0",
+                       "revision":  "master",
+                       "path":  "pipeline/frameworks/mineru/versions/3.4.4/runtime/models/modelscope/models/OpenDataLab--PDF-Extract-Kit-1.0/snapshots/master"
+                   }
+               ],
+    "model_integrity":  {
+                            "path":  "pipeline/frameworks/mineru/versions/3.4.4/model-integrity.json",
+                            "sha256":  "78df2fd1ff78c41653d4c8d7cc0031d554b9c0cb97c8d9a176db112afb6d4700"
+                        },
+    "modes":  [
+                  "hybrid-high",
+                  "vlm-engine",
+                  "pipeline-ocr"
+              ],
+    "default_mode":  "hybrid-high",
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw"
+                ],
+    "offline":  true
+}

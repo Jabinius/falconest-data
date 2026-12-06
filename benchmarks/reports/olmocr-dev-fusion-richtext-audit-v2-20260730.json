@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED_WITH_KNOWN_LIMITS",
+  "experiment": "benchmarks/runs/olmocr-dev-20260730/formula-syntax-repair-v2",
+  "official_fact_report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.1-conservative-katex-syntax-repair-v2-20260730.json",
+  "richtext_manifest": "benchmarks/runs/olmocr-dev-20260730/formula-syntax-repair-v2/richtext/manifest.json",
+  "policy": {
+    "gold_used_for_conversion_fusion_or_repair_decisions": false,
+    "frozen_holdout_used": false,
+    "primary_markdown_preserved_except_gated_syntax_repairs": true,
+    "recognized_alphanumeric_or_latex_command_tokens_replaced": false,
+    "source_latex_and_repairs_are_auditable": true
+  },
+  "official_fact_metrics": {
+    "expected_pages": 14,
+    "present_pages": 14,
+    "passed": 173,
+    "failed": 18,
+    "total": 191,
+    "score": 0.9057591623036649,
+    "math_passed": 54,
+    "math_total": 61,
+    "invalid_utf8_page_count": 0,
+    "evaluation_error_count": 0,
+    "gained_vs_unrepaired": 4,
+    "lost_vs_unrepaired": 0
+  },
+  "formula_repair": {
+    "katex_version": "0.18.1",
+    "repaired_display_fragments": 2,
+    "rule": "Only illegal alignment markers outside alignment environments are removed or converted to spacing when the original fails strict pinned KaTeX and the repaired fragment succeeds.",
+    "auxiliary_model_required": false,
+    "postprocess_elapsed_seconds": 0.229628
+  },
+  "offline_browser_audit": {
+    "documents": 14,
+    "blocks": 383,
+    "copy_controls": 383,
+    "copy_mismatch_documents": [],
+    "formulas": 47,
+    "rendered_formulas": 47,
+    "katex_errors": 0,
+    "embedded_region_images": 12,
+    "unloaded_images": 0,
+    "image_placeholders": 0,
+    "remote_references": 0,
+    "review_blocks": 129,
+    "recognition_evidence_sections": 13
+  },
+  "image_audit": {
+    "method": "source-hash-verified PDF page-region crop at 144 DPI",
+    "image_blocks_after_spatial_deduplication": 12,
+    "images_with_nonempty_alt": 6,
+    "images_with_empty_alt": 6,
+    "alts_filled_from_spatially_aligned_auxiliary_candidates": 2,
+    "empty_alts_are_not_fabricated": true
+  },
+  "known_limits": [
+    "Eighteen official development facts still fail; thirteen facts fail across every tested base profile.",
+    "Page-region crops preserve the visible PDF region but do not prove binary identity with an embedded source image.",
+    "Six image regions still lack a trustworthy natural-language alt description.",
+    "The olmOCR fact benchmark does not score image pixels, crop IoU, typography, or full-page visual equivalence.",
+    "129 blocks remain explicitly marked for review because candidates conflict or evidence is incomplete.",
+    "No universal or frozen-holdout 100% accuracy claim is made."
+  ]
+}

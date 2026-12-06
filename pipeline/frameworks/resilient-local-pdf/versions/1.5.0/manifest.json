@@ -1,0 +1,38 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.5.0",
+    "status":  "experimental-risk-page-fusion",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "internal-docker-only"
+                },
+    "hardware":  {
+                     "gpu":  "optional for low-risk native documents; NVIDIA GPU required when risk pages invoke PaddleOCR-VL"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback",
+                  "semantic-first-formula-specialist",
+                  "semantic-first-scan-document-fallback",
+                  "semantic-first-page-fusion",
+                  "semantic-first-risk-page-fusion"
+              ],
+    "default_mode":  "semantic-first-risk-page-fusion",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "native-text-coverage-supplements",
+                    "region-risk-profile",
+                    "page-fusion-provenance"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Runs PaddleOCR-VL only for pages with Gold-free source risks: missing/disagreeing text layers, tiny fonts, table lines, multi-column ordering or formula structure. Low-risk pages retain OpenDataLoader. This is page substitution, not yet region crop fusion."
+}

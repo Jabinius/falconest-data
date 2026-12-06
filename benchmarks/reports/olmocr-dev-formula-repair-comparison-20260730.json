@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "status": "DEVELOPMENT_IMPROVEMENT_NOT_HOLDOUT_VALIDATED",
+  "gold_used_for_conversion_decisions": false,
+  "baseline": {
+    "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.0-infinity-primary-mineru-audit-lossless-v5-20260730.json",
+    "passed": 169,
+    "total": 191,
+    "score": 0.8848167539267016,
+    "math_passed": 50,
+    "math_total": 61
+  },
+  "rejected_candidate_replacement_rule": {
+    "rule": "select auxiliary when primary strict KaTeX fails and auxiliary succeeds",
+    "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.1-katex-formula-arbitration-v2-20260730.json",
+    "passed": 168,
+    "total": 191,
+    "score": 0.8795811518324608,
+    "delta_passed": -1,
+    "finding": "Renderability did not imply recognition accuracy; the selected auxiliary formula changed C to O."
+  },
+  "accepted_development_rule": {
+    "rule": "remove or convert only illegal alignment markers outside alignment environments, gated by strict pinned KaTeX invalid-to-valid and without replacing recognized alphanumeric or LaTeX command tokens",
+    "experiment": "benchmarks/runs/olmocr-dev-20260730/formula-syntax-repair-v2/experiment.json",
+    "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.1-conservative-katex-syntax-repair-v2-20260730.json",
+    "repaired_formula_fragment_count": 2,
+    "passed": 173,
+    "total": 191,
+    "score": 0.9057591623036649,
+    "math_passed": 54,
+    "math_total": 61,
+    "delta_passed": 4,
+    "gained_count": 4,
+    "lost_count": 0,
+    "missing_page_count": 0,
+    "invalid_utf8_page_count": 0,
+    "evaluation_error_count": 0,
+    "gained_test_ids": [
+      "3_pg39_equation_20",
+      "3_pg39_equation_21",
+      "3_pg39_equation_23",
+      "3_pg39_equation_24"
+    ],
+    "lost_test_ids": []
+  },
+  "holdout": {
+    "used": false,
+    "reason": "The broader conversion and visual-validation policy is not frozen."
+  }
+}

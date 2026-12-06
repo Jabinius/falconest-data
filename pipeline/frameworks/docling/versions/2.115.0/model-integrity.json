@@ -1,0 +1,386 @@
+﻿{
+    "schema_version":  "1.0",
+    "generated_at":  "2026-07-29T04:28:19.9948304Z",
+    "framework":  "docling",
+    "version":  "2.115.0",
+    "models":  [
+                   {
+                       "name":  "docling-core-models",
+                       "revision":  "layout-heron@8f39ad3; docling-models@fc0f2d4; CodeFormulaV2@ecedbe1; RapidOCR bundled",
+                       "storage":  "local",
+                       "path":  "models/docling/2.115.0",
+                       "files":  [
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/.gitignore",
+                                         "bytes":  1,
+                                         "sha256":  "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/CACHEDIR.TAG",
+                                         "bytes":  195,
+                                         "sha256":  "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/.gitattributes.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "d652f57d72c5747aef2d910f5b2e93bafec52d3d4cc08314f072f17903648dcc"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/added_tokens.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "376831547dc61a18e942424b225d755892316ef0c084eb6d293e0e6415733671"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/chat_template.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "9d84e6b206a7f76e7a5e75d4f54ffd34703bfe432208bed0b8ee6481c7a2358f"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/config.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "aceca55f1d21716d2d79372e4746582e1795f1ab166c41e04d548445367594d6"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/generation_config.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "dbee25f22bd02f975a0e3476d6023354e44d016399a012e81a1364daab8aadcf"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/model.safetensors.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "e7e5dec1ad2fcba682003b979604cff76cbf7ee8920c8fbd7a1abde16e331d06"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/preprocessor_config.json.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "4c079882ac02a7eb92e4c9d2ea1da4f8a06aee52a24ef67d426bf65ad268d7a2"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/processor_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "b8d8edc0444601dab4f4d6e952b97205d1a4ab411565a3a7c890441cfbb75592"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/README.md.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "cc19de80a1f1cc405aaf23119ca4e31235fe1561c19f15baec758a9a5bb3ff42"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/special_tokens_map.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "dd9ebc0ba96e614320a9e50c73c8059ebc25033f911ea23fba7d3c71a65af485"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/tokenizer.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "619a6145446b301e9b9020b77fba319b11a5e7257e31f577b923bbb63436d98c"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/tokenizer_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "3a2d9c3fefafe761e88c7a8a4331668fd40625dd68f95edc4e302caee8537e14"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/download/vocab.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "786839618b2230a38deafec150c4347d1f326162de3b363352be9697cb40a6f7"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.cache/huggingface/trees/ecedbe111d15c2dc60bfd4a823cbe80127b58af4.json",
+                                         "bytes":  1650,
+                                         "sha256":  "9621374712e49a23f3741a902ce4318f3ee5670d8240dcd3072b59980185b061"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/.gitattributes",
+                                         "bytes":  1519,
+                                         "sha256":  "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/added_tokens.json",
+                                         "bytes":  975,
+                                         "sha256":  "002686b2efb9535c359458cd1121de8e1b58e67426a46e2bd4425843766a3a5e"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/chat_template.json",
+                                         "bytes":  422,
+                                         "sha256":  "c9d21553af689882ac89ad8e8412164662d1605f6595119664e85626df7be421"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/config.json",
+                                         "bytes":  2638,
+                                         "sha256":  "98f55cfe07dd168f9fab1f1eec35f754b23631ea1a9a7c9759b1b7cb41ab76b1"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/generation_config.json",
+                                         "bytes":  169,
+                                         "sha256":  "b17f1890b2b2baf172761c9c4d6eb956482ffa05964f357e67544ec998c9851f"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/model.safetensors",
+                                         "bytes":  630993616,
+                                         "sha256":  "4b04e77af34c4e682a7ab1617628340d658f3c3dcd12456dd2a7fff805cf79d2"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/preprocessor_config.json",
+                                         "bytes":  486,
+                                         "sha256":  "6cb6e36d6fcb88ca1502c4a26750715dc3e7dedddc9a8f17b27d8d167d1457e7"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/processor_config.json",
+                                         "bytes":  68,
+                                         "sha256":  "e7bff42da73ae9eec9042ef20e066e11f1ee20f025358ff79131e3c0fb549b46"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/README.md",
+                                         "bytes":  1511,
+                                         "sha256":  "684604c08aa8cc32b3d65049bc9794b57f3fc510953148ad3ba61d35f60bef9a"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/special_tokens_map.json",
+                                         "bytes":  1071,
+                                         "sha256":  "1b17e900a73384d256db6f1a7591fd0d95c09e6aede680022b047386b97afcba"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/tokenizer.json",
+                                         "bytes":  7160031,
+                                         "sha256":  "5ec5d3780a2e01b140cf34f023eb600263855a99aacdc3eb0f2600d7b1b4ac96"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/tokenizer_config.json",
+                                         "bytes":  24952,
+                                         "sha256":  "37a0e94be9c9ab5197b2188e61cf764bbc015f45261013881fe37bd2fe8599e6"
+                                     },
+                                     {
+                                         "path":  "docling-project--CodeFormulaV2/vocab.json",
+                                         "bytes":  1612747,
+                                         "sha256":  "8922f7e91084b9862d270c16ce1027071214aa252a1567a4b410f952101005fc"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/.gitignore",
+                                         "bytes":  1,
+                                         "sha256":  "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/CACHEDIR.TAG",
+                                         "bytes":  195,
+                                         "sha256":  "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/.gitattributes.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "6679e5c6b0df49c560694643784a2f8b4abed84fa08f2ef9af326de5df752b4c"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "7d2a36de80cdf5964fbd60d66b38d398bb8ecf18f7bbcd43ffe37c899d24ef15"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/docling_heron_400.png.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "006de1700f619cd6e2eaa1f1db2d0237d695ec94367abf00137d2820b27bb670"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/model.safetensors.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "d84709f9be53fcc672a762eada2844ebd4b8188f79fc106b57e8c93e9f5d0a82"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/preprocessor_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "f706a976098f4d82756431aefa3c8d873afc927ade38be9b2adaa656c2405032"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/download/README.md.metadata",
+                                         "bytes":  103,
+                                         "sha256":  "3b79fc5c958e4e99f3ed26e312323624b9be715e7ab7036090a0774e0b7deb27"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.cache/huggingface/trees/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8.json",
+                                         "bytes":  887,
+                                         "sha256":  "4432c535d8998a7af9a7c09dc926791fc507d46d811229205186d9b060615dde"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/.gitattributes",
+                                         "bytes":  1519,
+                                         "sha256":  "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/config.json",
+                                         "bytes":  3268,
+                                         "sha256":  "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/docling_heron_400.png",
+                                         "bytes":  96925,
+                                         "sha256":  "e7f78610372b32a7938e480d2c7fa1c3037ee170bd82282a5bd026232f6e6f9e"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/model.safetensors",
+                                         "bytes":  171658996,
+                                         "sha256":  "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/preprocessor_config.json",
+                                         "bytes":  444,
+                                         "sha256":  "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-layout-heron/README.md",
+                                         "bytes":  3219,
+                                         "sha256":  "175700839bc7808eac6af1d0c23e4f483606ab2276fe01122f4093e61a1a65b6"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/.gitignore",
+                                         "bytes":  1,
+                                         "sha256":  "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/CACHEDIR.TAG",
+                                         "bytes":  195,
+                                         "sha256":  "e8893e2dcb3f4545ef67a0a5b7b769113d38eef1aa61c7c7ba14659b02af955f"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/.gitattributes.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "46ab43ac6b5d70511ef94a0892136edacb46c6eb10f755cf65ce81832bd60574"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/.gitignore.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "55c286dc4a7f5284317aec6ca2664c519f31058b314bae02982eae8be910e804"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "4758a5ac17d806a7b95b5e18c4144948d31ac0325e258085148dd42a9f78bd01"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "7c7d52c54929076b3209fbdc7a5ba6892208aceddb0482618ed1a1fb4db8f1d1"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/accurate/tm_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "7036e1c398a5aba0e32a17362e9bc4c5f9d5c0c9539c681e34a0c9167d007f4d"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/fast/tableformer_fast.safetensors.metadata",
+                                         "bytes":  128,
+                                         "sha256":  "571c948ad2fbafaab7ba62d2172316677e61b4459c89a2f485b017e56eea0af3"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/model_artifacts/tableformer/fast/tm_config.json.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "f2d49b9c4bb3eb502d4da250fb87cd2b4f6c9e8db633889308cd33711178073d"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/download/README.md.metadata",
+                                         "bytes":  104,
+                                         "sha256":  "abc8771159a138cd84b35ee13ab45898409a768c8edb45973c498c0ab7f3bc69"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.cache/huggingface/trees/fc0f2d45e2218ea24bce5045f58a389aed16dc23.json",
+                                         "bytes":  1445,
+                                         "sha256":  "32e1c3c0c6a2c41b0ac1b380398f389715555fce0f245453756480046750a078"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.gitattributes",
+                                         "bytes":  1905,
+                                         "sha256":  "360aba3ff7ce75396f13f0a77925fe9e79997e8d4bac064595ebb00c82700386"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/.gitignore",
+                                         "bytes":  5180,
+                                         "sha256":  "b44b404189eaff3631c470946e7350c2e88cead304d332a8ad50325e6f56e95d"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/config.json",
+                                         "bytes":  41,
+                                         "sha256":  "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+                                         "bytes":  212758388,
+                                         "sha256":  "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json",
+                                         "bytes":  7060,
+                                         "sha256":  "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/model_artifacts/tableformer/fast/tableformer_fast.safetensors",
+                                         "bytes":  145453276,
+                                         "sha256":  "3119563aab5a7c96fda4d621119b63fd8806272b86c30936d15507616422f718"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/model_artifacts/tableformer/fast/tm_config.json",
+                                         "bytes":  7060,
+                                         "sha256":  "dca6762508dddfae6d57d6cb4ef822c6000119dff0f3b6489db7413118c2622a"
+                                     },
+                                     {
+                                         "path":  "docling-project--docling-models/README.md",
+                                         "bytes":  3413,
+                                         "sha256":  "d17f233378eff1240b623b36da76ee8b40afcca05d505949713bf03f7e00822a"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/onnx/PP-OCRv4/cls/ch_ppocr_mobile_v2.0_cls_mobile.onnx",
+                                         "bytes":  585532,
+                                         "sha256":  "e47acedf663230f8863ff1ab0e64dd2d82b838fceb5957146dab185a89d6215c"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/onnx/PP-OCRv6/det/PP-OCRv6_det_small.onnx",
+                                         "bytes":  9929594,
+                                         "sha256":  "090f04abcd9d9a7498bc4ebf677e4cb9bdce1fe4197ddb7e529f1ef44e1ff94f"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
+                                         "bytes":  21234383,
+                                         "sha256":  "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/paddle/PP-OCRv4/rec/ch_PP-OCRv4_rec_mobile/ppocr_keys_v1.txt",
+                                         "bytes":  26249,
+                                         "sha256":  "28b2362ad4ab2dc38769aa72feb535e3a9ddb3fd2a7585a05920e6393b1dc7f7"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/paddle/PP-OCRv4/rec/en_PP-OCRv4_rec_mobile/en_dict.txt",
+                                         "bytes":  190,
+                                         "sha256":  "5662df9d2d03f0e8ca0d3b0649d6acbab904b6a14b3d3521463c71c37c668ce3"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/resources/fonts/FZYTK.TTF",
+                                         "bytes":  3241748,
+                                         "sha256":  "4065a23df6823c8e2b69a0e76d02f02a6470b8774a5e91086609701ad95cc33f"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/torch/PP-OCRv4/cls/ch_ptocr_mobile_v2.0_cls_mobile.pth",
+                                         "bytes":  588638,
+                                         "sha256":  "bfe13860824b3365c0c7f7ccfcddc8ff11645c60051739ff18bc9913f60c98e1"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/torch/PP-OCRv4/det/ch_PP-OCRv4_det_mobile.pth",
+                                         "bytes":  14506268,
+                                         "sha256":  "89622c3f3e76b3ac7d10d9434c1f117a7471dba44723885cc04b49932a740d5b"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/torch/PP-OCRv4/det/en_PP-OCRv3_det_mobile.pth",
+                                         "bytes":  2540826,
+                                         "sha256":  "62aba369c8245f131bb08348a7d9c3135234d5c139ec92b34c8ac7b9ba7c2846"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/torch/PP-OCRv4/rec/ch_PP-OCRv4_rec_mobile.pth",
+                                         "bytes":  26919769,
+                                         "sha256":  "cb4265bb4300a2487e93e82ccfa1924bf9cd1194c1a202ab17a96b4911c27e0b"
+                                     },
+                                     {
+                                         "path":  "RapidOcr/torch/PP-OCRv4/rec/en_PP-OCRv4_rec_mobile.pth",
+                                         "bytes":  23761948,
+                                         "sha256":  "f9723c94847de59df9b059faaed041fbb35f014ea973da40290b1e97004e1d4e"
+                                     }
+                                 ]
+                   }
+               ]
+}

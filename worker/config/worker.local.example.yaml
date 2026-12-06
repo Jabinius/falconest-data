@@ -1,0 +1,65 @@
+# Falconest Compute Worker 2.0 local configuration template.
+#
+# Copy to worker/config/worker.local.yaml and fill the local copy only.
+# Never put real MySQL or OSS credentials in this example file.
+
+schema_version: "2.0"
+
+worker:
+  # Stable identity for one physical compute node.
+  id: "example-gpu-worker-01"
+
+  # This Worker only claims jobs that explicitly request this output contract.
+  output_protocol_version: "3.0.1"
+
+  # Remove a profile if this node must not accept that execution mode.
+  enabled_profiles:
+    - "mineru-3.4.4-hybrid-high"
+    - "mineru-3.4.4-vlm-engine"
+    - "mineru-3.4.4-pipeline-ocr"
+    - "docling-2.114.0-standard-accurate"
+    - "docling-2.114.0-standard-fast"
+    - "docling-2.114.0-standard-accurate-cpu"
+    - "docling-2.114.0-standard-fast-cpu"
+    - "docling-2.114.0-standard-accurate-cuda"
+    - "docling-2.114.0-standard-fast-cuda"
+    - "paddleocr-vl-3.4.0-paddle-vl"
+
+  poll_interval_seconds: 60
+  poll_jitter_seconds: 10
+  heartbeat_seconds: 300
+  lease_renew_seconds: 120
+  lease_ttl_seconds: 600
+  progress_min_interval_seconds: 60
+  retry_delays_seconds: [60, 300, 900]
+  local_work_root: "worker/data"
+
+mysql:
+  host: "rm-example.mysql.rds.aliyuncs.com"
+  port: 3306
+  database: "falconest_documents"
+  user: "falconest_worker"
+  password: "CHANGE_ME"
+
+  # Use "required" for CA and hostname-verified TLS.
+  # Use "disabled" only when the selected RDS endpoint is not SSL-protected.
+  ssl_mode: "required"
+
+  # Required only when ssl_mode is "required".
+  ssl_ca: "D:/secure/ApsaraDB-CA-Chain.pem"
+
+  connect_timeout_seconds: 10
+  read_timeout_seconds: 30
+  write_timeout_seconds: 30
+
+oss:
+  endpoint: "https://oss-cn-hongkong.aliyuncs.com"
+  bucket: "CHANGE_ME"
+  access_key_id: "CHANGE_ME"
+  access_key_secret: "CHANGE_ME"
+
+  # Leave empty for long-lived RAM credentials; fill only when using STS.
+  security_token: ""
+
+  result_prefix: "documents"
+  multipart_threshold_mb: 64

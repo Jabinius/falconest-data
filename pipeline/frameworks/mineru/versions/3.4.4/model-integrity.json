@@ -1,0 +1,294 @@
+﻿{
+    "schema_version":  "1.0",
+    "generated_at":  "2026-07-24T12:12:07.9940677Z",
+    "framework":  "mineru",
+    "version":  "3.4.4",
+    "models":  [
+                   {
+                       "name":  "OpenDataLab/MinerU2.5-Pro-2605-1.2B",
+                       "revision":  "master",
+                       "storage":  "local",
+                       "path":  "frameworks/mineru/versions/3.4.4/runtime/models/modelscope/models/OpenDataLab--MinerU2.5-Pro-2605-1.2B/snapshots/master",
+                       "files":  [
+                                     {
+                                         "path":  ".gitattributes",
+                                         "bytes":  2227,
+                                         "sha256":  "5048ba1655963ff2336bc8882631492a5a25a195615746aa8bbdaaba665e0d7c"
+                                     },
+                                     {
+                                         "path":  "added_tokens.json",
+                                         "bytes":  800,
+                                         "sha256":  "14155f41a9e51bee8ee7e5ff1b458418928d9ea86822ea5e98ae7bbdf1912ec8"
+                                     },
+                                     {
+                                         "path":  "chat_template.jinja",
+                                         "bytes":  1017,
+                                         "sha256":  "a0bc6f6fc7a29a80017a433e8f03a1cc1236e838a944a2d034295a60c4f2fddb"
+                                     },
+                                     {
+                                         "path":  "config.json",
+                                         "bytes":  2840,
+                                         "sha256":  "22097df08750242647a513043636a8dff16820a09757e9271e220bdea378df28"
+                                     },
+                                     {
+                                         "path":  "configuration.json",
+                                         "bytes":  55,
+                                         "sha256":  "26726b583ef39126b03b84fffd5011c2544c50d236a16472f6575373b17f3986"
+                                     },
+                                     {
+                                         "path":  "generation_config.json",
+                                         "bytes":  215,
+                                         "sha256":  "405a603af8aed51b82ef71a5e16e7c053d11576fdc2db3c168d32bac2fd75f0d"
+                                     },
+                                     {
+                                         "path":  "merges.txt",
+                                         "bytes":  1671853,
+                                         "sha256":  "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+                                     },
+                                     {
+                                         "path":  "model.safetensors",
+                                         "bytes":  2312126640,
+                                         "sha256":  "abf8681ca63b8dec7b67de257af47b821f179442f72998d0696ae2ed9232a5f0"
+                                     },
+                                     {
+                                         "path":  "preprocessor_config.json",
+                                         "bytes":  316,
+                                         "sha256":  "7070ae84a684ce2eb8d239c2cb38ff848085075784b213ea28a5ef5b3cdb445f"
+                                     },
+                                     {
+                                         "path":  "README.md",
+                                         "bytes":  15321,
+                                         "sha256":  "e9b5580537d3f975a5145c17a31478e5f6d3014b61b12a538ae12797b84b7b62"
+                                     },
+                                     {
+                                         "path":  "special_tokens_map.json",
+                                         "bytes":  919,
+                                         "sha256":  "badbadb9452d98337219d280879a65eafe224d661a0216114c7cbd3e40ff4984"
+                                     },
+                                     {
+                                         "path":  "tokenizer.json",
+                                         "bytes":  11423550,
+                                         "sha256":  "dceac5fc54a795ee7570d17902b47bd05412dc2afa62bdf325c3f97fcb5b87fe"
+                                     },
+                                     {
+                                         "path":  "tokenizer_config.json",
+                                         "bytes":  6596,
+                                         "sha256":  "d762430b9c668b5c3ad95e26626e3982d5b2a59c18ff214d621d1de4318ff376"
+                                     },
+                                     {
+                                         "path":  "vocab.json",
+                                         "bytes":  2776833,
+                                         "sha256":  "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+                                     }
+                                 ]
+                   },
+                   {
+                       "name":  "OpenDataLab/PDF-Extract-Kit-1.0",
+                       "revision":  "master",
+                       "storage":  "local",
+                       "path":  "frameworks/mineru/versions/3.4.4/runtime/models/modelscope/models/OpenDataLab--PDF-Extract-Kit-1.0/snapshots/master",
+                       "files":  [
+                                     {
+                                         "path":  "models/Layout/PP-DocLayoutV2/config.json",
+                                         "bytes":  3787,
+                                         "sha256":  "18a696b54c64c4fa582afcd3a41407c4b65a99dc7ab187ad2fed8af8e4128ad8"
+                                     },
+                                     {
+                                         "path":  "models/Layout/PP-DocLayoutV2/model.safetensors",
+                                         "bytes":  214798436,
+                                         "sha256":  "e60f3725aeedc88fd319416ef166bda79171a41516a301c27cab9132dc2739d2"
+                                     },
+                                     {
+                                         "path":  "models/Layout/PP-DocLayoutV2/preprocessor_config.json",
+                                         "bytes":  575,
+                                         "sha256":  "56281a70c931a291dcaf653605fb4df713fd823f65e939aecd6005c26346a103"
+                                     },
+                                     {
+                                         "path":  "models/MFR/pp_formulanet_plus_m/PP-FormulaNet_plus-M.pth",
+                                         "bytes":  617338934,
+                                         "sha256":  "034efee70ef56d8ab7cf3b9b945865cdaf22461ad03b0f6e68bf9234f167f035"
+                                     },
+                                     {
+                                         "path":  "models/MFR/pp_formulanet_plus_m/PP-FormulaNet_plus-M_inference.yml",
+                                         "bytes":  2244564,
+                                         "sha256":  "87b5f3d7f2b2fe553627d77b37f496608ca150ebd0ef62d362591edca47b5538"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/config.json",
+                                         "bytes":  5094,
+                                         "sha256":  "64c02e9897410658f7668c6a334a8b306276e4697656cbe06f86d8c4f01fc040"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/generation_config.json",
+                                         "bytes":  191,
+                                         "sha256":  "d56ca9d5c5efa4283a2565ae42771bafd02910b56ef9c53e9b441c9c4c896d09"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/model.safetensors",
+                                         "bytes":  810036696,
+                                         "sha256":  "9244e2565585c0f89bc3a6eeeea080ef3c588375fc0d536074fe88e80b917cda"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/README.md",
+                                         "bytes":  1657,
+                                         "sha256":  "96574f3857e919353024edc423b9165dbf46e902cfe97b5b7ec552283bd744f6"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/special_tokens_map.json",
+                                         "bytes":  552,
+                                         "sha256":  "358c249e2fb29060c6b73157d428853b0c48710deffc8ee670ab1013880946c9"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/tokenizer.json",
+                                         "bytes":  3581950,
+                                         "sha256":  "f8e29e3c3a8017f067b62a3d2d9211bb4cebc08a25afe58d3a6069981e3684d6"
+                                     },
+                                     {
+                                         "path":  "models/MFR/unimernet_hf_small_2503/tokenizer_config.json",
+                                         "bytes":  4522,
+                                         "sha256":  "28b99e33895e06389c26c139b1333b82b7f5d8ed5f4fd14998acfd7c20989338"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/arabic_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  24079925,
+                                         "sha256":  "2ae0a5e1e8151105eb864c4784a8a435821dd1aeddcd4c3018041b0aa897add0"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv4_rec_infer.pth",
+                                         "bytes":  26919769,
+                                         "sha256":  "cb4265bb4300a2487e93e82ccfa1924bf9cd1194c1a202ab17a96b4911c27e0b"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv4_rec_server_doc_infer.pth",
+                                         "bytes":  101167457,
+                                         "sha256":  "f65e699f4ca792fbce0e92d1df4c9bbdefe3e21bbdb01c3075cc49470b9bc1cc"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv4_rec_server_infer.pth",
+                                         "bytes":  96808553,
+                                         "sha256":  "2c0c9f5180ae3e4d8ea9d3830116ac49900abbb2af3985db02c2bbf484bb0bf9"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv5_det_infer.pth",
+                                         "bytes":  14506268,
+                                         "sha256":  "df848ed5060bac4d0f6e58572aea97d92e909a8a87cf292849237b0e84f6ffdb"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  32611609,
+                                         "sha256":  "d20ee8dac2ca63e2d1989b02ecc42595c71d61bf8dd8c8ddc5ad2ee68e7b5be2"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv5_rec_server_infer.pth",
+                                         "bytes":  134640672,
+                                         "sha256":  "4767ddc90c1532ec01d881a980dae0a0b92679f4f82f88c4e9f92563de69e740"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv6_medium_rec_infer.safetensors",
+                                         "bytes":  76741720,
+                                         "sha256":  "5f43c16f2a684b1d2284662178bdb604febd3d6bfdb5ca73828d08d0f7c0c3e9"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv6_small_det_infer.safetensors",
+                                         "bytes":  9938124,
+                                         "sha256":  "89a96a8adc4e9cd0c994098edc76022e496d35844392562b4694c8fbc583f2da"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_PP-OCRv6_small_rec_infer.safetensors",
+                                         "bytes":  21204736,
+                                         "sha256":  "f65a332afe5aa663f0b9d5706f4ae8457b5b4058a842d5c1eb22df505c27d642"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ch_ptocr_mobile_v2.0_cls_infer.pth",
+                                         "bytes":  588638,
+                                         "sha256":  "bfe13860824b3365c0c7f7ccfcddc8ff11645c60051739ff18bc9913f60c98e1"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/cyrillic_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  24129777,
+                                         "sha256":  "ddca2b729846e418b62c557ce7af3a8d2e1ba335e9b3c79d7462640e649b72f7"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/devanagari_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23991219,
+                                         "sha256":  "69eb4ce12aa71366a03bb391cb653e48ae7330e4ef08d3a6948d32dccc4d67f4"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/el_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23889711,
+                                         "sha256":  "2ed368d4d02a6733d0be2b982b8ed2d205603c0395e6c4994158527dca637644"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/en_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23929399,
+                                         "sha256":  "259a277836bf0e094910949ef4635927ad3f82c20b37f4010749af968967e282"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/eslav_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23964463,
+                                         "sha256":  "8dbe3608918ff5444befe155ae6299dd9655273ac02fb862c65dd1304df54b93"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ka_PP-OCRv3_rec_infer.pth",
+                                         "bytes":  8979659,
+                                         "sha256":  "4a537f8aa90afb4f3bb63d0950c2d408b18d586509956b4f56652ef0829764f3"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/korean_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  29495617,
+                                         "sha256":  "405b72b79a652a87c49d92700d5677e82375c5f6e242b6f54e5faf2264f8aeb5"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/latin_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  24118861,
+                                         "sha256":  "eeb50a7998a44ac6f3a03855774d5c12aeca93e2209412679879d2bf604a8fd6"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/Multilingual_PP-OCRv3_det_infer.pth",
+                                         "bytes":  2540826,
+                                         "sha256":  "05eb1c89030b269b830ba7f2d424a4ac80c7593ea1795fef9777fedbc18e383f"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/seal_PP-OCRv4_det_infer.pth",
+                                         "bytes":  14506268,
+                                         "sha256":  "a7777ca66448ab90948ce5a3257e4c959d6eacf0489fbadd5133dbe8f89662ae"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/seal_PP-OCRv4_det_server_infer.pth",
+                                         "bytes":  114030092,
+                                         "sha256":  "283d716bdd93d011edca4563d218a767b273c47bf9c32cb3e8a0baf5b12c8242"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/ta_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23966667,
+                                         "sha256":  "577d0530f55e3856064fb31e8bcd3ca4714151bacd93696a1f8dda9c06e4bdb3"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/te_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23977665,
+                                         "sha256":  "85a7d6ce53591c288da965559dd1cebd12e26294554a6e72641d82070acdd5b9"
+                                     },
+                                     {
+                                         "path":  "models/OCR/paddleocr_torch/th_PP-OCRv5_rec_infer.pth",
+                                         "bytes":  23971991,
+                                         "sha256":  "9830b0c1532620851b6cdcd6bb2f4abed7d84ea70112497cc7d1e86a5885fdc6"
+                                     },
+                                     {
+                                         "path":  "models/TabCls/paddle_table_cls/PP-LCNet_x1_0_table_cls.onnx",
+                                         "bytes":  6776877,
+                                         "sha256":  "c84bf1d79c1c74d534b5b12adb14dd12151c42f7ae3e4be4f1042b830f80b949"
+                                     },
+                                     {
+                                         "path":  "models/TabRec/SlanetPlus/slanet-plus.onnx",
+                                         "bytes":  7758305,
+                                         "sha256":  "d57a942af6a2f57d6a4a0372573c696a2379bf5857c45e2ac69993f3b334514b"
+                                     },
+                                     {
+                                         "path":  "models/TabRec/UnetStructure/unet.onnx",
+                                         "bytes":  8335007,
+                                         "sha256":  "0ea48d3a17e35ef5c2e498a5e799566073234d39b1079ca21d9f4fafe73c6d20"
+                                     }
+                                 ]
+                   }
+               ]
+}

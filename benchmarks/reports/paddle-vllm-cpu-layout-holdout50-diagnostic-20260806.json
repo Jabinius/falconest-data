@@ -1,0 +1,107 @@
+{
+  "schema_version": "pdf-conversion-resource-profile-v1",
+  "status": "COMPLETED",
+  "created_at": "2026-08-06T01:13:30.862281+00:00",
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "python": "3.12.13"
+  },
+  "input": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\omnidocbench-holdout50-frozen-20260805\\source.pdf",
+  "framework": "paddleocr-vl",
+  "output_run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806",
+  "command": [
+    "D:\\workspace\\ai_workspace\\falconest-data\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pipeline.cli",
+    "convert",
+    "--framework",
+    "paddleocr-vl",
+    "--version",
+    "3.7.0",
+    "--mode",
+    "paddle-vl-vllm-cpu-layout",
+    "--input",
+    "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\omnidocbench-holdout50-frozen-20260805\\source.pdf",
+    "--output-root",
+    "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806",
+    "--run-id",
+    "paddle-vllm-cpu-layout-holdout50-diagnostic-20260806"
+  ],
+  "sampling": {
+    "interval_seconds": 2.0,
+    "samples": 80,
+    "scope": "System-wide physical RAM and whole-GPU metrics include shared services; baseline deltas are not process-exclusive attribution."
+  },
+  "runtime": {
+    "started_at": "2026-08-06T01:10:47.597685+00:00",
+    "wall_seconds": 163.22437850001734,
+    "timeout_seconds": 1200.0,
+    "return_code": 0,
+    "within_1800_seconds": true
+  },
+  "memory": {
+    "total_physical_bytes": 68542029824,
+    "baseline_used_bytes": 39005065216,
+    "peak_used_bytes": 45964525568,
+    "peak_delta_bytes": 6959460352,
+    "final_used_bytes": 43267121152
+  },
+  "gpu": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4080 SUPER",
+      "memory_total_mib": 16376,
+      "baseline_memory_used_mib": 11319,
+      "peak_memory_used_mib": 11334,
+      "peak_memory_delta_mib": 15,
+      "peak_utilization_percent": 93,
+      "peak_temperature_c": 57
+    }
+  ],
+  "disk": {
+    "peak_run_directory_bytes": 19603316,
+    "final_run_directory_bytes": 19644932
+  },
+  "logs": {
+    "stdout": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806\\_resource-profile-logs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806.stdout.log",
+    "stderr": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806\\_resource-profile-logs\\paddle-vllm-cpu-layout-holdout50-diagnostic-20260806.stderr.log"
+  },
+  "quality": {
+    "run_status": "COMPLETED",
+    "adapter_seconds": 160.01600000000326,
+    "pages": 50,
+    "represented_pages": 50,
+      "blocks": 1536,
+      "block_type_counts": {
+        "paragraph": 1012,
+        "heading": 173,
+        "formula": 106,
+        "table": 151,
+        "image": 92,
+        "code": 2
+      },
+      "formula_count": 106,
+      "table_count": 151,
+      "image_count": 92,
+      "image_description_coverage": 0.0,
+      "natural_language_coverage": 0.9778645833333334,
+      "natural_language_review_rate": 0.15246338215712382,
+    "facsimile_pages": 0,
+    "formula_specialist": {},
+    "formula_structural_failures": 4,
+    "katex_failures": 7,
+    "semantic_critical": 0,
+    "semantic_warnings": 0,
+    "undecodable_glyphs": 0,
+    "glyphs_referenced_to_formula_specialist": 0,
+    "unicode_replacement_characters": 0,
+    "validation": {
+      "pass": 18,
+      "warn": 4,
+      "fail": 0
+    }
+  },
+  "claim_boundary": "This profile proves observed resource fit on one Windows development run. It is not a process-exclusive memory attribution, cold-service benchmark, cross-platform result, or semantic-accuracy score."
+}

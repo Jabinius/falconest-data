@@ -1,0 +1,92 @@
+{
+  "schema_version": "pdf-conversion-resource-profile-v1",
+  "status": "COMPLETED",
+  "created_at": "2026-08-04T09:11:59.806760+00:00",
+  "platform": {
+    "system": "Windows",
+    "release": "11",
+    "machine": "AMD64",
+    "python": "3.12.13"
+  },
+  "input": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\composite-multidomain-dev100-20260804\\source.pdf",
+  "output_run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\composite-multidomain-dev100-v15-20260804\\composite-multidomain-dev100-risk-page-fusion-rerun2",
+  "command": [
+    "D:\\workspace\\ai_workspace\\falconest-data\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pipeline.cli",
+    "convert",
+    "--framework",
+    "resilient-local-pdf",
+    "--version",
+    "1.5.0",
+    "--mode",
+    "semantic-first-risk-page-fusion",
+    "--input",
+    "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\composite-multidomain-dev100-20260804\\source.pdf",
+    "--output-root",
+    "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\composite-multidomain-dev100-v15-20260804",
+    "--run-id",
+    "composite-multidomain-dev100-risk-page-fusion-rerun2"
+  ],
+  "sampling": {
+    "interval_seconds": 2.0,
+    "samples": 131,
+    "scope": "System-wide physical RAM and whole-GPU metrics include shared services; baseline deltas are not process-exclusive attribution."
+  },
+  "runtime": {
+    "started_at": "2026-08-04T09:07:31.416220+00:00",
+    "wall_seconds": 268.3504603000001,
+    "timeout_seconds": 1800.0,
+    "return_code": 0,
+    "within_1800_seconds": true
+  },
+  "memory": {
+    "total_physical_bytes": 68542029824,
+    "baseline_used_bytes": 23734001664,
+    "peak_used_bytes": 30387568640,
+    "peak_delta_bytes": 6653566976,
+    "final_used_bytes": 26400587776
+  },
+  "gpu": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4080 SUPER",
+      "memory_total_mib": 16376,
+      "baseline_memory_used_mib": 11523,
+      "peak_memory_used_mib": 15773,
+      "peak_memory_delta_mib": 4250,
+      "peak_utilization_percent": 80,
+      "peak_temperature_c": 48
+    }
+  ],
+  "disk": {
+    "peak_run_directory_bytes": 397805912,
+    "final_run_directory_bytes": 397861240
+  },
+  "logs": {
+    "stdout": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\composite-multidomain-dev100-v15-20260804\\_resource-profile-logs\\composite-multidomain-dev100-risk-page-fusion-rerun2.stdout.log",
+    "stderr": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\composite-multidomain-dev100-v15-20260804\\_resource-profile-logs\\composite-multidomain-dev100-risk-page-fusion-rerun2.stderr.log"
+  },
+  "quality": {
+    "run_status": "NEEDS_REVIEW",
+    "adapter_seconds": 205.01600000000008,
+    "pages": 100,
+    "represented_pages": 100,
+    "blocks": 1843,
+    "facsimile_pages": 100,
+    "formula_specialist": {},
+    "formula_structural_failures": 11,
+    "katex_failures": 8,
+    "semantic_critical": 0,
+    "semantic_warnings": 1,
+    "undecodable_glyphs": 0,
+    "glyphs_referenced_to_formula_specialist": 0,
+    "unicode_replacement_characters": 2,
+    "validation": {
+      "pass": 17,
+      "warn": 5,
+      "fail": 0
+    }
+  },
+  "claim_boundary": "This profile proves observed resource fit on one Windows development run. It is not a process-exclusive memory attribution, cold-service benchmark, cross-platform result, or semantic-accuracy score."
+}

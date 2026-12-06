@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "created_at": "2026-08-03T06:00:47.775420+00:00",
+  "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\linear-algebra-strang-100p\\source.pdf",
+  "source_sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+  "run_dir": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-formula-env-inline-repair-v3-20260803\\linear-algebra-strang-100p",
+  "gold_used": false,
+  "failure_count": 5,
+  "mapped_count": 5,
+  "items": [
+    {
+      "id": "f28",
+      "latex": "|A||B|=(ad-b c)(\\pmb{p}-qr)=(ap+b r)\\pmb{c}q+ds)-(aq+bs)(cp+dr)=|AB|.",
+      "display": true,
+      "line": 341,
+      "status": "MAPPED",
+      "block_id": "p8-b7",
+      "block_type": "formula",
+      "page": 8,
+      "raw_bbox": [
+        207.0,
+        404.0,
+        887.0,
+        431.0
+      ],
+      "pdf_bbox": [
+        96.432,
+        195.1,
+        455.905,
+        224.768
+      ],
+      "raw_page_size": [
+        1066.0,
+        1340.0
+      ],
+      "pdf_page_size": [
+        538.2,
+        673.8
+      ],
+      "object_text": "IAI IBI = (ad - cb )(sp - qr)= (ap + br)(eq + ds) - (aq + sb )(ep + dr) = IABI.",
+      "crop": "f28-p8-p8-b7.png",
+      "raw_block_id": 8
+    },
+    {
+      "id": "f65",
+      "latex": "\\begin{array}{c|c|c|c|c|c|c|c}{a_{11}}&{a_{12}}&{a_{13}}&{}\\\\ {a_{21}}&{a_{22}}&{a_{23}}&{=}&{\\left|\\begin{array}{l}{a_{11}}\\\\ {a_{22}}\\\\ {a_{33}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{12}}\\\\ {a_{23}}\\\\ {a_{31}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{13}}\\\\ {a_{21}}\\\\ {a_{32}}\\\\ \\end{array}\\right|\\\\a_{31}&a_{32}&a_{33}&\\\\&&&\\\\&&&\\\\\\end{array}\\right.\\\\&Six~terms&\\quad+\\left|\\begin{array}{c|c}{a_{11}}&{a_{12}}\\\\ {a_{23}}&{a_{21}}\\\\ {a_{32}}&{a_{33}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{12}}\\\\ {a_{22}}\\\\ {a_{31}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{13}}\\\\ {a_{22}}\\\\ {a_{31}}\\\\ \\end{array}\\right|.\\\\\\end{array}",
+      "display": true,
+      "line": 772,
+      "status": "MAPPED",
+      "block_id": "p17-b2",
+      "block_type": "formula",
+      "page": 17,
+      "raw_bbox": [
+        162.0,
+        170.0,
+        868.0,
+        368.0
+      ],
+      "pdf_bbox": [
+        73.515,
+        77.326,
+        445.118,
+        192.814
+      ],
+      "raw_page_size": [
+        1066.0,
+        1340.0
+      ],
+      "pdf_page_size": [
+        536.76,
+        672.84
+      ],
+      "object_text": "We pay attention only when the entries aij come from different columns, like (3, 1, 2): au a12 a13 au a12 a13 a21 a22 a23 a22 + a23 + a21 a31 a32 a33 a33 a31 a32 au a12 a13 Six terms + a23 + a21 + a22 a32 a33 a31",
+      "crop": "f65-p17-p17-b2.png",
+      "raw_block_id": 3
+    },
+    {
+      "id": "f118",
+      "latex": "\\begin{array}{l}{{{B^{\\prime}s\\quad\\left|\\begin{array}{l l l}1}}}&{{{a_{12}}}}&{{{a_{13}}}} \\\\{{{0}}}&{{{a_{22}}}}&{{{a_{23}}}} \\\\{{{0}}}&{{{a_{32}}}}&{{{a_{33}}}}\\end{array}\\right|\\quad\\left|\\begin{array}{l l l}{{{a_{11}}}}&{{{1}}}&{{{a_{13}}}} \\\\{{{a_{21}}}}&{{{0}}}&{{{a_{23}}}} \\\\{{{a_{31}}}}&{{{0}}}&{{{a_{33}}}}\\end{array}\\right|\\quad\\left|\\begin{array}{l l l}{{{a_{11}}}}&{{{a_{12}}}}&{{{1}}} \\\\{{{a_{21}}}}&{{{a_{22}}}}&{{{0}}} \\\\{{{a_{31}}}}&{{{a_{32}}}}&{{{0}}}\\end{array}\\right.\\end{array}",
+      "display": true,
+      "line": 1356,
+      "status": "MAPPED",
+      "block_id": "p30-b17",
+      "block_type": "formula",
+      "page": 30,
+      "raw_bbox": [
+        354.0,
+        1021.0,
+        835.0,
+        1098.0
+      ],
+      "pdf_bbox": [
+        168.975,
+        502.2,
+        425.436,
+        556.667
+      ],
+      "raw_page_size": [
+        1066.0,
+        1340.0
+      ],
+      "pdf_page_size": [
+        532.92,
+        669.6
+      ],
+      "object_text": "ose cofactors for 3. Solve (l, 0, 0) to find column 1 of of B's 1 a12 a13 a11 1 a13 a11 a12 1 A 0 a22 a23 a21 0 a23 a21 a22 0 0 a32 a33 a31 0 a33 a31 a32 0",
+      "crop": "f118-p30-p30-b17.png",
+      "raw_block_id": 18
+    },
+    {
+      "id": "f2477",
+      "latex": "A + 2I)?",
+      "display": false,
+      "line": 3186,
+      "status": "MAPPED",
+      "block_id": "p70-b12",
+      "block_type": "paragraph",
+      "page": 70,
+      "raw_bbox": [
+        173.0,
+        765.0,
+        897.0,
+        815.0
+      ],
+      "pdf_bbox": [
+        78.877,
+        375.417,
+        458.693,
+        416.517
+      ],
+      "raw_page_size": [
+        1066.0,
+        1340.0
+      ],
+      "pdf_page_size": [
+        535.56,
+        671.64
+      ],
+      "object_text": "A. 3 Suppose A = XAx- 1 What is the eigenvalue matrix for A+ 2I? What is the . eigenvector matrix? Check that A + 21 = ( )( ) ( )- 1 .",
+      "crop": "f2477-p70-p70-b12.png",
+      "raw_block_id": 13
+    },
+    {
+      "id": "f3231",
+      "latex": "(-w^{2}",
+      "display": false,
+      "line": 4091,
+      "status": "MAPPED",
+      "block_id": "p89-b2",
+      "block_type": "paragraph",
+      "page": 89,
+      "raw_bbox": [
+        148.0,
+        217.0,
+        868.0,
+        265.0
+      ],
+      "pdf_bbox": [
+        66.302,
+        100.746,
+        444.023,
+        140.844
+      ],
+      "raw_page_size": [
+        1066.0,
+        1340.0
+      ],
+      "pdf_page_size": [
+        535.44,
+        671.64
+      ],
+      "object_text": "t = oo starting from u(0) = (3, 1)? 8 The rabbit population shows fast growth (from but loss to wolves (from -2w). The wolf population always grows in this model ( -w2 would control wolves): 6r)",
+      "crop": "f3231-p89-p89-b2.png",
+      "raw_block_id": 3
+    }
+  ],
+  "claim_boundary": "Object-layer text and crops are diagnostic evidence, not formula Gold. A human must adjudicate exact mathematical structure before scoring."
+}

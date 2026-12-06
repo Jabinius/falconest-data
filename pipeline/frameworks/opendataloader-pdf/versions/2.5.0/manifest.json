@@ -1,0 +1,71 @@
+{
+    "framework":  "opendataloader-pdf",
+    "version":  "2.5.0",
+    "status":  "candidate",
+    "runtime":  {
+                    "kind":  "portable-python-wrapper+temurin-jre",
+                    "path":  "pipeline/frameworks/opendataloader-pdf/.venv",
+                    "python":  "3.12.13",
+                    "java":  "Temurin 21.0.11+10",
+                    "network":  "none"
+                },
+    "portable_runtime":  {
+                             "adapter":  "Windows wrapper or direct java -jar on Linux/macOS",
+                             "java_home_environment":  "FALCONEST_JAVA_HOME",
+                             "linux_x64_jre_archive":  "frameworks/opendataloader-pdf/runtime/OpenJDK21U-jre_x64_linux_hotspot_21.0.11_10.tar.gz",
+                             "linux_x64_jre_sha256":  "e5038aae3ca9ff670bc696496b0728dbd23d280026bad30291cb919221ecfdcb",
+                             "source":  "Eclipse Adoptium Temurin official GitHub release jdk-21.0.11+10",
+                             "macos":  "Requires a separately verified Temurin 21 JRE for arm64 or x86_64; not bundled or tested."
+                         },
+    "invalid_glyph_policy":  {
+                                 "raw_sentinel":  "ASCII SUB (U+001A)",
+                                 "normalized_marker":  "UNDECODABLE_GLYPH",
+                                 "automatic_character_inference":  false,
+                                 "requires_review":  true,
+                                 "reason":  "U+FFFD becomes \u0027?\u0027 on Windows; multi-character replacement perturbs heading inference."
+                             },
+    "hardware":  {
+                     "gpu":  "not required",
+                     "validated_cpu_threads":  20,
+                     "configured_threads":  4
+                 },
+    "artifacts":  [
+                      {
+                          "name":  "opendataloader_pdf-2.5.0-py3-none-any.whl",
+                          "sha256":  "0f415c75bafe824393276ac7814d53858190690e2ab1fce69944ff42f63535b0",
+                          "path":  "pipeline/frameworks/opendataloader-pdf/runtime/opendataloader_pdf-2.5.0-py3-none-any.whl"
+                      },
+                      {
+                          "name":  "opendataloader-pdf-cli.jar",
+                          "sha256":  "516ce47832a6726e87cb17db77c20174ca8cabbe9a6b56db1418babc7c9ddcba",
+                          "path":  "pipeline/frameworks/opendataloader-pdf/.venv/Lib/site-packages/opendataloader_pdf/jar/opendataloader-pdf-cli.jar"
+                      },
+                      {
+                          "name":  "OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip",
+                          "sha256":  "be26677aaa20b39a62edcaab4c8857a8b76673b0f45abc0b6143b142b62717e4",
+                          "path":  "pipeline/frameworks/opendataloader-pdf/runtime/OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip"
+                      },
+                      {
+                          "name":  "OpenJDK21U-jre_x64_linux_hotspot_21.0.11_10.tar.gz",
+                          "sha256":  "e5038aae3ca9ff670bc696496b0728dbd23d280026bad30291cb919221ecfdcb",
+                          "path":  "frameworks/opendataloader-pdf/runtime/OpenJDK21U-jre_x64_linux_hotspot_21.0.11_10.tar.gz"
+                      }
+                  ],
+    "modes":  [
+                  "local-fast",
+                  "local-cluster"
+              ],
+    "default_mode":  "local-fast",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Deterministic CPU-only extraction. Local modes do not perform OCR, formula recognition, or semantic chart description; those require a separately evaluated hybrid backend."
+}

@@ -1,0 +1,1952 @@
+{
+  "schema_version": "falconest-image-crop-fallback-probe-1.0",
+  "status": "NON_SCORING_CROP_FALLBACK_PROBE",
+  "created_at": "2026-08-06T14:43:36.662519+00:00",
+  "run_dir": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806\\paddle-vllm-cpu-layout-holdout50-table-repair-20260806",
+  "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\cases\\omnidocbench-holdout50-frozen-20260805\\source.pdf",
+  "source_sha256": "7b6757ac2152d7f6fc83ef79eb33db373c8d1c71f210497786782c9244ad229a",
+  "source_sha256_matches_run": true,
+  "dpi": 144,
+  "image_blocks": 92,
+  "pages_rendered": 26,
+  "crops_generated": 92,
+  "crop_coverage": 1.0,
+  "crop_dir": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806",
+  "items": [
+    {
+      "block_id": "p5-b3",
+      "page": 5,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        84.0,
+        1042.0,
+        536.0,
+        1396.0
+      ],
+      "pixel_box": [
+        84,
+        1042,
+        536,
+        1396
+      ],
+      "width": 452,
+      "height": 354,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p5-b3.png",
+      "sha256": "91996e9a613874b82e1a56216b202cf0e99a42434fb12bfd329498910309552b"
+    },
+    {
+      "block_id": "p5-b5",
+      "page": 5,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        593.0,
+        148.0,
+        1049.0,
+        505.0
+      ],
+      "pixel_box": [
+        593,
+        148,
+        1049,
+        505
+      ],
+      "width": 456,
+      "height": 357,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p5-b5.png",
+      "sha256": "99e4701ccc81bc2479d950ec92d7490441d9417e05604db31b2493fc06bcd894"
+    },
+    {
+      "block_id": "p7-b38",
+      "page": 7,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1359.0,
+        1349.0,
+        1841.0,
+        1490.0
+      ],
+      "pixel_box": [
+        1359,
+        1349,
+        1841,
+        1490
+      ],
+      "width": 482,
+      "height": 141,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p7-b38.png",
+      "sha256": "eca61187510a0fa3d0be82870decbf428e8e9f2475fa24f976a93ea6ede11dbc"
+    },
+    {
+      "block_id": "p8-b16",
+      "page": 8,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        167.0,
+        1267.0,
+        389.0,
+        1489.0
+      ],
+      "pixel_box": [
+        167,
+        1267,
+        389,
+        1489
+      ],
+      "width": 222,
+      "height": 222,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p8-b16.png",
+      "sha256": "02768ebe1b425d20a9a52342386880d34312209478ee9668e737f0a576e42746"
+    },
+    {
+      "block_id": "p8-b18",
+      "page": 8,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1297.0,
+        155.0,
+        1523.0,
+        383.0
+      ],
+      "pixel_box": [
+        1297,
+        155,
+        1523,
+        383
+      ],
+      "width": 226,
+      "height": 228,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p8-b18.png",
+      "sha256": "fed3184b3969e7cfe71314c4012e3b2f6d59bf0cf2cc2cc1f961cc6ba320f24e"
+    },
+    {
+      "block_id": "p8-b22",
+      "page": 8,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1294.0,
+        618.0,
+        1475.0,
+        812.0
+      ],
+      "pixel_box": [
+        1294,
+        618,
+        1475,
+        812
+      ],
+      "width": 181,
+      "height": 194,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p8-b22.png",
+      "sha256": "eae564178f659e6daeaf39915acf779ad3bddac372a85cd16ad22698e4fc29aa"
+    },
+    {
+      "block_id": "p8-b23",
+      "page": 8,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1289.0,
+        839.0,
+        1469.0,
+        1039.0
+      ],
+      "pixel_box": [
+        1289,
+        839,
+        1469,
+        1039
+      ],
+      "width": 180,
+      "height": 200,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p8-b23.png",
+      "sha256": "90c90cfe1ef2107f865b44ad5dca590d7a9b8ec502372a01aeb440e2104dc923"
+    },
+    {
+      "block_id": "p8-b25",
+      "page": 8,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1293.0,
+        1120.0,
+        1468.0,
+        1318.0
+      ],
+      "pixel_box": [
+        1293,
+        1120,
+        1468,
+        1318
+      ],
+      "width": 175,
+      "height": 198,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p8-b25.png",
+      "sha256": "e675fbd9d6871a1494fa668ebdd050ee6daf496b1e375a76d2a68f08e15069ed"
+    },
+    {
+      "block_id": "p9-b7",
+      "page": 9,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        82.0,
+        241.0,
+        121.0,
+        280.0
+      ],
+      "pixel_box": [
+        82,
+        241,
+        121,
+        280
+      ],
+      "width": 39,
+      "height": 39,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p9-b7.png",
+      "sha256": "ca4ddbfe9d275d50321ce81128fcfc45a6f8d0c452a3618b8ee405d5a2711480"
+    },
+    {
+      "block_id": "p9-b9",
+      "page": 9,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        168.0,
+        244.0,
+        204.0,
+        279.0
+      ],
+      "pixel_box": [
+        168,
+        244,
+        204,
+        279
+      ],
+      "width": 36,
+      "height": 35,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p9-b9.png",
+      "sha256": "ff860545765e09facae87c0367ef7891298e0fd04ad9e34af05c14377349c15d"
+    },
+    {
+      "block_id": "p9-b10",
+      "page": 9,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        255.0,
+        244.0,
+        316.0,
+        279.0
+      ],
+      "pixel_box": [
+        255,
+        244,
+        316,
+        279
+      ],
+      "width": 61,
+      "height": 35,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p9-b10.png",
+      "sha256": "136a7ab281e25d06988c9d825714ddf36e72ac46eed2a0dc7850c2893dbc6e6a"
+    },
+    {
+      "block_id": "p9-b13",
+      "page": 9,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        359.0,
+        242.0,
+        399.0,
+        282.0
+      ],
+      "pixel_box": [
+        359,
+        242,
+        399,
+        282
+      ],
+      "width": 40,
+      "height": 40,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p9-b13.png",
+      "sha256": "dc9977cad40761a3f67e3aa57775bb2d48de60182be40a05b414d6081cfb2553"
+    },
+    {
+      "block_id": "p10-b3",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        405.0,
+        73.0,
+        444.0,
+        107.0
+      ],
+      "pixel_box": [
+        405,
+        73,
+        444,
+        107
+      ],
+      "width": 39,
+      "height": 34,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b3.png",
+      "sha256": "62fe6fffce282f392e88b787c751ecfa93deffbb89325044303f7444c6f94dd5"
+    },
+    {
+      "block_id": "p10-b30",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        542.0,
+        314.0,
+        591.0,
+        338.0
+      ],
+      "pixel_box": [
+        542,
+        314,
+        591,
+        338
+      ],
+      "width": 49,
+      "height": 24,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b30.png",
+      "sha256": "6cdd3a07ca0e03907ccdd38340e7eed10211bc8d121bf9ad7b7aa31efdab4a0a"
+    },
+    {
+      "block_id": "p10-b32",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        670.0,
+        313.0,
+        719.0,
+        338.0
+      ],
+      "pixel_box": [
+        670,
+        313,
+        719,
+        338
+      ],
+      "width": 49,
+      "height": 25,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b32.png",
+      "sha256": "ed0ef8ba54e4e11613e2cc6c016612cbdd9c0c22184b8e609dddf827cdd470bb"
+    },
+    {
+      "block_id": "p10-b34",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        799.0,
+        313.0,
+        848.0,
+        338.0
+      ],
+      "pixel_box": [
+        799,
+        313,
+        848,
+        338
+      ],
+      "width": 49,
+      "height": 25,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b34.png",
+      "sha256": "a1a640a3e19a6f827867353dc1b1abcf10286242634184eb39c6f2449aa1833b"
+    },
+    {
+      "block_id": "p10-b38",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        541.0,
+        425.0,
+        586.0,
+        451.0
+      ],
+      "pixel_box": [
+        541,
+        425,
+        586,
+        451
+      ],
+      "width": 45,
+      "height": 26,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b38.png",
+      "sha256": "2f1a5ce4d9f2161f85ce07d8623d0f93d598e395b1f0ee13ec0d6cdc7849953c"
+    },
+    {
+      "block_id": "p10-b40",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        671.0,
+        420.0,
+        717.0,
+        457.0
+      ],
+      "pixel_box": [
+        671,
+        420,
+        717,
+        457
+      ],
+      "width": 46,
+      "height": 37,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b40.png",
+      "sha256": "1e317a5b62d4cbc3a800b161579f62a92b8fbb63aac3fb0dc250a53e0726892f"
+    },
+    {
+      "block_id": "p10-b42",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        801.0,
+        420.0,
+        845.0,
+        456.0
+      ],
+      "pixel_box": [
+        801,
+        420,
+        845,
+        456
+      ],
+      "width": 44,
+      "height": 36,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b42.png",
+      "sha256": "c32638ddce927e3917fe08a43165d2e25635ff069e3fbc252989e6dd938c87bc"
+    },
+    {
+      "block_id": "p10-b47",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        544.0,
+        559.0,
+        624.0,
+        610.0
+      ],
+      "pixel_box": [
+        544,
+        559,
+        624,
+        610
+      ],
+      "width": 80,
+      "height": 51,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b47.png",
+      "sha256": "c4651a138648729ce366a755f92ccad8a5d3cccba58dc0f7e7090c3cdb634f49"
+    },
+    {
+      "block_id": "p10-b50",
+      "page": 10,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        749.0,
+        558.0,
+        810.0,
+        616.0
+      ],
+      "pixel_box": [
+        749,
+        558,
+        810,
+        616
+      ],
+      "width": 61,
+      "height": 58,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p10-b50.png",
+      "sha256": "8a26bbd8f1db2c743ea16c96d9bb8c10025e1e973479f5d42b376176b319d8d4"
+    },
+    {
+      "block_id": "p11-b8",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        300.0,
+        397.0,
+        474.0,
+        541.0
+      ],
+      "pixel_box": [
+        300,
+        397,
+        474,
+        541
+      ],
+      "width": 174,
+      "height": 144,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b8.png",
+      "sha256": "3215219fe73a79c73102c562fc361a7aaf0297fc4306039baa25c40d1c1a5939"
+    },
+    {
+      "block_id": "p11-b16",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        305.0,
+        917.0,
+        475.0,
+        1047.0
+      ],
+      "pixel_box": [
+        305,
+        917,
+        475,
+        1047
+      ],
+      "width": 170,
+      "height": 130,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b16.png",
+      "sha256": "f33098d9159e0b14ebff814c8e2768281e0d83ede1d8a116acfb3691c37e5ae9"
+    },
+    {
+      "block_id": "p11-b21",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        726.0,
+        266.0,
+        857.0,
+        414.0
+      ],
+      "pixel_box": [
+        726,
+        266,
+        857,
+        414
+      ],
+      "width": 131,
+      "height": 148,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b21.png",
+      "sha256": "f3fcab86e230b3df44cab55227919fa567791c3b2bee2217f3bb639e3d56b604"
+    },
+    {
+      "block_id": "p11-b29",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        553.0,
+        1095.0,
+        613.0,
+        1157.0
+      ],
+      "pixel_box": [
+        553,
+        1095,
+        613,
+        1157
+      ],
+      "width": 60,
+      "height": 62,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b29.png",
+      "sha256": "3abec55e4648437f8f749b7390fa517163779caceb677195742dfed6591820ad"
+    },
+    {
+      "block_id": "p11-b31",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        656.0,
+        1094.0,
+        717.0,
+        1153.0
+      ],
+      "pixel_box": [
+        656,
+        1094,
+        717,
+        1153
+      ],
+      "width": 61,
+      "height": 59,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b31.png",
+      "sha256": "16c72a7f5e07cf8f5d650f41c874e6cef8771b11a45769f114364b955b05ece9"
+    },
+    {
+      "block_id": "p11-b33",
+      "page": 11,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        759.0,
+        1094.0,
+        819.0,
+        1156.0
+      ],
+      "pixel_box": [
+        759,
+        1094,
+        819,
+        1156
+      ],
+      "width": 60,
+      "height": 62,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p11-b33.png",
+      "sha256": "59d67d3e4076ce3c4c56757554e3788a43baf48d3faba987f7ed1f02cdffebe2"
+    },
+    {
+      "block_id": "p12-b21",
+      "page": 12,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        159.0,
+        920.0,
+        594.0,
+        1120.0
+      ],
+      "pixel_box": [
+        159,
+        920,
+        594,
+        1120
+      ],
+      "width": 435,
+      "height": 200,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p12-b21.png",
+      "sha256": "287acba3a84714b71c80c9369e486663b9ee0a41a21c52c83b8722540f6319d3"
+    },
+    {
+      "block_id": "p13-b5",
+      "page": 13,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        237.0,
+        700.0,
+        1086.0,
+        1124.0
+      ],
+      "pixel_box": [
+        237,
+        700,
+        1086,
+        1124
+      ],
+      "width": 849,
+      "height": 424,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p13-b5.png",
+      "sha256": "919ff43ee10baea8d92036e1229d9ae9021bb6b7b3bc80b374d79edfe99dee29"
+    },
+    {
+      "block_id": "p14-b2",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        40.0,
+        219.0,
+        82.0,
+        262.0
+      ],
+      "pixel_box": [
+        40,
+        219,
+        82,
+        262
+      ],
+      "width": 42,
+      "height": 43,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b2.png",
+      "sha256": "424f5ac30f15c18745179664c426612700f9901d8204113bf9927f1292b80461"
+    },
+    {
+      "block_id": "p14-b14",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        91.0,
+        696.0,
+        205.0,
+        732.0
+      ],
+      "pixel_box": [
+        91,
+        696,
+        205,
+        732
+      ],
+      "width": 114,
+      "height": 36,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b14.png",
+      "sha256": "be81198c6ec06f39c22cded6fd618b83428e50e75f92d572ee8c757635817b1d"
+    },
+    {
+      "block_id": "p14-b15",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        218.0,
+        681.0,
+        311.0,
+        732.0
+      ],
+      "pixel_box": [
+        218,
+        681,
+        311,
+        732
+      ],
+      "width": 93,
+      "height": 51,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b15.png",
+      "sha256": "9f0532c6e935ec1ad37335f4778b14a4b3fc748effe5180f0625dcc625e15f63"
+    },
+    {
+      "block_id": "p14-b16",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        324.0,
+        667.0,
+        471.0,
+        731.0
+      ],
+      "pixel_box": [
+        324,
+        667,
+        471,
+        731
+      ],
+      "width": 147,
+      "height": 64,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b16.png",
+      "sha256": "05bbf2815160f1b71dd6eb2fd9802e1ddafd4f54f10e8d64379a454456fd058e"
+    },
+    {
+      "block_id": "p14-b19",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        126.0,
+        838.0,
+        412.0,
+        893.0
+      ],
+      "pixel_box": [
+        126,
+        838,
+        412,
+        893
+      ],
+      "width": 286,
+      "height": 55,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b19.png",
+      "sha256": "afe412bef276a38588d9f6e20352ee29e62af0d6d2d00463f9e399cecd216014"
+    },
+    {
+      "block_id": "p14-b21",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        90.0,
+        902.0,
+        385.0,
+        961.0
+      ],
+      "pixel_box": [
+        90,
+        902,
+        385,
+        961
+      ],
+      "width": 295,
+      "height": 59,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b21.png",
+      "sha256": "8a6beacb360a55b763713024b97493aa2c0810b71bea463440ef8ab1dea55ecb"
+    },
+    {
+      "block_id": "p14-b29",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        503.0,
+        219.0,
+        544.0,
+        262.0
+      ],
+      "pixel_box": [
+        503,
+        219,
+        544,
+        262
+      ],
+      "width": 41,
+      "height": 43,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b29.png",
+      "sha256": "e35206e07f6521d7eb93e0de1c074c93d43745f1096c913f157036f00e86311b"
+    },
+    {
+      "block_id": "p14-b32",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        642.0,
+        315.0,
+        819.0,
+        392.0
+      ],
+      "pixel_box": [
+        642,
+        315,
+        819,
+        392
+      ],
+      "width": 177,
+      "height": 77,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b32.png",
+      "sha256": "38579b2e9282576e61438ee8368fb784e8054dc887916eafdddf7c7c78dae7be"
+    },
+    {
+      "block_id": "p14-b34",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        515.0,
+        401.0,
+        786.0,
+        487.0
+      ],
+      "pixel_box": [
+        515,
+        401,
+        786,
+        487
+      ],
+      "width": 271,
+      "height": 86,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b34.png",
+      "sha256": "21587c89ae5b418900b591b0184c8e8e4ea8de82933a3d3b613757c40c74b878"
+    },
+    {
+      "block_id": "p14-b37",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        664.0,
+        693.0,
+        725.0,
+        732.0
+      ],
+      "pixel_box": [
+        664,
+        693,
+        725,
+        732
+      ],
+      "width": 61,
+      "height": 39,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b37.png",
+      "sha256": "8696ba20336690075617b10f1435768e35290e14712b0bc8988d7f8ad89548c1"
+    },
+    {
+      "block_id": "p14-b38",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        768.0,
+        694.0,
+        844.0,
+        732.0
+      ],
+      "pixel_box": [
+        768,
+        694,
+        844,
+        732
+      ],
+      "width": 76,
+      "height": 38,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b38.png",
+      "sha256": "7743c0a3262c219b853c26b04922ae93d855450ad8b23d84bc6325be54462345"
+    },
+    {
+      "block_id": "p14-b40",
+      "page": 14,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        502.0,
+        836.0,
+        544.0,
+        876.0
+      ],
+      "pixel_box": [
+        502,
+        836,
+        544,
+        876
+      ],
+      "width": 42,
+      "height": 40,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p14-b40.png",
+      "sha256": "336700f3a4fdc7e78cfc8b52353ce19bc59e85c5a45e797bf6aaf16bf7a82dc2"
+    },
+    {
+      "block_id": "p15-b10",
+      "page": 15,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        148.0,
+        985.0,
+        532.0,
+        1179.0
+      ],
+      "pixel_box": [
+        148,
+        985,
+        532,
+        1179
+      ],
+      "width": 384,
+      "height": 194,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p15-b10.png",
+      "sha256": "8fbdc50ae01a6414aba614cf5cfc9b24e9e5a08d1af8c236f8e8d5a95688eca0"
+    },
+    {
+      "block_id": "p15-b16",
+      "page": 15,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        656.0,
+        334.0,
+        700.0,
+        376.0
+      ],
+      "pixel_box": [
+        656,
+        334,
+        700,
+        376
+      ],
+      "width": 44,
+      "height": 42,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p15-b16.png",
+      "sha256": "3cce6e0d31340571e6dbab6f76b06c60a797d657a799d42b7399870f4476115a"
+    },
+    {
+      "block_id": "p15-b19",
+      "page": 15,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        718.0,
+        334.0,
+        764.0,
+        376.0
+      ],
+      "pixel_box": [
+        718,
+        334,
+        764,
+        376
+      ],
+      "width": 46,
+      "height": 42,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p15-b19.png",
+      "sha256": "f1e9db9b14e31e4e08891233b25614574580affffef11605cb55a98163401470"
+    },
+    {
+      "block_id": "p16-b19",
+      "page": 16,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        187.0,
+        715.0,
+        303.0,
+        793.0
+      ],
+      "pixel_box": [
+        187,
+        715,
+        303,
+        793
+      ],
+      "width": 116,
+      "height": 78,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p16-b19.png",
+      "sha256": "b023e594e5411298ccfb4f93aae55cf13f57c1aaaf9bd04e77752a8bae4d2e4b"
+    },
+    {
+      "block_id": "p16-b22",
+      "page": 16,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        393.0,
+        713.0,
+        496.0,
+        796.0
+      ],
+      "pixel_box": [
+        393,
+        713,
+        496,
+        796
+      ],
+      "width": 103,
+      "height": 83,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p16-b22.png",
+      "sha256": "586b2fef5cd593b8ec7e3b03337b89783358b66787950ada9bf2c4a99e78c89f"
+    },
+    {
+      "block_id": "p16-b25",
+      "page": 16,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        592.0,
+        713.0,
+        690.0,
+        805.0
+      ],
+      "pixel_box": [
+        592,
+        713,
+        690,
+        805
+      ],
+      "width": 98,
+      "height": 92,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p16-b25.png",
+      "sha256": "dd8282d3c4bb4edb093d19c31700bbf3923f82219d50ab0649fefa179a340892"
+    },
+    {
+      "block_id": "p16-b28",
+      "page": 16,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        804.0,
+        713.0,
+        865.0,
+        805.0
+      ],
+      "pixel_box": [
+        804,
+        713,
+        865,
+        805
+      ],
+      "width": 61,
+      "height": 92,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p16-b28.png",
+      "sha256": "53ed12a7e2af97430605aea83d8e6e66458e753675f903496e3571392ccfe9ca"
+    },
+    {
+      "block_id": "p17-b4",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        71.0,
+        190.0,
+        124.0,
+        238.0
+      ],
+      "pixel_box": [
+        71,
+        190,
+        124,
+        238
+      ],
+      "width": 53,
+      "height": 48,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b4.png",
+      "sha256": "9524545b40c89007112d3270ff0b45f2f8741f04a8cd083a4d45f45326d6bffc"
+    },
+    {
+      "block_id": "p17-b7",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        70.0,
+        245.0,
+        140.0,
+        291.0
+      ],
+      "pixel_box": [
+        70,
+        245,
+        140,
+        291
+      ],
+      "width": 70,
+      "height": 46,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b7.png",
+      "sha256": "75478fbce89552e9c740c0ee1fd505a1947c0bd4e9286705b038347da238a3cf"
+    },
+    {
+      "block_id": "p17-b10",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        70.0,
+        297.0,
+        135.0,
+        351.0
+      ],
+      "pixel_box": [
+        70,
+        297,
+        135,
+        351
+      ],
+      "width": 65,
+      "height": 54,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b10.png",
+      "sha256": "159ea0f2d7320e4abd4e8a4a09d96f4536e2dd97c449b2b885d6a3395f4e8efa"
+    },
+    {
+      "block_id": "p17-b13",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        70.0,
+        359.0,
+        140.0,
+        408.0
+      ],
+      "pixel_box": [
+        70,
+        359,
+        140,
+        408
+      ],
+      "width": 70,
+      "height": 49,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b13.png",
+      "sha256": "ccb69b9b9f45b8642c55068870d035ef520ad2e47e7295adeedf1a1be2631714"
+    },
+    {
+      "block_id": "p17-b16",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        69.0,
+        416.0,
+        121.0,
+        478.0
+      ],
+      "pixel_box": [
+        69,
+        416,
+        121,
+        478
+      ],
+      "width": 52,
+      "height": 62,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b16.png",
+      "sha256": "2773ea2f7c67d87e0c88817145610c9f2e9c348a3e9bf68e01e0141202fed999"
+    },
+    {
+      "block_id": "p17-b25",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        583.0,
+        84.0,
+        632.0,
+        131.0
+      ],
+      "pixel_box": [
+        583,
+        84,
+        632,
+        131
+      ],
+      "width": 49,
+      "height": 47,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b25.png",
+      "sha256": "eb8a5a6411245fcf113ba9780ecd1b82a5304ac646863a2f7423f2894a862166"
+    },
+    {
+      "block_id": "p17-b27",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        571.0,
+        146.0,
+        623.0,
+        185.0
+      ],
+      "pixel_box": [
+        571,
+        146,
+        623,
+        185
+      ],
+      "width": 52,
+      "height": 39,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b27.png",
+      "sha256": "a4613b7979ea3089c74361155b7349fe9b1ba3904b8eba8186083a8dab98cb93"
+    },
+    {
+      "block_id": "p17-b29",
+      "page": 17,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        502.0,
+        219.0,
+        668.0,
+        323.0
+      ],
+      "pixel_box": [
+        502,
+        219,
+        668,
+        323
+      ],
+      "width": 166,
+      "height": 104,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p17-b29.png",
+      "sha256": "2f047b32124253bb34129e8bd25aa67e7fa9e50aac213a57c6d3b4ae790e047d"
+    },
+    {
+      "block_id": "p18-b16",
+      "page": 18,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        3193.0,
+        2336.0,
+        3861.0,
+        2819.0
+      ],
+      "pixel_box": [
+        3193,
+        2336,
+        3861,
+        2819
+      ],
+      "width": 668,
+      "height": 483,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p18-b16.png",
+      "sha256": "5f832357a368a46529588b2036bfb7184b05425124a883ada0c2250c8a12daec"
+    },
+    {
+      "block_id": "p18-b17",
+      "page": 18,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        3218.0,
+        3510.0,
+        3819.0,
+        4326.0
+      ],
+      "pixel_box": [
+        3218,
+        3510,
+        3819,
+        4326
+      ],
+      "width": 601,
+      "height": 816,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p18-b17.png",
+      "sha256": "79594ab967308cc19ec2f907f8bfa4973a178e789fa0052e0b9b5f6a5f81f515"
+    },
+    {
+      "block_id": "p19-b23",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        751.0,
+        939.0,
+        829.0,
+        1052.0
+      ],
+      "pixel_box": [
+        751,
+        939,
+        829,
+        1052
+      ],
+      "width": 78,
+      "height": 113,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b23.png",
+      "sha256": "7f5e37d5877935a8d1e0fdc67df27028c3b39e787fa5c244a8b4d059c4445a98"
+    },
+    {
+      "block_id": "p19-b24",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        972.0,
+        940.0,
+        1022.0,
+        1052.0
+      ],
+      "pixel_box": [
+        972,
+        940,
+        1022,
+        1052
+      ],
+      "width": 50,
+      "height": 112,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b24.png",
+      "sha256": "8da256f7ef69ff0be24a4595fa4f6aba81690d95f28df976295db9f681f9b9f3"
+    },
+    {
+      "block_id": "p19-b37",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1550.0,
+        603.0,
+        1647.0,
+        673.0
+      ],
+      "pixel_box": [
+        1550,
+        603,
+        1647,
+        673
+      ],
+      "width": 97,
+      "height": 70,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b37.png",
+      "sha256": "b603d401a5a827a801ef6202399338503b8593a10f44a83661fa1e859ada4a40"
+    },
+    {
+      "block_id": "p19-b39",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1840.0,
+        602.0,
+        1922.0,
+        679.0
+      ],
+      "pixel_box": [
+        1840,
+        602,
+        1922,
+        679
+      ],
+      "width": 82,
+      "height": 77,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b39.png",
+      "sha256": "da08884fe0134a781e3899ca62fe9b17c315512de368033a401ad411ec221845"
+    },
+    {
+      "block_id": "p19-b41",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        2113.0,
+        602.0,
+        2196.0,
+        685.0
+      ],
+      "pixel_box": [
+        2113,
+        602,
+        2196,
+        685
+      ],
+      "width": 83,
+      "height": 83,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b41.png",
+      "sha256": "8a291a75fc66c63d0a41a6ed160f708b423deeb984724c759fcfe4d9f882d496"
+    },
+    {
+      "block_id": "p19-b46",
+      "page": 19,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        2328.0,
+        1115.0,
+        2430.0,
+        1183.0
+      ],
+      "pixel_box": [
+        2328,
+        1115,
+        2430,
+        1183
+      ],
+      "width": 102,
+      "height": 68,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p19-b46.png",
+      "sha256": "1c94febc23e4c1bc5c4069209512d7fc6aea03046048e995b085a85d23278ec7"
+    },
+    {
+      "block_id": "p20-b3",
+      "page": 20,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1296.0,
+        333.0,
+        2294.0,
+        1616.0
+      ],
+      "pixel_box": [
+        1296,
+        333,
+        2294,
+        1616
+      ],
+      "width": 998,
+      "height": 1283,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p20-b3.png",
+      "sha256": "fc3a02c2757679961c16cd4cd4f3da7740e8b2d01c8682690efd7baef98f1d51"
+    },
+    {
+      "block_id": "p20-b22",
+      "page": 20,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        2382.0,
+        3696.0,
+        3360.0,
+        4539.0
+      ],
+      "pixel_box": [
+        2382,
+        3696,
+        3360,
+        4539
+      ],
+      "width": 978,
+      "height": 843,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p20-b22.png",
+      "sha256": "952c16094f483ae5796d60acdcc4ca5552f981d6e95d49037f5b87041cc80f65"
+    },
+    {
+      "block_id": "p21-b1",
+      "page": 21,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        76.0,
+        260.0,
+        762.0,
+        610.0
+      ],
+      "pixel_box": [
+        76,
+        260,
+        762,
+        610
+      ],
+      "width": 686,
+      "height": 350,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p21-b1.png",
+      "sha256": "00741a224cca5d4d576d6e2163e86cf1e5072bf2f131d9e6662560c1cf8c749d"
+    },
+    {
+      "block_id": "p21-b48",
+      "page": 21,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        71.0,
+        1633.0,
+        780.0,
+        2025.0
+      ],
+      "pixel_box": [
+        71,
+        1633,
+        780,
+        2025
+      ],
+      "width": 709,
+      "height": 392,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p21-b48.png",
+      "sha256": "ebdfbaf11b1b483fec33faea1b0cd6add99113db7efa4ab1b52335862911fe33"
+    },
+    {
+      "block_id": "p22-b10",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        471.0,
+        78.0,
+        1110.0,
+        676.0
+      ],
+      "pixel_box": [
+        471,
+        78,
+        1110,
+        676
+      ],
+      "width": 639,
+      "height": 598,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b10.png",
+      "sha256": "971419e3374fe48960ca35564d4ec55f79d2591df9bc44e04e85755d89aa4144"
+    },
+    {
+      "block_id": "p22-b11",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        38.0,
+        731.0,
+        455.0,
+        1150.0
+      ],
+      "pixel_box": [
+        38,
+        731,
+        455,
+        1150
+      ],
+      "width": 417,
+      "height": 419,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b11.png",
+      "sha256": "ff194aa86bf6215e398774461648110d0c2491fcceb21c56aacbcff25fcf451b"
+    },
+    {
+      "block_id": "p22-b18",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        485.0,
+        733.0,
+        787.0,
+        1046.0
+      ],
+      "pixel_box": [
+        485,
+        733,
+        787,
+        1046
+      ],
+      "width": 302,
+      "height": 313,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b18.png",
+      "sha256": "d5c8c4e790cfb83d37f8753340438e94688f661909b1814e9a0a3d41ce03a5e0"
+    },
+    {
+      "block_id": "p22-b30",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        426.0,
+        1271.0,
+        883.0,
+        1729.0
+      ],
+      "pixel_box": [
+        426,
+        1271,
+        883,
+        1729
+      ],
+      "width": 457,
+      "height": 458,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b30.png",
+      "sha256": "e4f7643375841d56e1410ec1ccf9d2aff3548b36cebddf668e2c31ab31bebd59"
+    },
+    {
+      "block_id": "p22-b40",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        419.0,
+        1886.0,
+        880.0,
+        2349.0
+      ],
+      "pixel_box": [
+        419,
+        1886,
+        880,
+        2349
+      ],
+      "width": 461,
+      "height": 463,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b40.png",
+      "sha256": "8380bd395fd443e9cbf39ab7d03013bb8fef1ee3fe07b4c15d78c9fec1dd6b1b"
+    },
+    {
+      "block_id": "p22-b49",
+      "page": 22,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        903.0,
+        959.0,
+        1116.0,
+        1274.0
+      ],
+      "pixel_box": [
+        903,
+        959,
+        1116,
+        1274
+      ],
+      "width": 213,
+      "height": 315,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p22-b49.png",
+      "sha256": "416e7a18d0302995c4095dfd7833c42a57674aa9aad43db5d6bde11830b479a1"
+    },
+    {
+      "block_id": "p23-b1",
+      "page": 23,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        18.0,
+        73.0,
+        828.0,
+        915.0
+      ],
+      "pixel_box": [
+        18,
+        73,
+        828,
+        915
+      ],
+      "width": 810,
+      "height": 842,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p23-b1.png",
+      "sha256": "e1a53f18dcf1a8b7c9cfb44a6cf79c7bfdb0fbeaf528e19701075ab13fa51dbf"
+    },
+    {
+      "block_id": "p23-b47",
+      "page": 23,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1623.0,
+        66.0,
+        1703.0,
+        89.0
+      ],
+      "pixel_box": [
+        1623,
+        66,
+        1703,
+        89
+      ],
+      "width": 80,
+      "height": 23,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p23-b47.png",
+      "sha256": "6b7700d6eb65fd388a8a1bf44db07b0aba834ec9e988247cb68093bc378d8796"
+    },
+    {
+      "block_id": "p29-b4",
+      "page": 29,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        949.0,
+        520.0,
+        1056.0,
+        627.0
+      ],
+      "pixel_box": [
+        949,
+        520,
+        1056,
+        627
+      ],
+      "width": 107,
+      "height": 107,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p29-b4.png",
+      "sha256": "adf997fd9ad3ef37af43bfdd1c353facebc2b3018e9eaf544207a58c440d1f9e"
+    },
+    {
+      "block_id": "p29-b5",
+      "page": 29,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        0.0,
+        649.0,
+        1102.0,
+        1466.0
+      ],
+      "pixel_box": [
+        0,
+        649,
+        1102,
+        1466
+      ],
+      "width": 1102,
+      "height": 817,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p29-b5.png",
+      "sha256": "a5349deba02f97dd6af2bf4933f812eb99ea811a52d39d41fac96496f2d180e8"
+    },
+    {
+      "block_id": "p39-b15",
+      "page": 39,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        78.0,
+        582.0,
+        467.0,
+        845.0
+      ],
+      "pixel_box": [
+        78,
+        582,
+        467,
+        845
+      ],
+      "width": 389,
+      "height": 263,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p39-b15.png",
+      "sha256": "8991559e238cdc1b5f77300f6d192ef6f86e14bef385b727818a268eb9e60202"
+    },
+    {
+      "block_id": "p39-b17",
+      "page": 39,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        507.0,
+        618.0,
+        869.0,
+        848.0
+      ],
+      "pixel_box": [
+        507,
+        618,
+        869,
+        848
+      ],
+      "width": 362,
+      "height": 230,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p39-b17.png",
+      "sha256": "095e1eb405eedcd75c8fe747407e6362493e6afd085ccc80d90110ef3994a378"
+    },
+    {
+      "block_id": "p39-b24",
+      "page": 39,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        78.0,
+        1068.0,
+        448.0,
+        1327.0
+      ],
+      "pixel_box": [
+        78,
+        1068,
+        448,
+        1327
+      ],
+      "width": 370,
+      "height": 259,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p39-b24.png",
+      "sha256": "f6dc57aa35f22b83f486b76ed9c73fcaa83a0d247d557c0227b3ca70d049f9fb"
+    },
+    {
+      "block_id": "p42-b3",
+      "page": 42,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1312.0,
+        906.0,
+        2229.0,
+        1741.0
+      ],
+      "pixel_box": [
+        1312,
+        906,
+        2229,
+        1741
+      ],
+      "width": 917,
+      "height": 835,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p42-b3.png",
+      "sha256": "3fb562393620c90c5a0e241c83633006321e616d5035560d182d59fd7d594159"
+    },
+    {
+      "block_id": "p42-b6",
+      "page": 42,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        2976.0,
+        936.0,
+        3698.0,
+        1148.0
+      ],
+      "pixel_box": [
+        2976,
+        936,
+        3698,
+        1148
+      ],
+      "width": 722,
+      "height": 212,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p42-b6.png",
+      "sha256": "3f45df121a1bcbb14af85d5846f2a59f82df98dab40236de5859176faa3499a3"
+    },
+    {
+      "block_id": "p42-b9",
+      "page": 42,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        697.0,
+        2551.0,
+        2791.0,
+        3262.0
+      ],
+      "pixel_box": [
+        697,
+        2551,
+        2791,
+        3262
+      ],
+      "width": 2094,
+      "height": 711,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p42-b9.png",
+      "sha256": "f1750c6272d895295935ff0af43c14ef5cdfc8986a9c2006a56940474de257e0"
+    },
+    {
+      "block_id": "p42-b11",
+      "page": 42,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        2922.0,
+        2390.0,
+        3733.0,
+        3085.0
+      ],
+      "pixel_box": [
+        2922,
+        2390,
+        3733,
+        3085
+      ],
+      "width": 811,
+      "height": 695,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p42-b11.png",
+      "sha256": "75a1f72fcbdcef4f56860391f0176e358c6109588293238304aea4b9d414d9a6"
+    },
+    {
+      "block_id": "p42-b15",
+      "page": 42,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        1762.0,
+        4367.0,
+        2806.0,
+        5303.0
+      ],
+      "pixel_box": [
+        1762,
+        4367,
+        2806,
+        5303
+      ],
+      "width": 1044,
+      "height": 936,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p42-b15.png",
+      "sha256": "108b54dfb64f5b72000515ad800e1963e53a89f336a13d920901256dc3b19e2d"
+    },
+    {
+      "block_id": "p45-b9",
+      "page": 45,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        630.0,
+        657.0,
+        1094.0,
+        1250.0
+      ],
+      "pixel_box": [
+        630,
+        657,
+        1094,
+        1250
+      ],
+      "width": 464,
+      "height": 593,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p45-b9.png",
+      "sha256": "e926f4a22ac4a6266a94d85b40f6027f2ca6c19bec9a073b72fec951b8465ceb"
+    },
+    {
+      "block_id": "p46-b7",
+      "page": 46,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        109.0,
+        1051.0,
+        565.0,
+        1438.0
+      ],
+      "pixel_box": [
+        109,
+        1051,
+        565,
+        1438
+      ],
+      "width": 456,
+      "height": 387,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p46-b7.png",
+      "sha256": "86886d062e1dc86c8c8917ea8d6f33c2f5a2934540724f2542c8d87b935d305d"
+    },
+    {
+      "block_id": "p47-b10",
+      "page": 47,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        103.0,
+        1131.0,
+        576.0,
+        1462.0
+      ],
+      "pixel_box": [
+        103,
+        1131,
+        576,
+        1462
+      ],
+      "width": 473,
+      "height": 331,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p47-b10.png",
+      "sha256": "7bdded3ed92699af7904819c0a50340348ed6c244172e8cfcf6a8fc161e8f8cb"
+    },
+    {
+      "block_id": "p48-b2",
+      "page": 48,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        114.0,
+        213.0,
+        583.0,
+        492.0
+      ],
+      "pixel_box": [
+        114,
+        213,
+        583,
+        492
+      ],
+      "width": 469,
+      "height": 279,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p48-b2.png",
+      "sha256": "0c84e9777971ae4567963188f0619c33244e6757c2cefd7b187a9f511a9f2f4f"
+    },
+    {
+      "block_id": "p48-b5",
+      "page": 48,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        616.0,
+        216.0,
+        1084.0,
+        475.0
+      ],
+      "pixel_box": [
+        616,
+        216,
+        1084,
+        475
+      ],
+      "width": 468,
+      "height": 259,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p48-b5.png",
+      "sha256": "907596acda7ab125db55e200908c3c4310de021d6fdcbbf6124160dcbc582618"
+    },
+    {
+      "block_id": "p50-b6",
+      "page": 50,
+      "status": "CROP_GENERATED",
+      "bbox_source": [
+        122.0,
+        1160.0,
+        934.0,
+        1428.0
+      ],
+      "pixel_box": [
+        122,
+        1160,
+        934,
+        1428
+      ],
+      "width": 812,
+      "height": 268,
+      "asset": "D:\\workspace\\ai_workspace\\falconest-data\\tmp\\image-crop-fallbacks\\paddle-vllm-cpu-layout-holdout50-20260806\\p50-b6.png",
+      "sha256": "afe4d85fb2753c210a201c7b63a713742dae92f0ff35e6917412489db130a0de"
+    }
+  ],
+  "score_eligible": false,
+  "primary_semantics_changed": false,
+  "claim_boundary": "Crops are visual source-PDF evidence derived from the existing image bbox. They do not describe image content, repair OCR, change copy text, or establish image semantic accuracy; Human Gold remains required."
+}

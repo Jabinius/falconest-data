@@ -1,0 +1,14 @@
+schema_version: "1.0"
+formula:
+  require_balanced_delimiters: true
+  use_katex_if_available: true
+text:
+  replacement_character_warning: 1
+  short_sentence_words: 4
+  long_sentence_words: 70
+comparison:
+  performance_regression_warning_ratio: 1.5
+  require_equal_source_sha256: true
+reports:
+  root: benchmarks/validation/reports
+  render_scale: 1.25

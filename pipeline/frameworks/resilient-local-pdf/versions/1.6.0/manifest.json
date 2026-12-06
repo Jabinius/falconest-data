@@ -1,0 +1,41 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.6.0",
+    "status":  "development-docling-primary-not-promoted",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "disabled-during-measured-inference"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA for Docling and optional Paddle formula specialist; CPU fallbacks remain available"
+                 },
+    "modes":  [
+                  "docling-primary-safe-fallback",
+                  "docling-primary-formula-specialist"
+              ],
+    "default_mode":  "docling-primary-safe-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "pdf-object-layer"
+                ],
+    "offline":  true,
+    "selection_contract":  {
+                               "semantic_primary":  "docling@2.115.0/standard-accurate",
+                               "first_fallback":  "opendataloader-pdf@2.5.0/local-fast",
+                               "portable_fallback":  "native-pdf-object@1.0.0/born-digital-safe",
+                               "formula_specialist":  "paddleocr-vl@3.7.0/paddle-vl-vllm",
+                               "specialist_replaces_primary_automatically":  false,
+                               "gold_used_at_runtime":  false
+                           },
+    "compatibility_note":  "Development candidate created after the sealed OmniDocBench round-1 result. It must not be scored on that opened holdout and is not promoted until a new frozen unseen evaluation and an actual 100-page budget run pass."
+}

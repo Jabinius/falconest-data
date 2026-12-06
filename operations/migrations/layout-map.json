@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "migration": "four-business-directories",
+  "created_at": "2026-08-07T00:00:00Z",
+  "business_roots": [
+    "pipeline",
+    "benchmarks",
+    "worker",
+    "operations"
+  ],
+  "infrastructure_exceptions": [
+    ".git",
+    ".venv",
+    ".runtime",
+    ".work",
+    ".pytest_cache",
+    ".agents"
+  ],
+  "moved_roots": {
+    "frameworks": "pipeline/frameworks",
+    "models": "pipeline/models",
+    "admin_api": "operations/admin_api",
+    "web-admin": "operations/web-admin",
+    "doc": "operations/docs",
+    "protocols": "worker/protocols",
+    "validation": "benchmarks/validation",
+    "output": "pipeline/data/output",
+    "b": "benchmarks/legacy",
+    "tmp": "operations/data/tmp",
+    "tests": "operations/tests",
+    "scripts": "operations/tools"
+  },
+  "split_roots": {
+    "config": {
+      "worker*.yaml": "worker/config",
+      "admin.env.example": "operations/config",
+      "frameworks.yaml": "pipeline/config",
+      "validation.yaml": "benchmarks/configs",
+      "platform-preflight": "pipeline/config/platform-preflight"
+    },
+    "data": {
+      "admin": "operations/data/admin",
+      "archive": "operations/data/archive",
+      "input": "pipeline/data/input",
+      "runs": "pipeline/data/runs",
+      "worker": "worker/data"
+    }
+  },
+  "hash_policy": {
+    "source_and_model_hashes": "Preserved in existing manifest.json/model-integrity.json files.",
+    "migration_hashes": "Newly generated manifests and evaluation reports must record SHA-256; generated caches are not duplicated."
+  },
+  "deletions": [],
+  "compatibility": {
+    "worker_module": "worker",
+    "runtime_module": "pipeline",
+    "legacy_root_wrappers": "Kept as files where needed; no legacy business implementations remain.",
+    "junctions": {
+      "frameworks": "pipeline/frameworks",
+      "admin_api": "operations/admin_api",
+      "scripts": "operations/tools",
+      "tests": "operations/tests",
+      "output": "pipeline/data/output",
+      "web-admin": "operations/web-admin",
+      "operations/benchmarks": "benchmarks",
+      "operations/frameworks": "pipeline/frameworks",
+      "operations/models": "pipeline/models",
+      "operations/pipeline": "compatibility-only adapter and schema paths",
+      "operations/worker": "worker"
+    },
+    "policy": "Junctions contain no business implementation and exist only for legacy tests, package-manager links, and documented entrypoint compatibility; migration reports retain the target paths and hashes."
+  }
+}

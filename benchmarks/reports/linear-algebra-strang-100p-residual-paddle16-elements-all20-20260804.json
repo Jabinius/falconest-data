@@ -1,0 +1,863 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+  "created_at": "2026-08-04T05:36:49.098407+00:00",
+  "framework": "paddleocr-vl",
+  "version": "1.6",
+  "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "mode": "isolated-vllm-residual-elements",
+  "endpoint": "http://paddle-vllm:8118/v1",
+  "input_count": 20,
+  "inputs": [
+    {
+      "job_id": "p0008-residual-formula-001",
+      "block_id": "p8-b7",
+      "page": 8,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0008-residual-formula-001.png",
+      "sha256": "214ea661457223b928db2211ca09f4a65a2d90599dbac0e68a483c5ddbb9506c"
+    },
+    {
+      "job_id": "p0017-residual-formula-002",
+      "block_id": "p17-b2",
+      "page": 17,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0017-residual-formula-002.png",
+      "sha256": "e3dad4d4a48a333ddeafe48478bceeb26c5a0258756760efe3b28c5b67e612da"
+    },
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0027-residual-image-semantics-003.png",
+      "sha256": "c9003a7a8e0e8cd917f462640eee6558f81e05205b4e0e170344b86e3408f62a"
+    },
+    {
+      "job_id": "p0032-residual-image-semantics-004",
+      "block_id": "p32-b9",
+      "page": 32,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0032-residual-image-semantics-004.png",
+      "sha256": "3c23bd68b27670ecaa4e65f26552962f765715471e2c9decd5e292c16db29327"
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-005",
+      "block_id": "p33-b6",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0033-residual-image-semantics-005.png",
+      "sha256": "e0614393965850df03294c30231ff0b0daaba89d2fd3d5aad1e4387a8ade573c"
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-006",
+      "block_id": "p33-b7",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0033-residual-image-semantics-006.png",
+      "sha256": "e288aae53d3439abb9fb7d6b17bfd99c0682fd4bc20dd06cbcce7dc194bf1d01"
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-007",
+      "block_id": "p34-b1",
+      "page": 34,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0034-residual-image-semantics-007.png",
+      "sha256": "2c223f3d40c6db7d63b75c6a2546911e827f4f43e9fdcfb526a5e6a46652a229"
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-008",
+      "block_id": "p34-b4",
+      "page": 34,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0034-residual-image-semantics-008.png",
+      "sha256": "05a00a5905541c122b980ef3ce47c7910b60dece34ad7b1e50e52ce5b5cfb371"
+    },
+    {
+      "job_id": "p0036-residual-image-semantics-009",
+      "block_id": "p36-b12",
+      "page": 36,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0036-residual-image-semantics-009.png",
+      "sha256": "3d0cd3649197074075258b07f68f6697974242b603a8f741e15941186f3b5035"
+    },
+    {
+      "job_id": "p0046-residual-image-semantics-010",
+      "block_id": "p46-b1",
+      "page": 46,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0046-residual-image-semantics-010.png",
+      "sha256": "9f70c0c4fb322b5fc62b565cced6acf4366461f11f065f5509fe4e06321618f7"
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-011",
+      "block_id": "p47-b19",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0047-residual-image-semantics-011.png",
+      "sha256": "12ce30c790a0e7caf7f50df26e2a55433bb08bd410f142d5ade443f0bd32177b"
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "block_id": "p47-b21",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0047-residual-image-semantics-012.png",
+      "sha256": "df21f7dbf64a3c01700a5e32e97ae84627a47ae592cae3dc60cb7d80c8a37e08"
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-013",
+      "block_id": "p59-b17",
+      "page": 59,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0059-residual-image-semantics-013.png",
+      "sha256": "2da8276a1b733343b89075609b88774e4ed0be343cf67b7dc169d9ac8e6f7699"
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-014",
+      "block_id": "p59-b19",
+      "page": 59,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0059-residual-image-semantics-014.png",
+      "sha256": "bfa2b2e143b389ecc2843da09a78de619f3a841523035373ee1599087f7d9f78"
+    },
+    {
+      "job_id": "p0080-residual-image-semantics-015",
+      "block_id": "p80-b5",
+      "page": 80,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0080-residual-image-semantics-015.png",
+      "sha256": "c0ef77d2ac724b6febb976bd6200c8e9185bdb6f1de402eaf0e48ab2726d2435"
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-016",
+      "block_id": "p81-b1",
+      "page": 81,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0081-residual-image-semantics-016.png",
+      "sha256": "844e8197d5bde0f17735a9a2398b1ef7951b740703ef4d59d106f312170ab2b6"
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-017",
+      "block_id": "p81-b2",
+      "page": 81,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0081-residual-image-semantics-017.png",
+      "sha256": "540be0ea5d6aed59e7290c5bbb51633d91634833be917727880fd7c356fbb327"
+    },
+    {
+      "job_id": "p0082-residual-image-semantics-018",
+      "block_id": "p82-b2",
+      "page": 82,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0082-residual-image-semantics-018.png",
+      "sha256": "02b4104189cefec929fa46d4fbe9c6e37b877fd55edee2c9e0d366e1a3710b97"
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-019",
+      "block_id": "p87-b2",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0087-residual-image-semantics-019.png",
+      "sha256": "6dcaf31514bbf96ec524a53ac392a4a59e3b766c7e305e3995ca1ffa2433ae3a"
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-020",
+      "block_id": "p87-b3",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v1-20260804/crops/p0087-residual-image-semantics-020.png",
+      "sha256": "57258bfd9035b3545abb20111b543fbea71f4836503dbfec03f44a2df8273d2e"
+    }
+  ],
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "automatic_replacement_performed": false,
+  "results": [
+    {
+      "job_id": "p0008-residual-formula-001",
+      "block_id": "p8-b7",
+      "page": 8,
+      "role": "residual-formula",
+      "sha256": "214ea661457223b928db2211ca09f4a65a2d90599dbac0e68a483c5ddbb9506c",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.42143525799474446,
+          "content": "\\[|A||B|=(a d-b c)(\\mathfrak{p}-q r)=(a p+b r)\\mathfrak{c}q+d s)-(a q+b s)(c p+d r)=|A B|.\\]",
+          "usage": {
+            "prompt_tokens": 221,
+            "total_tokens": 274,
+            "completion_tokens": 53,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0017-residual-formula-002",
+      "block_id": "p17-b2",
+      "page": 17,
+      "role": "residual-formula",
+      "sha256": "e3dad4d4a48a333ddeafe48478bceeb26c5a0258756760efe3b28c5b67e612da",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 1.8772822009996162,
+          "content": "\\[\\begin{array}{|c|c|c|c|c|c|c|c|c|}\\hline{a_{11}}&{a_{12}}&{a_{13}}&{=}&{\\left|\\begin{array}{l l l}{a_{11}}&{}&{}&{}\\\\ {}&{a_{22}}&{}&{}\\\\ {}&{}&{a_{33}}&{+}\\\\ \\end{array}\\right|&{a_{12}}&{+}&{\\left|\\begin{array}{l l l}{a_{13}}&{}&{}&{}\\\\ {}&{a_{21}}&{}&{}\\\\ {}&{}&{a_{32}}&{+}\\\\ \\end{array}\\right|}\\\\ {a_{21}}&{a_{22}}&{a_{23}}&{=}&{a_{22}}&{+}&{a_{23}}&{+}&{a_{21}}\\\\ {a_{31}}&{a_{32}}&{a_{33}}&{}&{a_{33}}&{+}&{a_{31}}&{+}&{a_{32}}\\\\ \\end{array}\\right|}\\\\ \\hline{\\mathrm{S i x~t e r m s}}&{}&{}&{+}&{\\left|\\begin{array}{l l l}{a_{11}}&{}&{}&{}\\\\ {}&{a_{23}}&{}&{+}\\\\ {}&{a_{32}}&{}&{+}\\\\ \\end{array}\\right|}&{a_{12}}&{+}&{\\left|\\begin{array}{l l l}{a_{13}}&{}&{}&{}\\\\ {}&{a_{22}}&{}&{+}\\\\ {}&{}&{a_{33}}&{+}\\\\ \\end{array}\\right|}\\\\ \\end{array}.\\]",
+          "usage": {
+            "prompt_tokens": 877,
+            "total_tokens": 1320,
+            "completion_tokens": 443,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "sha256": "c9003a7a8e0e8cd917f462640eee6558f81e05205b4e0e170344b86e3408f62a",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.3022594959984417,
+          "content": "D | Number of Explainable Particles\n1 | 1\n2 | 2\n3 | 3\n1 | 1\n2 | 2\n4 | 4\n5 | 5\n7 | 7\n8 | 8\n9 | 9\n7 | 7\n8 | 8",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 657,
+            "completion_tokens": 70,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2039119019973441,
+          "content": "Explain without determinants why this particular matrix is or is not invertible.",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 603,
+            "completion_tokens": 16,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0032-residual-image-semantics-004",
+      "block_id": "p32-b9",
+      "page": 32,
+      "role": "residual-image-semantics",
+      "sha256": "3c23bd68b27670ecaa4e65f26552962f765715471e2c9decd5e292c16db29327",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 1.4656288199985283,
+          "content": "Variable | x_1 | x_2 | x_3\n(x₁, y₁) | (10000000, 10000000) | (10000000, 10000000) | (10000000, 10000000)\n(x₂, y₂) | (10000000, 10000000) | (10000000, 10000000) | (10000000, 10000000)\n(x₃, y₃) | (10000000, 10000000) | (10000000, 10000000) | (10000000, 10000000)\n(x₀, 0) | (10000000, 10000000) | (10000000, 10000000) | (10000000, 10000000)\n(x₁, y₁) | (10000000, 10000000) | (10000000, 10000000) | (10000000, 10000000)",
+          "usage": {
+            "prompt_tokens": 657,
+            "total_tokens": 1044,
+            "completion_tokens": 387,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.24591317900194554,
+          "content": "\\((x_{2}, y_{2})\\)\n\n\\((x_{1}, y_{1})\\)\n\n\\((x_{2}, y_{2})\\)\n\n\\((0, 0)\\)\n\n\\((x_{1}, y_{1})\\)\n\n\\((0, 0)\\)",
+          "usage": {
+            "prompt_tokens": 657,
+            "total_tokens": 728,
+            "completion_tokens": 71,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-005",
+      "block_id": "p33-b6",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "sha256": "e0614393965850df03294c30231ff0b0daaba89d2fd3d5aad1e4387a8ade573c",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.527148840999871,
+          "content": "Point | (x₁, y₁) | (x₂, y₂)\n1 | (1.0) | (1.0)\n2 | (2.0) | (3.0)\n3 | (3.0) | (1.0)\n4 | (1.0) | (2.0)\n5 | (1.0) | (4.0)",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 330,
+            "completion_tokens": 96,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.1574778529975447,
+          "content": "\\((x_{2}, y_{2})\\)\n\n(0,0) \\((x_{1}, y_{1})\\)",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 264,
+            "completion_tokens": 30,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0033-residual-image-semantics-006",
+      "block_id": "p33-b7",
+      "page": 33,
+      "role": "residual-image-semantics",
+      "sha256": "e288aae53d3439abb9fb7d6b17bfd99c0682fd4bc20dd06cbcce7dc194bf1d01",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2615640770018217,
+          "content": "Point | X | Y\n(1, 0) | 0 | 0\n(2, 1) | 1 | 1\n(3, 2) | 2 | 2\n(4, 3) | 3 | 3",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 292,
+            "completion_tokens": 58,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.07321984299778705,
+          "content": "(1,3)\n(0,0)\n(4,1)",
+          "usage": {
+            "prompt_tokens": 234,
+            "total_tokens": 252,
+            "completion_tokens": 18,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-007",
+      "block_id": "p34-b1",
+      "page": 34,
+      "role": "residual-image-semantics",
+      "sha256": "2c223f3d40c6db7d63b75c6a2546911e827f4f43e9fdcfb526a5e6a46652a229",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 4.205250122002326,
+          "content": "Variable | Area\nFull area | `tA`\n`(x1, y1)` | `(x1, y1)`\n`(tx1, ty1)` | `(x1, ty1)`\n`(x2, y2)` | `(x2, y2)`\n`(0, 0)` | `(0, 0)`\n`(x1, y1)` | `(x1, y1)`\n`(x1, y1)` | `(x1, x1)`\n`(x1, x1)` | `(x1, x1)`\n`(x1, x1)` | `(x1, x1)`\n`(x1, x1)` | `(x1, x1)`\n`(x1, x1)` | `(x1, x1)`\n`(x1, x1)` | `(x1, x1)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n`(0, 0)` | `(0, 0)`\n",
+          "usage": {
+            "prompt_tokens": 1245,
+            "total_tokens": 2269,
+            "completion_tokens": 1024,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2791595770031563,
+          "content": "Dotted area = Solid area = A + A'\n\nFull area = tA\n\n(x1, y1) (tx1, ty1) (x2, y2) (A) (x1, y1) (x1 + x1', y1 + y1')\n\n(0, 0)",
+          "usage": {
+            "prompt_tokens": 1245,
+            "total_tokens": 1318,
+            "completion_tokens": 73,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0034-residual-image-semantics-008",
+      "block_id": "p34-b4",
+      "page": 34,
+      "role": "residual-image-semantics",
+      "sha256": "05a00a5905541c122b980ef3ce47c7910b60dece34ad7b1e50e52ce5b5cfb371",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.4267892190036946,
+          "content": "Item | Value\n(a31, a32, a33) |  \nvolume of box | 1\ndeterminant | y\n(a11, a12, a13) |  \nx | 4\n(a21, a22, a23) |  ",
+          "usage": {
+            "prompt_tokens": 1013,
+            "total_tokens": 1082,
+            "completion_tokens": 69,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.16196873000444612,
+          "content": "(a_{31}, a_{32}, a_{33})\n\nvolume of box\n= | determinant |\n(a_{11}, a_{12}, a_{13})",
+          "usage": {
+            "prompt_tokens": 1013,
+            "total_tokens": 1057,
+            "completion_tokens": 44,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0036-residual-image-semantics-009",
+      "block_id": "p36-b12",
+      "page": 36,
+      "role": "residual-image-semantics",
+      "sha256": "3d0cd3649197074075258b07f68f6697974242b603a8f741e15941186f3b5035",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.22110888300085207,
+          "content": "i x j | Rule | your right thumb when the fingers curl from u to v.\nj |   | 0\nk |   | 0\nu | 0 | 0",
+          "usage": {
+            "prompt_tokens": 553,
+            "total_tokens": 594,
+            "completion_tokens": 41,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2523010310032987,
+          "content": "\\(i \\times j = k\\)\n\n\\(\\begin{vmatrix} i & j & k \\\\ 1 & 0 & 0 \\\\ 0 & 1 & 0 \\end{vmatrix} = k\\)\n\nRule \\(u \\times v\\) points along your right thumb when the fingers curl from u to v.",
+          "usage": {
+            "prompt_tokens": 553,
+            "total_tokens": 626,
+            "completion_tokens": 73,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0046-residual-image-semantics-010",
+      "block_id": "p46-b1",
+      "page": 46,
+      "role": "residual-image-semantics",
+      "sha256": "9f70c0c4fb322b5fc62b565cced6acf4366461f11f065f5509fe4e06321618f7",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 4.027618275998975,
+          "content": "λ | A | x₁ | x₂\n1 | (1)²x₁ | x₁ = 1 | x₂ = .5\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [0, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₁x₂ | x₂ = [0, .4]\n1 | (1)²x₁ | x₁ = λ₁x₁ | x₂ = [1, .4]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x₂ | x₂ = [1, .5]\n1 | (1)²x₁ | x₁ = λ₂x₁ | x₂ = [1, .6]\n1 | (1)²x₁ | x₂ = λ₂x",
+          "usage": {
+            "prompt_tokens": 1261,
+            "total_tokens": 2285,
+            "completion_tokens": 1024,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.6656325740041211,
+          "content": "$$\\lambda = 1 \\quad Ax_1 = x_1 = \\begin{bmatrix} .6 \\\\ .4 \\end{bmatrix} \\quad \\lambda^2 = 1 \\quad A^2x_1 = (1)^2x_1$$\n$$\\lambda = .5 \\quad Ax_2 = \\lambda_2x_2 = \\begin{bmatrix} .5 \\\\ -.5 \\end{bmatrix} \\quad A^2x_2 = (.5)^2x_2 = \\begin{bmatrix} .25 \\\\ -.25 \\end{bmatrix}$$\n$$x_2 = \\begin{bmatrix} 1 \\\\ -1 \\end{bmatrix} \\quad Ax = \\lambda x$$",
+          "usage": {
+            "prompt_tokens": 1261,
+            "total_tokens": 1419,
+            "completion_tokens": 158,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-011",
+      "block_id": "p47-b19",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "sha256": "12ce30c790a0e7caf7f50df26e2a55433bb08bd410f142d5ade443f0bd32177b",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 3.787321426003473,
+          "content": "Item | X-coordinate | Y-coordinate\nPoint | 0 | 0\nPoint | 100 | 0\nPoint | 200 | 100\nPoint | 300 | 200\nPoint | 400 | 300\nPoint | 500 | 400\nPoint | 600 | 500\nPoint | 700 | 600\nPoint | 800 | 700\nPoint | 900 | 800\nPoint | 1000 | 900\nPoint | 1100 | 1000\nPoint | 1200 | 1100\nPoint | 1300 | 1200\nPoint | 1400 | 1300\nPoint | 1500 | 1400\nPoint | 1600 | 1500\nPoint | 1700 | 1600\nPoint | 1800 | 1700\nPoint | 1900 | 1800\nPoint | 2000 | 1900\nPoint | 2100 | 2000\nPoint | 2200 | 2100\nPoint | 2300 | 2200\nPoint | 2400 | 2300\nPoint | 2500 | 2400\nPoint | 2600 | 2500\nPoint | 2700 | 2600\nPoint | 2800 | 2700\nPoint | 2900 | 2800\nPoint | 3000 | 2900\nPoint | 3100 | 3000\nPoint | 3200 | 3100\nPoint | 3300 | 3200\nPoint | 3400 | 3300\nPoint | 3500 | 3400\nPoint | 3600 | 3500\nPoint | 3700 | 3600\nPoint | 3800 | 3700\nPoint | 3900 | 3800\nPoint | 4000 | 3900\nPoint | 4100 | 4000\nPoint | 4200 | 4100\nPoint | 4300 | 4200\nPoint | 4400 | 4300\nPoint | 4500 | 4400\nPoint | 4600 | 4500\nPoint | 4700 | 4600\nPoint | 4800 | 4700\nPoint | 4900 | 4800\nPoint | 5000 | 4900\nPoint | 5100 | 5000\nPoint | 5200 | 5100\nPoint | 5300 | 5200\nPoint | 5400 | 5300\nPoint | 5500 | 5400\nPoint | 5600 | 5500\nPoint | 5700 | 5600\nPoint | 5800 | 5700\nPoint | 5900 | 5800\nPoint | 6000 | 5900\nPoint | 6100 | 6000\nPoint | 6200 | 6100\nPoint | 6300 | 6200\nPoint | 6400 | 6300\nPoint | 6500 | 6400\nPoint | 6600 | 6500\nPoint | 6700 | 6600\nPoint | 6800 | 6700\nPoint | 6900 | 6800\nPoint | 7000 | 6900\nPoint | 7100 | 7000\nPoint | 7200 | 7100\nPoint | 7300 | 7200\nPoint | 74",
+          "usage": {
+            "prompt_tokens": 233,
+            "total_tokens": 1257,
+            "completion_tokens": 1024,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.13253442499990342,
+          "content": "\\(x_2\\) \\(Px_1 = x_1\\)\n\\(Px_2 = 0x_2\\)\nProjection onto blue",
+          "usage": {
+            "prompt_tokens": 233,
+            "total_tokens": 266,
+            "completion_tokens": 33,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "block_id": "p47-b21",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "sha256": "df21f7dbf64a3c01700a5e32e97ae84627a47ae592cae3dc60cb7d80c8a37e08",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2563405309992959,
+          "content": "x_1 | x_2 | Reflection across line\n2.0 | 2.0 | 1.0\n4.0 | 4.0 | 0.0\n6.0 | 6.0 | -1.0",
+          "usage": {
+            "prompt_tokens": 338,
+            "total_tokens": 393,
+            "completion_tokens": 55,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.1568441060007899,
+          "content": "\\(x_{2}\\) \\(Rx_{1}=x_{1}\\)\nReflection across line \\(\\cdot Rx_{2}=-x_{2}\\)",
+          "usage": {
+            "prompt_tokens": 338,
+            "total_tokens": 373,
+            "completion_tokens": 35,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-013",
+      "block_id": "p59-b17",
+      "page": 59,
+      "role": "residual-image-semantics",
+      "sha256": "2da8276a1b733343b89075609b88774e4ed0be343cf67b7dc169d9ac8e6f7699",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 3.9570395709961304,
+          "content": "Parameter | Value\ny-coordinate (x or y) | 0\nx-coordinate (x1 or y2) | 0\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.2\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.8\nx-coordinate (x1 or y2) | 0.8\ny-coordinate (x1 or y2) | 0.3\nx-coordinate (x1 or y2) | 0.3\ny-coordinate (x1 or y2) | 0.7\nx-coordinate (x1 or y2) | 0.7\ny-",
+          "usage": {
+            "prompt_tokens": 349,
+            "total_tokens": 1373,
+            "completion_tokens": 1024,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.3406231650005793,
+          "content": "\\(y = (0, 1)\\)\n\n\\(A = \\begin{bmatrix} 0.8 & 0.3 \\\\ 0.2 & 0.7 \\end{bmatrix}\\)\n\n\\(Ay = (0.3, 0.7)\\)\n\n\\(Ax = (0.8, 0.2)\\)\n\n\\(x = (1, 0)\\)",
+          "usage": {
+            "prompt_tokens": 349,
+            "total_tokens": 439,
+            "completion_tokens": 90,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0059-residual-image-semantics-014",
+      "block_id": "p59-b19",
+      "page": 59,
+      "role": "residual-image-semantics",
+      "sha256": "bfa2b2e143b389ecc2843da09a78de619f3a841523035373ee1599087f7d9f78",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 3.845934896999097,
+          "content": "Object | x-coordinate | y-coordinate\nEllipse | 1.0 | 0.0\nCircle | 1.0 | 0.0\nEllipse of x's | 0.0 | 1.0\nEllipse of x's | 0.0 | -1.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | 0.0 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | 0.5 | 0.0\nEllipse of x's | 0.0 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -0.5 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -0.5 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | 0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | 0.5\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.0\nEllipse of x's | -1.0 | -0.5\nCircle of x's | 0.0 | 0.5\nEllipse of x's | -1.0 | 0.0\nCircle of x's | 0.0 | 0.",
+          "usage": {
+            "prompt_tokens": 463,
+            "total_tokens": 1487,
+            "completion_tokens": 1024,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.19679745500616264,
+          "content": "\\(Ax_{1} = x_{1}\\)\n\\(Ax_{2} = 0.5x_{2}\\)\nellipse of \\(Ax^{\\prime}\\)'s circle of \\(x^{\\prime}\\)'s\nAx lines up with x at eigenvectors",
+          "usage": {
+            "prompt_tokens": 463,
+            "total_tokens": 520,
+            "completion_tokens": 57,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0080-residual-image-semantics-015",
+      "block_id": "p80-b5",
+      "page": 80,
+      "role": "residual-image-semantics",
+      "sha256": "c0ef77d2ac724b6febb976bd6200c8e9185bdb6f1de402eaf0e48ab2726d2435",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.40893931099708425,
+          "content": "Parameter | Value\nTime | t\nTime Interval | t = 0 to 2π\nLocation | (0, 0)\nRegion | [cos t, γ'∥]\nRegion | [γ₀, γ'₀]\nRegion | [Z₀, Z₃₂]",
+          "usage": {
+            "prompt_tokens": 1113,
+            "total_tokens": 1187,
+            "completion_tokens": 74,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.5636303619976388,
+          "content": "$$\n\\begin{bmatrix}\n\\cos t \\\\\n-\\sin t\n\\end{bmatrix}\n\\quad \\begin{array}{c}\ny' \\uparrow \\\\\nt = 2\\pi \\\\\nt = 0 \\\\\ny\n\\end{array}\n\\quad \\begin{array}{c}\nY_0 \\\\\nZ_0\n\\end{array}\n\\quad \\begin{bmatrix}\nY_{32} \\\\\nZ_{32}\n\\end{bmatrix}\n$$",
+          "usage": {
+            "prompt_tokens": 1113,
+            "total_tokens": 1228,
+            "completion_tokens": 115,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-016",
+      "block_id": "p81-b1",
+      "page": 81,
+      "role": "residual-image-semantics",
+      "sha256": "844e8197d5bde0f17735a9a2398b1ef7951b740703ef4d59d106f312170ab2b6",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 3.3145839179996983,
+          "content": "X | Y\n0 | 0\n5 | 5\n10 | 10\n15 | 15\n20 | 20\n25 | 25\n30 | 30\n35 | 35\n40 | 40\n45 | 45\n50 | 50\n55 | 55\n60 | 60\n65 | 65\n70 | 70\n75 | 75\n80 | 80\n85 | 85\n90 | 90\n95 | 95\n100 | 100\n105 | 105\n110 | 110\n115 | 115\n120 | 120\n125 | 125\n130 | 130\n135 | 135\n140 | 140\n145 | 145\n150 | 150\n155 | 155\n160 | 160\n165 | 165\n170 | 170\n175 | 175\n180 | 180\n185 | 185\n190 | 190\n195 | 195\n200 | 200\n205 | 205\n210 | 210\n215 | 215\n220 | 220\n225 | 225\n230 | 230\n235 | 235\n240 | 240\n245 | 245\n250 | 250\n255 | 255\n260 | 260\n265 | 265\n270 | 270\n275 | 275\n280 | 280\n285 | 285\n290 | 290\n295 | 295\n300 | 300\n305 | 305\n310 | 310\n315 | 315\n320 | 320\n325 | 325\n330 | 330\n335 | 335\n340 | 340\n345 | 345\n350 | 350\n355 | 355\n360 | 360\n365 | 365\n370 | 370\n375 | 375\n380 | 380\n385 | 385\n390 | 390\n395 | 395\n400 | 400\n405 | 405\n410 | 410\n415 | 415\n420 | 420\n425 | 425\n430 | 430\n435 | 435\n440 | 440\n445 | 445\n450 | 450\n455 | 455\n460 | 460\n465 | 465\n470 | 470\n475 | 475\n480 | 480\n485 | 485\n490 | 490\n495 | 495\n500 | 500",
+          "usage": {
+            "prompt_tokens": 559,
+            "total_tokens": 1428,
+            "completion_tokens": 869,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.13214552600402385,
+          "content": "\\(\\left[ Y_{0} \\right] Z_{0}\\)\n\n\\(\\left[ Y_{32} \\right] Z_{32}\\)",
+          "usage": {
+            "prompt_tokens": 559,
+            "total_tokens": 596,
+            "completion_tokens": 37,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0081-residual-image-semantics-017",
+      "block_id": "p81-b2",
+      "page": 81,
+      "role": "residual-image-semantics",
+      "sha256": "540be0ea5d6aed59e7290c5bbb51633d91634833be917727880fd7c356fbb327",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.8648802859970601,
+          "content": "X | Y | Z\n0 | 0 | 0\n1 | 1 | 1\n2 | 2 | 2\n3 | 3 | 3\n4 | 4 | 4\n5 | 5 | 5\n6 | 6 | 6\n7 | 7 | 7\n8 | 8 | 8\n9 | 9 | 9\n10 | 10 | 10\n11 | 11 | 11\n12 | 12 | 12\n13 | 13 | 13\n14 | 14 | 14\n15 | 15 | 15\n16 | 16 | 16\n17 | 17 | 17\n18 | 18 | 18\n19 | 19 | 19\n20 | 20 | 20",
+          "usage": {
+            "prompt_tokens": 1147,
+            "total_tokens": 1354,
+            "completion_tokens": 207,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2032485439995071,
+          "content": "\\(\\left[\\begin{array}{c} Y_{32} \\\\ Z_{32}\\end{array}\\right]\\)\n\n\\(\\left[\\begin{array}{c} Y_{0} \\\\ Z_{0}\\end{array}\\right]\\)",
+          "usage": {
+            "prompt_tokens": 1147,
+            "total_tokens": 1204,
+            "completion_tokens": 57,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0082-residual-image-semantics-018",
+      "block_id": "p82-b2",
+      "page": 82,
+      "role": "residual-image-semantics",
+      "sha256": "02b4104189cefec929fa46d4fbe9c6e37b877fd55edee2c9e0d366e1a3710b97",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.6906621509988327,
+          "content": "Category | D\nboth Re l < 0 stable | 0\nboth Re λ > 0 unstable | 0\nboth λ > 0 unstable trace T | 0\n[0, 2] [-1, -3] | -1\n[0, 5] [-6, 4] | 4\n[0, 7] | -7\n[7, 0] | neutral",
+          "usage": {
+            "prompt_tokens": 1021,
+            "total_tokens": 1110,
+            "completion_tokens": 89,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.4073349949976546,
+          "content": "determinant $D$\n\nboth Re $\\lambda < 0$ both Re $\\lambda > 0$\nstable\n\nboth $\\lambda < 0$ and $T^{2} = 4D$\nstable\n\nboth $\\lambda > 0$\nunstable\ntrace $T$\n\n$0 - 1$\n$2 - 3$\n$0 - 4$\n$5 - 6$\n$0 - 7$\n$7 - 0$\nstable",
+          "usage": {
+            "prompt_tokens": 1021,
+            "total_tokens": 1130,
+            "completion_tokens": 109,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-019",
+      "block_id": "p87-b2",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "sha256": "6dcaf31514bbf96ec524a53ac392a4a59e3b766c7e305e3995ca1ffa2433ae3a",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.2318258080049418,
+          "content": "t | Value\n0 | 0\n1 | 0\n2 | 1\n3 | 0\n4 | 0",
+          "usage": {
+            "prompt_tokens": 413,
+            "total_tokens": 442,
+            "completion_tokens": 29,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.0768807900021784,
+          "content": "t = 0\nt > 0\n0 1 2 3 4",
+          "usage": {
+            "prompt_tokens": 413,
+            "total_tokens": 433,
+            "completion_tokens": 20,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0087-residual-image-semantics-020",
+      "block_id": "p87-b3",
+      "page": 87,
+      "role": "residual-image-semantics",
+      "sha256": "57258bfd9035b3545abb20111b543fbea71f4836503dbfec03f44a2df8273d2e",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.1258482630000799,
+          "content": "t | Value\n0 | 0\n1 | 1\n2 | -3\n3 | 1\n4 | 0",
+          "usage": {
+            "prompt_tokens": 438,
+            "total_tokens": 467,
+            "completion_tokens": 29,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.07014660200366052,
+          "content": "t=0\n0 1 2 3 4\nt > 0",
+          "usage": {
+            "prompt_tokens": 438,
+            "total_tokens": 457,
+            "completion_tokens": 19,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Element outputs are independent review candidates. OCR/chart/formula syntax does not prove semantic equivalence and cannot automatically replace rich text.",
+  "elapsed_seconds": 35.61401061400102,
+  "output_health": {
+    "tasks": 38,
+    "completed": 38,
+    "failed": 0,
+    "empty": 0,
+    "replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_ADJUDICATION"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "policy_id": "olmocr-holdout-round1-resilient-v1.4-page-fusion",
+  "status": "FROZEN_BEFORE_HOLDOUT",
+  "frozen_at": "2026-08-04T02:01:49.3359569Z",
+  "holdout_opened": false,
+  "candidate": {
+    "framework": "resilient-local-pdf",
+    "version": "1.4.0",
+    "mode": "semantic-first-page-fusion",
+    "routing_signal": "pypdf native non-whitespace character count",
+    "scan_candidate_threshold_characters": 20,
+    "native_pages": "OpenDataLoader 2.5.0 local-fast",
+    "scan_candidate_pages": "PaddleOCR-VL 3.7.0 paddle-vl-vllm",
+    "fallback": "native-pdf-object 1.0.0 born-digital-safe",
+    "gold_used_for_routing": false
+  },
+  "selection_basis": {
+    "development_only": true,
+    "xfund_page_fusion_strict_recall": 0.7307,
+    "xfund_budgeted_specialist_strict_recall": 0.7914798206278026,
+    "budgeted_specialist_not_part_of_this_candidate": true,
+    "reason": "Version 1.4 is the latest fully integrated Gold-free page-routing adapter. The later budgeted GLM supplement remains a materialized development candidate and is intentionally excluded from holdout round 1."
+  },
+  "subset_manifest": "benchmarks/external/olmocr-bench/subset-21.json",
+  "subset_manifest_sha256": "e53c21e3a7bcd2db898fa99d85e583dcf2e10097fe60dd1312396526cf180bbb",
+  "holdout_ids_sha256": "debf55e26e47ea410f3a364aa8ca8be9db8567f99efd054a8158accb1404c4ff",
+  "expected": {
+    "documents": 7,
+    "pages": 7,
+    "fact_tests": 110,
+    "categories": [
+      "arxiv_math",
+      "headers_footers",
+      "long_tiny_text",
+      "multi_column",
+      "old_scans",
+      "old_scans_math",
+      "table_tests"
+    ]
+  },
+  "time_budget": {
+    "maximum_seconds_per_100_pages": 1800,
+    "cold_start_included": true,
+    "failures_retained": true
+  },
+  "artifacts": [
+    {
+      "path": "scripts/run_olmocr_dev_experiment.py",
+      "sha256": "93f8fbe21c1470f3f3351460720d136db4aec8b174e9bc26dce0aa932bdc31f4"
+    },
+    {
+      "path": "pipeline/adapters/resilient_local_pdf.py",
+      "sha256": "ffd978a5542fbe627cda3b95b5db26600fd1ac205064baff12cfd6196b66dd4c"
+    },
+    {
+      "path": "frameworks/resilient-local-pdf/versions/1.4.0/manifest.json",
+      "sha256": "aceca43638bc78b50290cf8ca01d6cee9a0e09684c2829bdace03c3949aeb964"
+    },
+    {
+      "path": "pipeline/normalize/document.py",
+      "sha256": "9ab41da9346a4b4b3fedb92d906b2ebcd08628e0d1c5096eda5758c5fb39e2da"
+    }
+  ],
+  "execution_rules": [
+    "Generate all seven predictions before invoking the fact-test evaluator.",
+    "Do not inspect per-page holdout facts during conversion.",
+    "Do not omit failed, timed-out, invalid UTF-8, or empty predictions.",
+    "Never overwrite this round after any code, threshold, dependency, or model change.",
+    "Any post-holdout improvement requires a new candidate version and a new holdout round."
+  ],
+  "claim_boundary": "This holdout measures 110 targeted facts on seven difficult one-page PDFs. It does not prove pixel-perfect visual fidelity, image semantics, cross-page reconstruction, universal 100% conversion, or the 100-page time budget."
+}

@@ -1,0 +1,34 @@
+{
+    "framework":  "native-pdf-layout",
+    "version":  "1.0.0",
+    "status":  "candidate-deterministic-born-digital",
+    "runtime":  {
+                    "kind":  "python-library",
+                    "network":  "none"
+                },
+    "hardware":  {
+                     "gpu":  "not required"
+                 },
+    "modes":  [
+                  "layout-safe"
+              ],
+    "default_mode":  "layout-safe",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "facsimile",
+                    "assets"
+                ],
+    "offline":  true,
+    "promotion":  {
+                      "score_eligible":  false,
+                      "reason":  "Native text and geometry candidate; formulas, tables, images, scans, and cross-renderer semantics require independent Gold."
+                  },
+    "compatibility_note":  "CPU-only born-digital layout extraction. Empty text-layer pages are explicitly routed to OCR or facsimile and are never counted as successful editable semantics."
+}

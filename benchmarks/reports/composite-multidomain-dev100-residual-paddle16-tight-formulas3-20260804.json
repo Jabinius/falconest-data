@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+  "created_at": "2026-08-04T10:37:24.354665+00:00",
+  "framework": "paddleocr-vl",
+  "version": "1.6",
+  "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "mode": "isolated-vllm-residual-elements",
+  "endpoint": "http://paddle-vllm:8118/v1",
+  "input_count": 3,
+  "inputs": [
+    {
+      "job_id": "p0003-residual-formula-002",
+      "block_id": "p3-b17",
+      "page": 3,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v6-tight-formula-20260804/crops/p0003-residual-formula-002.png",
+      "sha256": "01fe69a663ee70e9c2be1144799c06312550b766045fd6ec40ecab8a57360e8d"
+    },
+    {
+      "job_id": "p0013-residual-formula-032",
+      "block_id": "p13-b14",
+      "page": 13,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v6-tight-formula-20260804/crops/p0013-residual-formula-032.png",
+      "sha256": "b444313d900c60744f986b8cb8353bc09bae0cb67c593bc03e2d9603d87fb610"
+    },
+    {
+      "job_id": "p0057-residual-formula-083",
+      "block_id": "p57-b1",
+      "page": 57,
+      "role": "residual-formula",
+      "path": "/workspace/benchmarks/diagnostics/composite-multidomain-dev100-residual-regions-v6-tight-formula-20260804/crops/p0057-residual-formula-083.png",
+      "sha256": "8cd40e7dc5957dea3e255ce4afe16b399b3be4104130fd0bdc9269af8ccf7717"
+    }
+  ],
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "automatic_replacement_performed": false,
+  "results": [
+    {
+      "job_id": "p0003-residual-formula-002",
+      "block_id": "p3-b17",
+      "page": 3,
+      "role": "residual-formula",
+      "sha256": "01fe69a663ee70e9c2be1144799c06312550b766045fd6ec40ecab8a57360e8d",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 4.1180287879997195,
+          "content": "\\[\\begin{aligned}& 标准不确定度一览表 \\\\ &\\begin{aligned}\\\\ & 标准不确定度值 &c_{i}=\\tilde{c}f/\\tilde{c}x_{i}\\\\&0.2\\%&1&\\\\ &\\end{aligned}\\quad\\begin{aligned}\\\\ &\\quad1\\\\&\\quad0\\\\ &\\end{aligned}\\\\ \\end{aligned}\\]",
+          "usage": {
+            "prompt_tokens": 166,
+            "total_tokens": 248,
+            "completion_tokens": 82,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0013-residual-formula-032",
+      "block_id": "p13-b14",
+      "page": 13,
+      "role": "residual-formula",
+      "sha256": "b444313d900c60744f986b8cb8353bc09bae0cb67c593bc03e2d9603d87fb610",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.1647614319999775,
+          "content": "\\[\\begin{array}{l} \\text{he } \\underline{\\text{teacher's desk}} \\quad  \\end{array}\\]",
+          "usage": {
+            "prompt_tokens": 181,
+            "total_tokens": 214,
+            "completion_tokens": 33,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0057-residual-formula-083",
+      "block_id": "p57-b1",
+      "page": 57,
+      "role": "residual-formula",
+      "sha256": "8cd40e7dc5957dea3e255ce4afe16b399b3be4104130fd0bdc9269af8ccf7717",
+      "tasks": [
+        {
+          "prompt": "Formula Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 0.41783359100008965,
+          "content": "\\[\\begin{array}{r l}&{\\mathrm{~e r~t h a t~}(\\mathcal{L},[\\cdot_{\\lambda^{\\cdot}}],\\alpha)\\mathrm{~i s~a~H o m-L e i b n i z~c o n f o r\\quad m~}}\\\\ &{\\mathrm{~h e~g r o u p~o f~}n t h\\mathrm{-c o c h a i n~}C_{H o m L}^{n}(\\mathcal{L},M)\\mathrm{~c o n s i s t i c~o f~}}\\end{array}\\]",
+          "usage": {
+            "prompt_tokens": 168,
+            "total_tokens": 307,
+            "completion_tokens": 139,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Element outputs are independent review candidates. OCR/chart/formula syntax does not prove semantic equivalence and cannot automatically replace rich text.",
+  "elapsed_seconds": 4.707482778999292,
+  "output_health": {
+    "tasks": 3,
+    "completed": 3,
+    "failed": 0,
+    "empty": 0,
+    "replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_ADJUDICATION"
+  }
+}

@@ -1,0 +1,558 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "created_at": "2026-08-03T03:33:58.318058+00:00",
+  "benchmark": {
+    "name": "olmOCR-bench fixed development subset",
+    "pages": 14,
+    "facts": 191,
+    "holdout_used": false
+  },
+  "budget": {
+    "strict_less_than_seconds_per_100_pages": 1800,
+    "equivalent_seconds_for_measured_pages": 252.0
+  },
+  "profiles": [
+    {
+      "name": "opendataloader-fast",
+      "report_path": "benchmarks/reports/olmocr-dev-opendataloader-2.5.0-local-fast-20260729.json",
+      "report_sha256": "5f70f1a58ce79cb7fa755d74ba16e8a56c14ebe51cc26121ba06a548e0aa1edf",
+      "experiment_path": "benchmarks/runs/olmocr-dev-20260729/opendataloader-pdf-local-fast/experiment.json",
+      "experiment_sha256": "097c768ccd179064299656b34013587e3977d484d483e28e3c9522619a94bfdd",
+      "framework": "opendataloader-pdf",
+      "version": "2.5.0",
+      "mode": "local-fast",
+      "passed": 58,
+      "total": 191,
+      "score": 0.3036649214659686,
+      "measured_pages": 14,
+      "wall_seconds": 30.83991580000111,
+      "extrapolated_seconds_per_100_pages": 220.28511285715075,
+      "startup_overhead_seconds": 15.542915800004266,
+      "within_extrapolated_budget": true
+    },
+    {
+      "name": "paddleocr-vl-vllm",
+      "report_path": "benchmarks/reports/olmocr-dev-paddleocr-vl-3.7.0-paddle-vl-vllm-20260730.json",
+      "report_sha256": "56929f2ba8be4ea6c8343a9017d6fd7be72167e632ec1474ec08baf5a92f8899",
+      "experiment_path": "benchmarks/runs/olmocr-dev-20260730/paddleocr-vl-paddle-vl-vllm/experiment.json",
+      "experiment_sha256": "2815f2179edd42c22ae35ed89128ec2ee940b180e8f3e0ed64847b383deb812b",
+      "framework": "paddleocr-vl",
+      "version": "3.7.0",
+      "mode": "paddle-vl-vllm",
+      "passed": 134,
+      "total": 191,
+      "score": 0.7015706806282722,
+      "measured_pages": 14,
+      "wall_seconds": 166.600214399994,
+      "extrapolated_seconds_per_100_pages": 1190.0015314285286,
+      "startup_overhead_seconds": 16.665214399989054,
+      "within_extrapolated_budget": true,
+      "actual_100_page_evidence": {
+        "case": "linear-algebra-strang-100p",
+        "run_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/run.json",
+        "run_sha256": "f27f37551d7fd151571198dd7f6a842edcca23f749b9e3979ce545f08bbcc1c3",
+        "validation_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/validation/report.json",
+        "validation_sha256": "2da3258e069dc1db2bcaa73eb63e8b52e89e3bf849ad686669dbe841bbae2da0",
+        "source_sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+        "source_pages": 100,
+        "represented_pages": 100,
+        "warm_service_seconds_per_100_pages": 140.1099999999999,
+        "cold_start_observed_seconds": 71.0,
+        "cold_start_plus_conversion_seconds": 211.1099999999999,
+        "strict_budget_seconds": 1800,
+        "within_budget_warm": true,
+        "within_budget_including_cold_start": true,
+        "budget_margin_including_cold_start_seconds": 1588.89,
+        "validation_summary": {
+          "pass": 18,
+          "warn": 3,
+          "fail": 0
+        },
+        "metrics": {
+          "block_count": 1866,
+          "formula_count": 3734,
+          "formula_structural_failures": 6,
+          "katex_pass_rate": 0.9986609534011783,
+          "table_count": 1,
+          "table_structure_coverage": 1.0,
+          "image_count": 18,
+          "image_description_coverage": 0.0,
+          "natural_language_coverage": 0.9983922829581994,
+          "natural_language_review_rate": 0.38271604938271603
+        },
+        "replacement_characters": "0",
+        "nonpass_checks": [
+          {
+            "status": "WARN",
+            "name": "formula_structure",
+            "detail": "formulas=3734, failures=6"
+          },
+          {
+            "status": "WARN",
+            "name": "image_description_coverage",
+            "detail": "images=18, described=0"
+          },
+          {
+            "status": "WARN",
+            "name": "natural_language_coverage",
+            "detail": "blocks=1866, narrated=1863, review=713"
+          }
+        ],
+        "verification_scope": "Actual end-to-end throughput, page completeness, artifacts, structure, formula rendering, and UTF-8 checks. Accuracy remains measured on the separate human-verified Gold suite."
+      }
+    },
+    {
+      "name": "infinity-parser2",
+      "report_path": "benchmarks/reports/olmocr-dev-infinity-parser2-flash-cfddc4106b0a-transformers-doc2json-fp16-p8388608-20260729.json",
+      "report_sha256": "16485bc759292c1e4ad66e4fdcfff9d531b48fa86ca7a9619d38c1ffc6df3cac",
+      "experiment_path": "benchmarks/runs/olmocr-dev-20260729/infinity-parser2-flash-doc2json-p8388608/experiment.json",
+      "experiment_sha256": "0d1bceefe204087083e3fd4c245e595227d1e4ec2925851974f1c7bd13abf90a",
+      "framework": "infinity-parser2-flash",
+      "version": "cfddc4106b0a",
+      "mode": "transformers-doc2json-fp16-p8388608",
+      "passed": 169,
+      "total": 191,
+      "score": 0.8848167539267016,
+      "measured_pages": 14,
+      "wall_seconds": 1398.7601527000006,
+      "extrapolated_seconds_per_100_pages": 9991.143947857146,
+      "startup_overhead_seconds": 3.712819900003524,
+      "within_extrapolated_budget": false
+    },
+    {
+      "name": "mineru-hybrid-high",
+      "report_path": "benchmarks/reports/olmocr-dev-mineru-3.4.4-hybrid-high-20260729.json",
+      "report_sha256": "f2cf337f4854c1e3634b6e84c850837cc7880e276f0e757733fb3e4fabeeffc1",
+      "experiment_path": "benchmarks/runs/olmocr-dev-20260729/mineru-hybrid-high/experiment.json",
+      "experiment_sha256": "b110794f8f2ead8acc6665a7c7ce4e49a0c199a2f8c0abbd0153e903875fded3",
+      "framework": "mineru",
+      "version": "3.4.4",
+      "mode": "hybrid-high",
+      "passed": 151,
+      "total": 191,
+      "score": 0.7905759162303665,
+      "measured_pages": 14,
+      "wall_seconds": 702.3302406000003,
+      "extrapolated_seconds_per_100_pages": 5016.644575714287,
+      "startup_overhead_seconds": 13.735240600002726,
+      "within_extrapolated_budget": false
+    }
+  ],
+  "actual_100_page_throughput": {
+    "case": "linear-algebra-strang-100p",
+    "run_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/run.json",
+    "run_sha256": "f27f37551d7fd151571198dd7f6a842edcca23f749b9e3979ce545f08bbcc1c3",
+    "validation_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/validation/report.json",
+    "validation_sha256": "2da3258e069dc1db2bcaa73eb63e8b52e89e3bf849ad686669dbe841bbae2da0",
+    "source_sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "source_pages": 100,
+    "represented_pages": 100,
+    "warm_service_seconds_per_100_pages": 140.1099999999999,
+    "cold_start_observed_seconds": 71.0,
+    "cold_start_plus_conversion_seconds": 211.1099999999999,
+    "strict_budget_seconds": 1800,
+    "within_budget_warm": true,
+    "within_budget_including_cold_start": true,
+    "budget_margin_including_cold_start_seconds": 1588.89,
+    "validation_summary": {
+      "pass": 18,
+      "warn": 3,
+      "fail": 0
+    },
+    "metrics": {
+      "block_count": 1866,
+      "formula_count": 3734,
+      "formula_structural_failures": 6,
+      "katex_pass_rate": 0.9986609534011783,
+      "table_count": 1,
+      "table_structure_coverage": 1.0,
+      "image_count": 18,
+      "image_description_coverage": 0.0,
+      "natural_language_coverage": 0.9983922829581994,
+      "natural_language_review_rate": 0.38271604938271603
+    },
+    "replacement_characters": "0",
+    "nonpass_checks": [
+      {
+        "status": "WARN",
+        "name": "formula_structure",
+        "detail": "formulas=3734, failures=6"
+      },
+      {
+        "status": "WARN",
+        "name": "image_description_coverage",
+        "detail": "images=18, described=0"
+      },
+      {
+        "status": "WARN",
+        "name": "natural_language_coverage",
+        "detail": "blocks=1866, narrated=1863, review=713"
+      }
+    ],
+    "verification_scope": "Actual end-to-end throughput, page completeness, artifacts, structure, formula rendering, and UTF-8 checks. Accuracy remains measured on the separate human-verified Gold suite."
+  },
+  "resource_isolation_experiment": {
+    "failed_profile": {
+      "gpu_memory_utilization": 0.65,
+      "status": "FAILED",
+      "hard_timeout_seconds": 1800,
+      "completed_page_artifacts": 8,
+      "run_path": "benchmarks/runs/paddle-vllm-065-100p-20260801/linear-algebra-strang-100p/run.json",
+      "run_sha256": "f451f799df2c49909060c03873058ad26eb645cf9f4c32d622e7be21283eb125"
+    },
+    "passing_profile": {
+      "gpu_memory_utilization": 0.45,
+      "max_model_len": 16384,
+      "max_num_seqs": 4,
+      "actual_100_page_seconds": 140.1099999999999,
+      "represented_pages": 100
+    },
+    "interpretation": "The model and decoding task were unchanged. Lowering the vLLM KV reservation left VRAM for Paddle CV/layout on the shared GPU and removed the post-batch stall."
+  },
+  "best_observed_accuracy": {
+    "profile": "falconest-fusion-1.3-continuation-punctuation",
+    "passed": 177,
+    "total": 191,
+    "score": 0.9267015706806283,
+    "measured_pages": 14,
+    "required_inference_seconds": 1419.2830233000004,
+    "extrapolated_seconds_per_100_pages": 10137.735880714288,
+    "within_extrapolated_budget": false,
+    "report": "benchmarks/reports/olmocr-dev-falconest-fusion-1.3-continuation-punctuation-v4-20260801.json",
+    "report_sha256": "866eb3420d420154e86e43fd581035ccaca9bdd7a22d041fd42a997580b3f7cb"
+  },
+  "best_observed_budget_compliant_single_profile": {
+    "name": "paddleocr-vl-vllm",
+    "report_path": "benchmarks/reports/olmocr-dev-paddleocr-vl-3.7.0-paddle-vl-vllm-20260730.json",
+    "report_sha256": "56929f2ba8be4ea6c8343a9017d6fd7be72167e632ec1474ec08baf5a92f8899",
+    "experiment_path": "benchmarks/runs/olmocr-dev-20260730/paddleocr-vl-paddle-vl-vllm/experiment.json",
+    "experiment_sha256": "2815f2179edd42c22ae35ed89128ec2ee940b180e8f3e0ed64847b383deb812b",
+    "framework": "paddleocr-vl",
+    "version": "3.7.0",
+    "mode": "paddle-vl-vllm",
+    "passed": 134,
+    "total": 191,
+    "score": 0.7015706806282722,
+    "measured_pages": 14,
+    "wall_seconds": 166.600214399994,
+    "extrapolated_seconds_per_100_pages": 1190.0015314285286,
+    "startup_overhead_seconds": 16.665214399989054,
+    "within_extrapolated_budget": true,
+    "actual_100_page_evidence": {
+      "case": "linear-algebra-strang-100p",
+      "run_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/run.json",
+      "run_sha256": "f27f37551d7fd151571198dd7f6a842edcca23f749b9e3979ce545f08bbcc1c3",
+      "validation_path": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p/validation/report.json",
+      "validation_sha256": "2da3258e069dc1db2bcaa73eb63e8b52e89e3bf849ad686669dbe841bbae2da0",
+      "source_sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+      "source_pages": 100,
+      "represented_pages": 100,
+      "warm_service_seconds_per_100_pages": 140.1099999999999,
+      "cold_start_observed_seconds": 71.0,
+      "cold_start_plus_conversion_seconds": 211.1099999999999,
+      "strict_budget_seconds": 1800,
+      "within_budget_warm": true,
+      "within_budget_including_cold_start": true,
+      "budget_margin_including_cold_start_seconds": 1588.89,
+      "validation_summary": {
+        "pass": 18,
+        "warn": 3,
+        "fail": 0
+      },
+      "metrics": {
+        "block_count": 1866,
+        "formula_count": 3734,
+        "formula_structural_failures": 6,
+        "katex_pass_rate": 0.9986609534011783,
+        "table_count": 1,
+        "table_structure_coverage": 1.0,
+        "image_count": 18,
+        "image_description_coverage": 0.0,
+        "natural_language_coverage": 0.9983922829581994,
+        "natural_language_review_rate": 0.38271604938271603
+      },
+      "replacement_characters": "0",
+      "nonpass_checks": [
+        {
+          "status": "WARN",
+          "name": "formula_structure",
+          "detail": "formulas=3734, failures=6"
+        },
+        {
+          "status": "WARN",
+          "name": "image_description_coverage",
+          "detail": "images=18, described=0"
+        },
+        {
+          "status": "WARN",
+          "name": "natural_language_coverage",
+          "detail": "blocks=1866, narrated=1863, review=713"
+        }
+      ],
+      "verification_scope": "Actual end-to-end throughput, page completeness, artifacts, structure, formula rendering, and UTF-8 checks. Accuracy remains measured on the separate human-verified Gold suite."
+    }
+  },
+  "diagnostic_oracles": [
+    {
+      "kind": "single-output-page-oracle",
+      "passed": 156,
+      "total": 191,
+      "seconds": 250.7,
+      "seconds_per_100_pages": 1790.7142857142856,
+      "profiles_used": [
+        "opendataloader-fast",
+        "paddleocr-vl-vllm",
+        "mineru-hybrid-high"
+      ],
+      "choices": [
+        {
+          "page": "pdfs/arxiv_math/2503.08986_pg11.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 0,
+          "page_seconds_plus_first_use_overhead": 16.636915800003408
+        },
+        {
+          "page": "pdfs/arxiv_math/2503.08553_pg25.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 9,
+          "page_seconds_plus_first_use_overhead": 27.305214399988472
+        },
+        {
+          "page": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 15,
+          "page_seconds_plus_first_use_overhead": 0.9380000000001019
+        },
+        {
+          "page": "pdfs/headers_footers/96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 9,
+          "page_seconds_plus_first_use_overhead": 10.328000000001339
+        },
+        {
+          "page": "pdfs/long_tiny_text/13_pg32_pg1.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 11,
+          "page_seconds_plus_first_use_overhead": 10.546999999998661
+        },
+        {
+          "page": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+          "profiles": [
+            "mineru-hybrid-high"
+          ],
+          "oracle_passed": 27,
+          "page_seconds_plus_first_use_overhead": 65.03224060000139
+        },
+        {
+          "page": "pdfs/multi_column/07c14b471fd33c56b988cc7a58dae211d16f_page_13_pg1.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 0,
+          "page_seconds_plus_first_use_overhead": 0.9380000000001019
+        },
+        {
+          "page": "pdfs/multi_column/03b953c18a4f7d2bbe390940dec839395cdd_page_18_pg1.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 5,
+          "page_seconds_plus_first_use_overhead": 0.7349999999987631
+        },
+        {
+          "page": "pdfs/old_scans/64.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 8,
+          "page_seconds_plus_first_use_overhead": 12.0
+        },
+        {
+          "page": "pdfs/old_scans/31.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 10,
+          "page_seconds_plus_first_use_overhead": 10.296999999998661
+        },
+        {
+          "page": "pdfs/old_scans_math/5_pg174.pdf",
+          "profiles": [
+            "mineru-hybrid-high"
+          ],
+          "oracle_passed": 16,
+          "page_seconds_plus_first_use_overhead": 35.84399999999914
+        },
+        {
+          "page": "pdfs/old_scans_math/3_pg39.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 18,
+          "page_seconds_plus_first_use_overhead": 9.906000000002678
+        },
+        {
+          "page": "pdfs/tables/4c77cbf4de004721c9da33c7f3843716c9a6_pg4_pg1.pdf",
+          "profiles": [
+            "mineru-hybrid-high"
+          ],
+          "oracle_passed": 13,
+          "page_seconds_plus_first_use_overhead": 37.9369999999999
+        },
+        {
+          "page": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 15,
+          "page_seconds_plus_first_use_overhead": 11.406000000002678
+        }
+      ],
+      "gold_used_for_route_optimization": true,
+      "deployable": false
+    },
+    {
+      "kind": "fact-union-oracle",
+      "passed": 159,
+      "total": 191,
+      "seconds": 238.0,
+      "seconds_per_100_pages": 1700.0,
+      "profiles_used": [
+        "opendataloader-fast",
+        "paddleocr-vl-vllm",
+        "mineru-hybrid-high"
+      ],
+      "choices": [
+        {
+          "page": "pdfs/arxiv_math/2503.08986_pg11.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 1,
+          "page_seconds_plus_first_use_overhead": 29.337214399987715
+        },
+        {
+          "page": "pdfs/arxiv_math/2503.08553_pg25.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 9,
+          "page_seconds_plus_first_use_overhead": 10.639999999999418
+        },
+        {
+          "page": "pdfs/headers_footers/451431d13066daad9f4ba592952451dd07f542d9_page_1.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 15,
+          "page_seconds_plus_first_use_overhead": 16.480915800004368
+        },
+        {
+          "page": "pdfs/headers_footers/96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1.pdf",
+          "profiles": [
+            "opendataloader-fast",
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 10,
+          "page_seconds_plus_first_use_overhead": 11.061999999999898
+        },
+        {
+          "page": "pdfs/long_tiny_text/13_pg32_pg1.pdf",
+          "profiles": [
+            "opendataloader-fast",
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 12,
+          "page_seconds_plus_first_use_overhead": 12.796999999998661
+        },
+        {
+          "page": "pdfs/long_tiny_text/11_pg146_pg1.pdf",
+          "profiles": [
+            "opendataloader-fast",
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 24,
+          "page_seconds_plus_first_use_overhead": 14.265000000001237
+        },
+        {
+          "page": "pdfs/multi_column/07c14b471fd33c56b988cc7a58dae211d16f_page_13_pg1.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 3,
+          "page_seconds_plus_first_use_overhead": 10.937000000005355
+        },
+        {
+          "page": "pdfs/multi_column/03b953c18a4f7d2bbe390940dec839395cdd_page_18_pg1.pdf",
+          "profiles": [
+            "opendataloader-fast"
+          ],
+          "oracle_passed": 5,
+          "page_seconds_plus_first_use_overhead": 0.7349999999987631
+        },
+        {
+          "page": "pdfs/old_scans/64.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 8,
+          "page_seconds_plus_first_use_overhead": 12.0
+        },
+        {
+          "page": "pdfs/old_scans/31.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 10,
+          "page_seconds_plus_first_use_overhead": 10.296999999998661
+        },
+        {
+          "page": "pdfs/old_scans_math/5_pg174.pdf",
+          "profiles": [
+            "mineru-hybrid-high"
+          ],
+          "oracle_passed": 16,
+          "page_seconds_plus_first_use_overhead": 49.57924060000187
+        },
+        {
+          "page": "pdfs/old_scans_math/3_pg39.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 18,
+          "page_seconds_plus_first_use_overhead": 9.906000000002678
+        },
+        {
+          "page": "pdfs/tables/4c77cbf4de004721c9da33c7f3843716c9a6_pg4_pg1.pdf",
+          "profiles": [
+            "mineru-hybrid-high"
+          ],
+          "oracle_passed": 13,
+          "page_seconds_plus_first_use_overhead": 37.9369999999999
+        },
+        {
+          "page": "pdfs/tables/033c1efd2c0e15b829f9e9164f0e7bc1fecf_pg5_pg1.pdf",
+          "profiles": [
+            "paddleocr-vl-vllm"
+          ],
+          "oracle_passed": 15,
+          "page_seconds_plus_first_use_overhead": 11.406000000002678
+        }
+      ],
+      "gold_used_for_route_optimization": true,
+      "deployable": false
+    }
+  ],
+  "claim_boundary": "Accuracy scores use a fixed 14-page human-verified development Gold suite. The Paddle budget claim additionally has a separate actual 100-page continuous-document run; that throughput case has no transcription Gold and therefore proves speed and completeness, not accuracy. Oracle routes use development Gold and are nondeployable. The 177/191 accuracy leader still exceeds the strict time budget."
+}

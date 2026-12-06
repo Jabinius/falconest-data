@@ -1,0 +1,47 @@
+{
+    "framework":  "paddleocr-vl",
+    "version":  "3.4.0",
+    "status":  "stable",
+    "runtime":  {
+                    "kind":  "docker",
+                    "image":  "ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddleocr-vl:paddleocr3.4-nvidia-gpu-offline",
+                    "image_digest":  "sha256:75dae26c0c2596819e93564d58817554dc64dbdaa3b6d021e42a87daec84fbc5",
+                    "network":  "none",
+                    "gpu":  "all"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA Container Toolkit",
+                     "validated_gpu":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validated_vram_mib":  16376,
+                     "observed_driver":  "591.86"
+                 },
+    "models":  [
+                   {
+                       "name":  "PaddleOCR-VL-1.5-0.9B",
+                       "revision":  "bundled-in-offline-image",
+                       "path":  "/home/paddleocr/.paddlex/official_models/PaddleOCR-VL-1.5"
+                   }
+               ],
+    "model_integrity":  {
+                            "path":  "pipeline/frameworks/paddleocr-vl/versions/3.4.0/model-integrity.json",
+                            "sha256":  "f924e482e5d19d809c6d826255e5c0fe641198b9fe5f043372f3ef1e06aa2cee"
+                        },
+    "modes":  [
+                  "paddle-vl"
+              ],
+    "default_mode":  "paddle-vl",
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw"
+                ],
+    "offline":  true,
+    "compatibility_note":  "The official paddleocr3.4 offline tag contains PaddleOCR 3.4.0 and PaddleOCR-VL-1.5. An exact paddleocr3.4.1 offline tag is not published."
+}

@@ -1,0 +1,14 @@
+# Captured installed versions; restoration must be validated.
+attrs==26.1.0
+beautifulsoup4==4.15.0
+colorama==0.4.6
+fuzzysearch==0.8.1
+greenlet==3.5.4
+lxml==6.1.1
+pip==25.0.1
+playwright==1.61.0
+pyee==13.0.1
+RapidFuzz==3.14.5
+soupsieve==2.9.1
+tqdm==4.70.0
+typing_extensions==4.16.0

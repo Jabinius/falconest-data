@@ -1,0 +1,28 @@
+{
+    "framework":  "native-pdf-object",
+    "version":  "1.0.0",
+    "status":  "candidate-fallback",
+    "runtime":  {
+                    "kind":  "python-library",
+                    "network":  "none"
+                },
+    "hardware":  {
+                     "gpu":  "not required"
+                 },
+    "modes":  [
+                  "born-digital-safe"
+              ],
+    "default_mode":  "born-digital-safe",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Deterministic fallback for malformed or unsupported born-digital PDFs. Empty pages explicitly require OCR; XFA behavior and tag semantics are preserved as metadata, not interpreted."
+}

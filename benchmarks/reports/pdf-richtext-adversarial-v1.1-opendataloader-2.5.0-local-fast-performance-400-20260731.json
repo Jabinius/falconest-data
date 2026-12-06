@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "benchmark": {
+    "suite_id": "pdf-richtext-adversarial-v1.1-performance-400",
+    "documents": 4,
+    "pages": 400,
+    "semantic_gold": false,
+    "gold_scope": "page count, unique page token, previous/next continuity, output integrity, Unicode, copy controls, and runtime",
+    "holdout": false,
+    "public_benchmark": false
+  },
+  "claim_boundary": "This report proves only continuity, artifact integrity, copy-control presence, and runtime on four deterministic 100-page documents. It does not assign a full semantic accuracy score.",
+  "conversion_profile": {
+    "framework": "opendataloader-pdf",
+    "version": "2.5.0",
+    "mode": "local-fast",
+    "status": "COMPLETED"
+  },
+  "time_budget": {
+    "requirement": "strictly less than 30 minutes per 100 pages",
+    "budget_seconds_per_100_pages": 1800.0,
+    "document_elapsed_seconds_sum": 41.048,
+    "wall_elapsed_seconds": 46.12167219999992,
+    "wall_seconds_per_100_pages": 11.53041804999998,
+    "wall_budget_passed": true,
+    "all_documents_budget_passed": true
+  },
+  "summary": {
+    "documents_passed": 4,
+    "documents_total": 4,
+    "pages_continuity_passed": 400,
+    "pages_total": 400,
+    "blocks": 2000,
+    "copy_controls": 2000,
+    "invalid_unicode_documents": 0,
+    "conversion_failures": 0
+  },
+  "documents": [
+    {
+      "id": "long-text-100",
+      "expected_pages": 100,
+      "represented_pages": 100,
+      "block_count": 300,
+      "copy_control_count": 300,
+      "elapsed_seconds": 10.390999999999849,
+      "seconds_per_100_pages": 10.390999999999849,
+      "budget_seconds_per_100_pages": 1800.0,
+      "missing_outputs": [],
+      "checks": {
+        "conversion_completed": true,
+        "source_hash_matches": true,
+        "outputs_complete": true,
+        "source_page_count_matches": true,
+        "represented_pages_complete": true,
+        "page_continuity_gold_passed": true,
+        "markdown_page_order": true,
+        "unicode_clean": true,
+        "html_has_copy_control_per_block": true,
+        "time_budget_passed": true
+      },
+      "page_checks_passed": 100,
+      "page_checks_total": 100,
+      "failed_pages": [],
+      "passed": true
+    },
+    {
+      "id": "long-table-100",
+      "expected_pages": 100,
+      "represented_pages": 100,
+      "block_count": 300,
+      "copy_control_count": 300,
+      "elapsed_seconds": 10.110000000000127,
+      "seconds_per_100_pages": 10.110000000000127,
+      "budget_seconds_per_100_pages": 1800.0,
+      "missing_outputs": [],
+      "checks": {
+        "conversion_completed": true,
+        "source_hash_matches": true,
+        "outputs_complete": true,
+        "source_page_count_matches": true,
+        "represented_pages_complete": true,
+        "page_continuity_gold_passed": true,
+        "markdown_page_order": true,
+        "unicode_clean": true,
+        "html_has_copy_control_per_block": true,
+        "time_budget_passed": true
+      },
+      "page_checks_passed": 100,
+      "page_checks_total": 100,
+      "failed_pages": [],
+      "passed": true
+    },
+    {
+      "id": "long-formula-100",
+      "expected_pages": 100,
+      "represented_pages": 100,
+      "block_count": 900,
+      "copy_control_count": 900,
+      "elapsed_seconds": 10.969000000000051,
+      "seconds_per_100_pages": 10.969000000000051,
+      "budget_seconds_per_100_pages": 1800.0,
+      "missing_outputs": [],
+      "checks": {
+        "conversion_completed": true,
+        "source_hash_matches": true,
+        "outputs_complete": true,
+        "source_page_count_matches": true,
+        "represented_pages_complete": true,
+        "page_continuity_gold_passed": true,
+        "markdown_page_order": true,
+        "unicode_clean": true,
+        "html_has_copy_control_per_block": true,
+        "time_budget_passed": true
+      },
+      "page_checks_passed": 100,
+      "page_checks_total": 100,
+      "failed_pages": [],
+      "passed": true
+    },
+    {
+      "id": "long-mixed-100",
+      "expected_pages": 100,
+      "represented_pages": 100,
+      "block_count": 500,
+      "copy_control_count": 500,
+      "elapsed_seconds": 9.577999999999975,
+      "seconds_per_100_pages": 9.577999999999975,
+      "budget_seconds_per_100_pages": 1800.0,
+      "missing_outputs": [],
+      "checks": {
+        "conversion_completed": true,
+        "source_hash_matches": true,
+        "outputs_complete": true,
+        "source_page_count_matches": true,
+        "represented_pages_complete": true,
+        "page_continuity_gold_passed": true,
+        "markdown_page_order": true,
+        "unicode_clean": true,
+        "html_has_copy_control_per_block": true,
+        "time_budget_passed": true
+      },
+      "page_checks_passed": 100,
+      "page_checks_total": 100,
+      "failed_pages": [],
+      "passed": true
+    }
+  ],
+  "inputs": {
+    "challenge_manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\challenges\\pdf-richtext-adversarial-v1.1\\manifest.json",
+    "challenge_manifest_sha256": "3af3281dd4c86932d58561665f5fea9dd0cf6331e3771b1518a1cf99457ada8d",
+    "performance_manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\challenges\\pdf-richtext-adversarial-v1.1\\performance-dev-manifest.json",
+    "performance_manifest_sha256": "bc2089dae1d0b4889bf88beff406e886f89b9ec0be8e8a0ea23ff52c57d39b66",
+    "experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\pdf-richtext-performance-v1.1-20260731\\opendataloader-pdf-local-fast\\experiment.json",
+    "experiment_sha256": "b799fd0d5702c589d805925b6f2f33b8ef7256aeaf48f9926e857771bb951227"
+  }
+}

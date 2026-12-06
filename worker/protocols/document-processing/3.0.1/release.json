@@ -1,0 +1,19 @@
+{
+  "version": "3.0.1",
+  "publishedAt": "2026-07-28T09:53:09Z",
+  "prefix": "research-tools/protocols/document-processing/3.0.1",
+  "files": {
+    "protocol.md": {
+      "objectKey": "research-tools/protocols/document-processing/3.0.1/protocol.md",
+      "sha256": "2fc5b7380d1a2dc40030ee05090b6dfd480d1e6b92fa8f2287eb06fd26825ce2"
+    },
+    "document.schema.json": {
+      "objectKey": "research-tools/protocols/document-processing/3.0.1/document.schema.json",
+      "sha256": "e18567039505aca94af02b6bc0d3c743d5792ac16bd65f7e707029e722e6b29c"
+    },
+    "result-manifest.schema.json": {
+      "objectKey": "research-tools/protocols/document-processing/3.0.1/result-manifest.schema.json",
+      "sha256": "62e5ed9f4427d97ba3301a8d74978fb46271d60658a5cf38bee4bf5416e1ec7f"
+    }
+  }
+}

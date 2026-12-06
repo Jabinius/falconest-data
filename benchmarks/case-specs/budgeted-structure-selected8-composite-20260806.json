@@ -1,0 +1,53 @@
+{
+  "case_id": "budgeted-structure-selected8-composite-20260806",
+  "expected_pages": 8,
+  "holdout": false,
+  "gold_used": false,
+  "selection": {
+    "upstream_manifest": "benchmarks/cases/budgeted-structure-mineru-selected8-runtime-20260805/manifest.json",
+    "purpose": "development-only local resilient runtime and artifact smoke experiment",
+    "selection_frozen_before_runtime_measurement": true
+  },
+  "parts": [
+    {
+      "label": "jiaocaineedrop_jiaocai_needrop_en_2509",
+      "domain": "exam_paper_en_ch_mixed_fuzzy_scan_watermark",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/jiaocaineedrop_jiaocai_needrop_en_2509.pdf"
+    },
+    {
+      "label": "jiaocaineedrop_jiaocai_needrop_en_397",
+      "domain": "exam_paper_en_ch_mixed_table_span_watermark",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/jiaocaineedrop_jiaocai_needrop_en_397.pdf"
+    },
+    {
+      "label": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "domain": "newspaper_english_figure_table",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.pdf"
+    },
+    {
+      "label": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "domain": "notes_en_ch_mixed",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/notes_f7f010b78016aeebd76e56d9283eb67f_71.pdf"
+    },
+    {
+      "label": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "domain": "magazine_other_figure_list",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/page-19300c18-7995-4099-a94c-b4c61d7622cb.pdf"
+    },
+    {
+      "label": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+      "domain": "exam_paper_english_formula_handwriting",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.pdf"
+    },
+    {
+      "label": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64",
+      "domain": "historical_document_simplified_chinese_deformation",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.pdf"
+    },
+    {
+      "label": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "domain": "colorful_textbook_simplified_chinese_figure_wrap",
+      "path": "benchmarks/external/omnidocbench-v1.7/pdf_pages/page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.pdf"
+    }
+  ]
+}

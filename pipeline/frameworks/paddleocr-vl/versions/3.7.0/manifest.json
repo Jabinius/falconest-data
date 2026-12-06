@@ -1,0 +1,110 @@
+{
+    "framework":  "paddleocr-vl",
+    "version":  "3.7.0",
+    "status":  "candidate",
+    "runtime":  {
+                    "kind":  "docker",
+                    "image":  "falconest/paddleocr-vl:3.7.0-candidate",
+                    "image_digest":  "sha256:37eed641d07d3c9b90dae77b8fc90aff035fb6ec637becf00007186a6ecefd80",
+                    "base_image_digest":  "sha256:75dae26c0c2596819e93564d58817554dc64dbdaa3b6d021e42a87daec84fbc5",
+                    "network":  "none",
+                    "gpu":  "all",
+                    "paddle":  "3.2.1",
+                    "paddlex":  "3.7.2"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA Container Toolkit",
+                     "validated_gpu":  "NVIDIA GeForce RTX 4080 SUPER",
+                     "validated_vram_mib":  16376,
+                     "observed_driver":  "591.86"
+                 },
+    "models":  [
+                   {
+                       "name":  "PaddleOCR-VL-1.6",
+                       "revision":  "66317acc4c9fc17bd154591ce650735cd2855f3e",
+                       "path":  "pipeline/models/paddleocr-vl/1.6/PaddleOCR-VL-1.6"
+                   }
+               ],
+    "model_integrity":  {
+                            "path":  "pipeline/frameworks/paddleocr-vl/versions/3.7.0/model-integrity.json",
+                            "sha256":  "68c779c2ecd8f3bc0bd91e21446786bbd49b4b8d3e49850b932c10c2e86bdac8"
+                        },
+    "pipeline_version":  "v1.6",
+    "vl_rec_model_name":  "PaddleOCR-VL-1.6-0.9B",
+    "vl_rec_model_dir":  "/models/PaddleOCR-VL-1.6",
+    "model_mount":  {
+                        "host_path":  "pipeline/models/paddleocr-vl/1.6/PaddleOCR-VL-1.6",
+                        "container_path":  "/models/PaddleOCR-VL-1.6"
+                    },
+    "save_overlay":  {
+                         "host_path":  "pipeline/frameworks/paddleocr-vl/overlay/cli.py",
+                         "container_path":  "/home/paddleocr/.local/lib/python3.10/site-packages/paddleocr/_utils/cli.py",
+                         "sha256":  "6752aceb8ecb7e9da7d9940e46019051d00fee7e6cd34deb5866223309e5a718",
+                         "reason":  "Save only JSON and Markdown; upstream save_all also requires optional Word/XLSX dependencies."
+                     },
+    "timeout_seconds":  1800,
+    "vllm_service":  {
+                         "image":  "falconest/paddleocr-vllm:0.12.0-candidate",
+                         "image_digest":  "sha256:31a201ab513d8d1cea27dad852782b3b205200eedecbb98080351e1f639eb35e",
+                         "container_name":  "paddle-vllm",
+                         "network":  "falconest-pdf-bench",
+                         "port":  8118,
+                         "served_model_name":  "PaddlePaddle/PaddleOCR-VL-1.6",
+                         "max_model_len":  16384,
+                         "gpu_memory_utilization":  0.45,
+                         "max_num_seqs":  4,
+                         "swap_space_gib":  1,
+                         "cold_start_observed_seconds":  71,
+                         "resource_note":  "0.85 failed during KV-cache allocation. 0.65 passed a single page but the shared-GPU client stopped producing after 8/100 pages and hit the 1800s hard timeout. 0.45 preserves the model, 16K context, and concurrency 4 while leaving enough VRAM for Paddle CV/layout; it completed a representative 16-page run in 36.625s."
+                     },
+    "modes":  [
+                  "paddle-vl",
+                  "paddle-vl-vllm",
+                  "paddle-vl-vllm-cpu-layout"
+              ],
+    "mode_options":  {
+                         "paddle-vl":  {
+                                           "network":  "none",
+                                           "vl_rec_backend":  "native"
+                                       },
+                         "paddle-vl-vllm":  {
+                                                "network":  "falconest-pdf-bench",
+                                                "vl_rec_backend":  "vllm-server",
+                                                "vl_rec_server_url":  "http://paddle-vllm:8118/v1",
+                                                "vl_rec_api_model_name":  "PaddlePaddle/PaddleOCR-VL-1.6",
+                                                "vl_rec_max_concurrency":  4
+                                            },
+                         "paddle-vl-vllm-cpu-layout":  {
+                                                           "network":  "falconest-pdf-bench",
+                                                           "vl_rec_backend":  "vllm-server",
+                                                           "vl_rec_server_url":  "http://paddle-vllm:8118/v1",
+                                                           "vl_rec_api_model_name":  "PaddlePaddle/PaddleOCR-VL-1.6",
+                                                           "vl_rec_max_concurrency":  4,
+                                                           "device":  "cpu",
+                                                           "experimental":  true,
+                                                           "claim_boundary":  "CPU layout/client with vLLM recognition; requires a fresh resource and semantic evaluation before promotion."
+                                                       }
+                     },
+    "default_mode":  "paddle-vl",
+    "experimental_evidence":  {
+                                  "picture_regions_fixed5":  "benchmarks/reports/paddleocr-vl-picture-regions-fixed5-20260803.json",
+                                  "picture_regions_visual_diagnostic":  "benchmarks/reports/paddleocr-vl-picture-regions-fixed5-qualitative-audit-20260803.json",
+                                  "score_eligible":  false,
+                                  "promoted_by_experiment":  false,
+                                  "note":  "Fixed-input runtime and failure-mode evidence only; two-reviewer region Gold is still required."
+                              },
+    "inputs":  [
+                   "pdf",
+                   "png",
+                   "jpg",
+                   "jpeg"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "raw"
+                ],
+    "offline":  true,
+    "compatibility_note":  "Built as a minimal package-only layer on the pinned PaddleOCR 3.4 offline CUDA image because the 3.7 version-specific offline image tag is not published. PaddleOCR-VL 1.6 weights are revision-locked and mounted read-only. The vLLM mode uses an internal-only Docker network and a separately versioned inference-service image."
+}

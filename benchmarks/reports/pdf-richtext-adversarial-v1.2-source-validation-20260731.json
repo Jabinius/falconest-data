@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0",
+  "status": "VALIDATED_SOURCE_STRUCTURE",
+  "claim_boundary": "This report validates generated source integrity and PDF structure. It is not a converter score and is not evidence of real-world generalization.",
+  "challenge_root": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\challenges\\pdf-richtext-adversarial-v1.2",
+  "manifest_sha256": "bfefb1bb15e84f5a9492863170dd9d2e54a5bca57fb16e85b1c023f7a135eb5e",
+  "manifest_utf8_strict": true,
+  "manifest_replacement_char": false,
+  "summary": {
+    "expected": {
+      "documents": 6,
+      "pages": 417,
+      "semantic_gold_documents": 2,
+      "semantic_gold_pages": 17,
+      "performance_documents": 4,
+      "performance_pages": 400
+    },
+    "actual": {
+      "documents": 6,
+      "pages": 417,
+      "semantic_gold_documents": 2,
+      "semantic_gold_pages": 17,
+      "performance_documents": 4,
+      "performance_pages": 400
+    },
+    "passed": true
+  },
+  "documents": [
+    {
+      "id": "mixed-script-adversarial-13",
+      "path": "pdfs/mixed-script-adversarial-13.pdf",
+      "kind": "synthetic-semantic-challenge",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 304984,
+          "actual": 304984,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "08c76ece761c1a1fdc64c42367055f3b735b1cbe59fc8aecbea2e39ea1da0f28",
+          "actual": "08c76ece761c1a1fdc64c42367055f3b735b1cbe59fc8aecbea2e39ea1da0f28",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 13,
+          "actual": 13,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 13,
+          "actual": 13,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 26,
+          "actual_count": 26,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "cross-page-table-4",
+      "path": "pdfs/cross-page-table-4.pdf",
+      "kind": "synthetic-semantic-challenge",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 94873,
+          "actual": 94873,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "02e42e1e68fa039f90c17fe4aacf2c578596dbf4fdbb19f153166a6b60bb7cc0",
+          "actual": "02e42e1e68fa039f90c17fe4aacf2c578596dbf4fdbb19f153166a6b60bb7cc0",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 4,
+          "actual": 4,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 4,
+          "actual": 4,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 0,
+          "actual_count": 0,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "long-text-100",
+      "path": "pdfs/long-text-100.pdf",
+      "kind": "synthetic-performance-and-continuity",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 229540,
+          "actual": 229540,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "0f0dffacd734ac70554689ea486f2b156576e67906865e80cf067f02070b9dbe",
+          "actual": "0f0dffacd734ac70554689ea486f2b156576e67906865e80cf067f02070b9dbe",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 100,
+          "actual": 100,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 100,
+          "actual": 100,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 0,
+          "actual_count": 0,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "long-table-100",
+      "path": "pdfs/long-table-100.pdf",
+      "kind": "synthetic-performance-and-continuity",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 239566,
+          "actual": 239566,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "cd03af7e1f8d5265d261bf5443350b7960ac6e3769a2cdf4bdd0c443290d0057",
+          "actual": "cd03af7e1f8d5265d261bf5443350b7960ac6e3769a2cdf4bdd0c443290d0057",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 100,
+          "actual": 100,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 100,
+          "actual": 100,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 0,
+          "actual_count": 0,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "long-formula-100",
+      "path": "pdfs/long-formula-100.pdf",
+      "kind": "synthetic-performance-and-continuity",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 506219,
+          "actual": 506219,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "9a66ccf41613de5b90c7258e97e524c42bbd756348d7b906e8b8ba6979a955cd",
+          "actual": "9a66ccf41613de5b90c7258e97e524c42bbd756348d7b906e8b8ba6979a955cd",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 100,
+          "actual": 100,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 100,
+          "actual": 100,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 0,
+          "actual_count": 0,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    },
+    {
+      "id": "long-mixed-100",
+      "path": "pdfs/long-mixed-100.pdf",
+      "kind": "synthetic-performance-and-continuity",
+      "passed": true,
+      "checks": {
+        "exists": true,
+        "size_bytes": {
+          "expected": 226368,
+          "actual": 226368,
+          "passed": true
+        },
+        "sha256": {
+          "expected": "5a720dd8a56151c427c8b55678a1ba3848d8d24df29c88a279c0b7478d123121",
+          "actual": "5a720dd8a56151c427c8b55678a1ba3848d8d24df29c88a279c0b7478d123121",
+          "passed": true
+        },
+        "page_count": {
+          "expected": 100,
+          "actual": 100,
+          "passed": true
+        },
+        "manifest_page_records": {
+          "expected": 100,
+          "actual": 100,
+          "sequential": true,
+          "passed": true
+        },
+        "unicode_extraction_smoke": {
+          "replacement_char_pages": [],
+          "empty_text_pages": [],
+          "passed": true,
+          "claim_boundary": "Smoke check only; raw pypdf extraction is not the converter benchmark."
+        },
+        "unique_page_tokens": {
+          "failures": [],
+          "passed": true
+        },
+        "link_annotations": {
+          "failures": [],
+          "passed": true
+        },
+        "acroform_fields": {
+          "expected_count": 0,
+          "actual_count": 0,
+          "failures": [],
+          "passed": true
+        }
+      },
+      "errors": []
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/raster-bars.png",
+      "exists": true,
+      "expected_sha256": "eb46c736f9d1cb73b21389480a34539a55d59625af3cb2f089944aa970f65360",
+      "actual_sha256": "eb46c736f9d1cb73b21389480a34539a55d59625af3cb2f089944aa970f65360",
+      "passed": true
+    }
+  ],
+  "font_sources": [
+    {
+      "path": "C:\\Windows\\Fonts\\arial.ttf",
+      "exists": true,
+      "expected_sha256": "b3658eadae55e682b5f69eb64c439c1ecc8f196c0bb8d4756d145d13bc86476a",
+      "actual_sha256": "b3658eadae55e682b5f69eb64c439c1ecc8f196c0bb8d4756d145d13bc86476a",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+      "exists": true,
+      "expected_sha256": "e8f4e3baf6cc35fed6fcce3a540e8b39e8f6cda1d22a28f2ec8f526fef7a43f5",
+      "actual_sha256": "e8f4e3baf6cc35fed6fcce3a540e8b39e8f6cda1d22a28f2ec8f526fef7a43f5",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\ariali.ttf",
+      "exists": true,
+      "expected_sha256": "86b32db9a06f9694e2a3760c42e5117bcdc5cc1255bb5186ca8ce0305e22f288",
+      "actual_sha256": "86b32db9a06f9694e2a3760c42e5117bcdc5cc1255bb5186ca8ce0305e22f288",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\NotoSansTC-VF.ttf",
+      "exists": true,
+      "expected_sha256": "c6481c5d93420aeac11087367dae56ae7492eb1989ce42f4ca5d5aa5e2db3116",
+      "actual_sha256": "c6481c5d93420aeac11087367dae56ae7492eb1989ce42f4ca5d5aa5e2db3116",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\NotoSansSC-VF.ttf",
+      "exists": true,
+      "expected_sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "actual_sha256": "763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\malgun.ttf",
+      "exists": true,
+      "expected_sha256": "7a183cf1c6c56b9609fcc16eda8b5229fbc11758a21e669ec00343239b02192f",
+      "actual_sha256": "7a183cf1c6c56b9609fcc16eda8b5229fbc11758a21e669ec00343239b02192f",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\msgothic.ttc",
+      "exists": true,
+      "expected_sha256": "4bde3e6392b96910fb59094c6c1a4dbfae18fee78d0bf13dc30616837c4f95db",
+      "actual_sha256": "4bde3e6392b96910fb59094c6c1a4dbfae18fee78d0bf13dc30616837c4f95db",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\seguisym.ttf",
+      "exists": true,
+      "expected_sha256": "a4a35dcc62cd30e1a6c97b695ecef83e59d2b149e3af834f6a49f11851d56b37",
+      "actual_sha256": "a4a35dcc62cd30e1a6c97b695ecef83e59d2b149e3af834f6a49f11851d56b37",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\times.ttf",
+      "exists": true,
+      "expected_sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5",
+      "actual_sha256": "931c5de5c70401d9324d5014c123802b4fb753000360ceb2f56c589403cd58c5",
+      "passed": true
+    },
+    {
+      "path": "C:\\Windows\\Fonts\\timesi.ttf",
+      "exists": true,
+      "expected_sha256": "e7f7a88b65188328aea58670f955022e23c712f55679524729da1e4e03c49d88",
+      "actual_sha256": "e7f7a88b65188328aea58670f955022e23c712f55679524729da1e4e03c49d88",
+      "passed": true
+    }
+  ],
+  "environment": {
+    "python": "3.12.13",
+    "pypdf": "6.10.0",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "passed": true
+}

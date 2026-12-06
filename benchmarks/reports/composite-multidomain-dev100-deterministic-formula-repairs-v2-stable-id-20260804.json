@@ -1,0 +1,38 @@
+{
+  "schema_version": "falconest-deterministic-formula-repair-candidates-1.0",
+  "status": "CANDIDATES_NOT_APPLIED",
+  "created_at": "2026-08-04T11:50:19.302478+00:00",
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "katex_version": "0.18.1",
+  "summary": {
+    "formula_jobs": 13,
+    "deterministic_candidates": 1,
+    "strict_katex_valid": 1,
+    "strict_katex_invalid": 0,
+    "semantic_content_added": 0,
+    "automatic_selected": 0
+  },
+  "candidates": [
+    {
+      "id": "p0013-residual-formula-p13-b14-deterministic-0",
+      "job_id": "p0013-residual-formula-p13-b14",
+      "block_id": "p13-b14",
+      "page": 13,
+      "kind": "inline",
+      "source_latex": "\\underline{\\text{_____}}",
+      "candidate_latex": "\\underline{\\text{\\_\\_\\_\\_\\_}}",
+      "transforms": [
+        "escape-literal-underscores-inside-text"
+      ],
+      "source_structural_risks": [],
+      "candidate_structural_risks": [],
+      "semantic_content_added": false,
+      "automatic_selection": false,
+      "strict_katex_valid": true,
+      "strict_katex_error": null
+    }
+  ],
+  "claim_boundary": "Candidates use a fixed syntax-only transform and add no semantic content. Strict KaTeX validity proves renderability only; candidates remain unapplied until export-level visual and human review confirms equivalence."
+}

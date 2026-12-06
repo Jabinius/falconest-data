@@ -1,0 +1,4025 @@
+{
+  "schema_version": "1.0",
+  "status": "DEVELOPMENT_FAILURE_ANALYSIS",
+  "benchmark": "opendatalab/OmniDocBench v1.7",
+  "split": "dev",
+  "page_count": 70,
+  "frozen_holdout_used": false,
+  "normalization_audit": {
+    "raw_available_pages": 70,
+    "raw_normalized_identical_pages": 70,
+    "missing_raw_pages": [],
+    "different_pages": [],
+    "interpretation": "Byte-identical raw document.md and official prediction mean the measured loss was already present before benchmark export."
+  },
+  "worst_pages": {
+    "text_edit_distance": [
+      {
+        "rank": 1,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_70.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_70.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 2,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_71.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_71.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 3,
+        "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+        "image": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.pdf",
+        "attributes": {
+          "data_source": "PPT2PDF",
+          "language": "simplified_chinese",
+          "layout": "other_layout",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.9960861056751468,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 4,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_69.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_69.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 0.9628378378378378,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 5,
+        "id": "jiaocaineedrop_42351289.pdf_1",
+        "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_42351289.pdf_1.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "simplified_chinese",
+          "layout": "double_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_full_line",
+            "table_horizontal"
+          ]
+        },
+        "value": 0.9073219658976931,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 6,
+        "id": "magazine_TheEconomist.2024.02.24_page_076",
+        "image": "magazine_TheEconomist.2024.02.24_page_076.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\magazine_TheEconomist.2024.02.24_page_076.pdf",
+        "attributes": {
+          "data_source": "magazine",
+          "language": "english",
+          "layout": "other_layout",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_fewer_line",
+            "table_horizontal",
+            "table_span"
+          ]
+        },
+        "value": 0.5652173913043478,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 7,
+        "id": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40",
+        "image": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.pdf",
+        "attributes": {
+          "data_source": "colorful_textbook",
+          "language": "simplified_chinese",
+          "layout": "1andmore_column",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.3762135922330097,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 8,
+        "id": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+        "image": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "english",
+          "layout": "other_layout",
+          "subset": "layout_hard",
+          "special_issue": [
+            "handwriting"
+          ]
+        },
+        "value": 0.3411764705882353,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 9,
+        "id": "notes_9e951846094758afac08c620144e3a76_9",
+        "image": "notes_9e951846094758afac08c620144e3a76_9.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_9e951846094758afac08c620144e3a76_9.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 0.2647058823529412,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 10,
+        "id": "book_zh_CNASGL082006_extracted_page_50",
+        "image": "book_zh_CNASGL082006_extracted_page_50.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_zh_CNASGL082006_extracted_page_50.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_fewer_line",
+            "table_horizontal",
+            "table_with_formula"
+          ]
+        },
+        "value": 0.26136363636363635,
+        "raw_normalized_identical": true
+      }
+    ],
+    "reading_order_edit_distance": [
+      {
+        "rank": 1,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_70.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_70.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 2,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_71.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_71.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 3,
+        "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+        "image": "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8d707810-de48-43ba-81a7-b976918e7be2.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 4,
+        "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+        "image": "page-92062914-ea02-4640-8f54-24623dba4388.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-92062914-ea02-4640-8f54-24623dba4388.pdf",
+        "attributes": {
+          "data_source": "magazine",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": [
+            "with_watermark"
+          ]
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 5,
+        "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+        "image": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.pdf",
+        "attributes": {
+          "data_source": "research_report",
+          "language": "traditional_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 1.0,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 6,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_69.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_69.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 0.9795918367346939,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 7,
+        "id": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100",
+        "image": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "english",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_fewer_line",
+            "table_horizontal",
+            "table_with_formula"
+          ]
+        },
+        "value": 0.7,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 8,
+        "id": "jiaocai_71434495.pdf_0",
+        "image": "jiaocai_71434495.pdf_0.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocai_71434495.pdf_0.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "simplified_chinese",
+          "layout": "double_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_full_line",
+            "table_horizontal"
+          ]
+        },
+        "value": 0.5319148936170213,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 9,
+        "id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+        "image": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.pdf",
+        "attributes": {
+          "data_source": "research_report",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 0.5,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 10,
+        "id": "yanbaopptmerge_yanbaoPPT_1695",
+        "image": "yanbaopptmerge_yanbaoPPT_1695.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaopptmerge_yanbaoPPT_1695.pdf",
+        "attributes": {
+          "data_source": "PPT2PDF",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "colorful_backgroud",
+            "table_full_line",
+            "table_horizontal",
+            "table_span"
+          ]
+        },
+        "value": 0.5,
+        "raw_normalized_identical": true
+      }
+    ],
+    "table_teds": [
+      {
+        "rank": 1,
+        "id": "jiaocaineedrop_42351289.pdf_1",
+        "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_42351289.pdf_1.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "simplified_chinese",
+          "layout": "double_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_full_line",
+            "table_horizontal"
+          ]
+        },
+        "value": 0.15000000000000002,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 2,
+        "id": "jiaocaineedrop_jiaocai_needrop_en_397",
+        "image": "jiaocaineedrop_jiaocai_needrop_en_397.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_397.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_horizontal",
+            "table_span",
+            "watermark",
+            "table_full_line"
+          ]
+        },
+        "value": 0.3907754849251528,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 3,
+        "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+        "image": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.pdf",
+        "attributes": {
+          "data_source": "research_report",
+          "language": "traditional_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 0.49367088607594933,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 4,
+        "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+        "image": "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8d707810-de48-43ba-81a7-b976918e7be2.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 0.5310810628722344,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 5,
+        "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+        "image": "page-f8c08102-a96d-4533-b3a1-dac6020513b5.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "english",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 0.5626120333567142,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 6,
+        "id": "yanbaopptmerge_yanbaoPPT_1695",
+        "image": "yanbaopptmerge_yanbaoPPT_1695.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaopptmerge_yanbaoPPT_1695.pdf",
+        "attributes": {
+          "data_source": "PPT2PDF",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "colorful_backgroud",
+            "table_full_line",
+            "table_horizontal",
+            "table_span"
+          ]
+        },
+        "value": 0.6145833333333334,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 7,
+        "id": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4",
+        "image": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "english",
+          "layout": "1andmore_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_fewer_line",
+            "table_horizontal",
+            "table_span",
+            "table_with_formula"
+          ]
+        },
+        "value": 0.6206008953168044,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 8,
+        "id": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9",
+        "image": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-b9d507e7-1239-42de-b70a-d7ca65393dc9.pdf",
+        "attributes": {
+          "data_source": "research_report",
+          "language": "traditional_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": []
+        },
+        "value": 0.6513157894736842,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 9,
+        "id": "notes_f7f010b78016aeebd76e56d9283eb67f_50",
+        "image": "notes_f7f010b78016aeebd76e56d9283eb67f_50.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_50.pdf",
+        "attributes": {
+          "data_source": "note",
+          "language": "en_ch_mixed",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": []
+        },
+        "value": 0.6530562574226272,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 10,
+        "id": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2",
+        "image": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "table_hard",
+          "special_issue": [
+            "geometric_deformation"
+          ]
+        },
+        "value": 0.7142857142857143,
+        "raw_normalized_identical": true
+      }
+    ],
+    "formula_cdm": [
+      {
+        "rank": 1,
+        "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+        "image": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.pdf",
+        "attributes": {
+          "data_source": "PPT2PDF",
+          "language": "simplified_chinese",
+          "layout": "other_layout",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.7776666666666667,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 2,
+        "id": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+        "image": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "english",
+          "layout": "other_layout",
+          "subset": "layout_hard",
+          "special_issue": [
+            "handwriting"
+          ]
+        },
+        "value": 0.9133333333333334,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 3,
+        "id": "jiaocai_71434495.pdf_0",
+        "image": "jiaocai_71434495.pdf_0.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocai_71434495.pdf_0.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "simplified_chinese",
+          "layout": "double_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_full_line",
+            "table_horizontal"
+          ]
+        },
+        "value": 0.9219230769230768,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 4,
+        "id": "jiaocaineedrop_42351289.pdf_1",
+        "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_42351289.pdf_1.pdf",
+        "attributes": {
+          "data_source": "exam_paper",
+          "language": "simplified_chinese",
+          "layout": "double_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_full_line",
+            "table_horizontal"
+          ]
+        },
+        "value": 0.9570000000000001,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 5,
+        "id": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099",
+        "image": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "equation_hard",
+          "special_issue": [
+            "with_watermark",
+            "fuzzy_content"
+          ]
+        },
+        "value": 0.970375,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 6,
+        "id": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89",
+        "image": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "equation_hard",
+          "special_issue": [
+            "geometric_deformation"
+          ]
+        },
+        "value": 0.9726363636363636,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 7,
+        "id": "book_zh_CNASGL082006_extracted_page_50",
+        "image": "book_zh_CNASGL082006_extracted_page_50.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_zh_CNASGL082006_extracted_page_50.pdf",
+        "attributes": {
+          "data_source": "book",
+          "language": "simplified_chinese",
+          "layout": "single_column",
+          "subset": "v1.5",
+          "special_issue": [
+            "table_fewer_line",
+            "table_horizontal",
+            "table_with_formula"
+          ]
+        },
+        "value": 0.9761428571428572,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 8,
+        "id": "page-f9583127-1277-4424-be9d-35430e0aedd6",
+        "image": "page-f9583127-1277-4424-be9d-35430e0aedd6.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f9583127-1277-4424-be9d-35430e0aedd6.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "english",
+          "layout": "single_column",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.983,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 9,
+        "id": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834",
+        "image": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "english",
+          "layout": "single_column",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.9872962962962963,
+        "raw_normalized_identical": true
+      },
+      {
+        "rank": 10,
+        "id": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309",
+        "image": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309.png",
+        "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f108020f-edc5-4a27-85d9-d9d9c5d67309.pdf",
+        "attributes": {
+          "data_source": "academic_literature",
+          "language": "english",
+          "layout": "double_column",
+          "subset": "equation_hard",
+          "special_issue": []
+        },
+        "value": 0.9889411764705883,
+        "raw_normalized_identical": true
+      }
+    ]
+  },
+  "priority_pages": [
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_70.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "dominant_loss": "text",
+      "max_loss": 1.0,
+      "losses": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": 0,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 1.0,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_70.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_70.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_71.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "dominant_loss": "text",
+      "max_loss": 1.0,
+      "losses": {
+        "text": 1.0,
+        "reading_order": 1.0,
+        "table": 0,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 1.0,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_71.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_71.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+      "image": "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 1.0,
+      "losses": {
+        "text": 0.0,
+        "reading_order": 1.0,
+        "table": 0.46891893712776556,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.6175245262733503,
+        "table_teds": 0.5310810628722344,
+        "table_structure_teds": 0.568922305764411,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8d707810-de48-43ba-81a7-b976918e7be2.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8d707810-de48-43ba-81a7-b976918e7be2.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+      "image": "page-92062914-ea02-4640-8f54-24623dba4388.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": [
+          "with_watermark"
+        ]
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 1.0,
+      "losses": {
+        "text": 0.0,
+        "reading_order": 1.0,
+        "table": 0.11809269162210334,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.6724460855139937,
+        "table_teds": 0.8819073083778967,
+        "table_structure_teds": 0.8912655971479501,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-92062914-ea02-4640-8f54-24623dba4388.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-92062914-ea02-4640-8f54-24623dba4388.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+      "image": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 1.0,
+      "losses": {
+        "text": 0.0,
+        "reading_order": 1.0,
+        "table": 0.5063291139240507,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.7169179229480737,
+        "table_teds": 0.49367088607594933,
+        "table_structure_teds": 0.7215189873417722,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+      "image": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.png",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "dominant_loss": "text",
+      "max_loss": 0.9960861056751468,
+      "losses": {
+        "text": 0.9960861056751468,
+        "reading_order": 0.2222222222222222,
+        "table": 0,
+        "formula": 0.22233333333333327
+      },
+      "metrics": {
+        "text_edit_distance": 0.9960861056751468,
+        "reading_order_edit_distance": 0.2222222222222222,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.4827586206896552,
+        "formula_cdm": 0.7776666666666667
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_69.jpg",
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 0.9795918367346939,
+      "losses": {
+        "text": 0.9628378378378378,
+        "reading_order": 0.9795918367346939,
+        "table": 0,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.9628378378378378,
+        "reading_order_edit_distance": 0.9795918367346939,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_69.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_69.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "jiaocaineedrop_42351289.pdf_1",
+      "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ]
+      },
+      "dominant_loss": "text",
+      "max_loss": 0.9073219658976931,
+      "losses": {
+        "text": 0.9073219658976931,
+        "reading_order": 0.34782608695652173,
+        "table": 0.85,
+        "formula": 0.04299999999999993
+      },
+      "metrics": {
+        "text_edit_distance": 0.9073219658976931,
+        "reading_order_edit_distance": 0.34782608695652173,
+        "table_edit_distance": 0.8703703703703703,
+        "table_teds": 0.15000000000000002,
+        "table_structure_teds": 0.15000000000000002,
+        "formula_edit_distance": 0.08235294117647059,
+        "formula_cdm": 0.9570000000000001
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_42351289.pdf_1.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_42351289.pdf_1.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100",
+      "image": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.png",
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_with_formula"
+        ]
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 0.7,
+      "losses": {
+        "text": 0.17588932806324112,
+        "reading_order": 0.7,
+        "table": 0.07773809523809527,
+        "formula": 0.0
+      },
+      "metrics": {
+        "text_edit_distance": 0.17588932806324112,
+        "reading_order_edit_distance": 0.7,
+        "table_edit_distance": 0.6222654350996597,
+        "table_teds": 0.9222619047619047,
+        "table_structure_teds": 0.9375,
+        "formula_edit_distance": 0.005917159763313609,
+        "formula_cdm": 1.0
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_397",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_397.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_span",
+          "watermark",
+          "table_full_line"
+        ]
+      },
+      "dominant_loss": "table",
+      "max_loss": 0.6092245150748472,
+      "losses": {
+        "text": 0.009917355371900827,
+        "reading_order": 0.07142857142857142,
+        "table": 0.6092245150748472,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.009917355371900827,
+        "reading_order_edit_distance": 0.07142857142857142,
+        "table_edit_distance": 0.5325520833333334,
+        "table_teds": 0.3907754849251528,
+        "table_structure_teds": 0.5,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_397.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_397.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "magazine_TheEconomist.2024.02.24_page_076",
+      "image": "magazine_TheEconomist.2024.02.24_page_076.png",
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_span"
+        ]
+      },
+      "dominant_loss": "text",
+      "max_loss": 0.5652173913043478,
+      "losses": {
+        "text": 0.5652173913043478,
+        "reading_order": 0.14285714285714285,
+        "table": 0.11257038412055176,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.5652173913043478,
+        "reading_order_edit_distance": 0.14285714285714285,
+        "table_edit_distance": 0.6927214493533166,
+        "table_teds": 0.8874296158794482,
+        "table_structure_teds": 0.9315210149755236,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\magazine_TheEconomist.2024.02.24_page_076.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.02.24_page_076.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "jiaocai_71434495.pdf_0",
+      "image": "jiaocai_71434495.pdf_0.jpg",
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ]
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 0.5319148936170213,
+      "losses": {
+        "text": 0.2222222222222222,
+        "reading_order": 0.5319148936170213,
+        "table": 0.0,
+        "formula": 0.07807692307692315
+      },
+      "metrics": {
+        "text_edit_distance": 0.2222222222222222,
+        "reading_order_edit_distance": 0.5319148936170213,
+        "table_edit_distance": 0.46153846153846156,
+        "table_teds": 1.0,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": 0.053946053946053944,
+        "formula_cdm": 0.9219230769230768
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocai_71434495.pdf_0.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocai_71434495.pdf_0.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.png",
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 0.5,
+      "losses": {
+        "text": 0.0,
+        "reading_order": 0.5,
+        "table": 0.22499999999999998,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.5,
+        "table_edit_distance": 0.7899090157154673,
+        "table_teds": 0.775,
+        "table_structure_teds": 0.8,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "yanbaopptmerge_yanbaoPPT_1695",
+      "image": "yanbaopptmerge_yanbaoPPT_1695.jpg",
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "colorful_backgroud",
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ]
+      },
+      "dominant_loss": "reading_order",
+      "max_loss": 0.5,
+      "losses": {
+        "text": 0.0,
+        "reading_order": 0.5,
+        "table": 0.38541666666666663,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.5,
+        "table_edit_distance": 0.4863013698630137,
+        "table_teds": 0.6145833333333334,
+        "table_structure_teds": 0.625,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaopptmerge_yanbaoPPT_1695.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaopptmerge_yanbaoPPT_1695.md",
+      "raw_normalized_identical": true
+    },
+    {
+      "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+      "image": "page-f8c08102-a96d-4533-b3a1-dac6020513b5.png",
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "dominant_loss": "table",
+      "max_loss": 0.43738796664328583,
+      "losses": {
+        "text": 0.006578947368421052,
+        "reading_order": 0.25,
+        "table": 0.43738796664328583,
+        "formula": 0
+      },
+      "metrics": {
+        "text_edit_distance": 0.006578947368421052,
+        "reading_order_edit_distance": 0.25,
+        "table_edit_distance": 0.7383968093965027,
+        "table_teds": 0.5626120333567142,
+        "table_structure_teds": 0.5638297872340425,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      },
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.md",
+      "raw_normalized_identical": true
+    }
+  ],
+  "groups": {
+    "data_source": {
+      "PPT2PDF": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.20858854206745225,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.2111111111111111,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.8072916666666667,
+            "pages": 2
+          },
+          "formula_cdm": {
+            "mean": 0.8888333333333334,
+            "pages": 2
+          }
+        }
+      },
+      "academic_literature": {
+        "page_count": 10,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.07065203883643197,
+            "pages": 9
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.20084415584415583,
+            "pages": 10
+          },
+          "table_teds": {
+            "mean": 0.7082057661561184,
+            "pages": 5
+          },
+          "formula_cdm": {
+            "mean": 0.9939307500778088,
+            "pages": 7
+          }
+        }
+      },
+      "book": {
+        "page_count": 11,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0856864441460474,
+            "pages": 11
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.12147413989519253,
+            "pages": 11
+          },
+          "table_teds": {
+            "mean": 0.7898378265483529,
+            "pages": 3
+          },
+          "formula_cdm": {
+            "mean": 0.9878356679035251,
+            "pages": 7
+          }
+        }
+      },
+      "colorful_textbook": {
+        "page_count": 6,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.06270226537216829,
+            "pages": 6
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.06944444444444443,
+            "pages": 6
+          },
+          "table_teds": {
+            "mean": 0.8455748214907698,
+            "pages": 2
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "exam_paper": {
+        "page_count": 13,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.18443043667707185,
+            "pages": 12
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.18819558180842236,
+            "pages": 13
+          },
+          "table_teds": {
+            "mean": 0.7592818132380217,
+            "pages": 8
+          },
+          "formula_cdm": {
+            "mean": 0.9307521367521367,
+            "pages": 3
+          }
+        }
+      },
+      "historical_document": {
+        "page_count": 3,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.06453468377484246,
+            "pages": 3
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.10752688172043011,
+            "pages": 3
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "magazine": {
+        "page_count": 6,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.11596666400327289,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.22380952380952382,
+            "pages": 6
+          },
+          "table_teds": {
+            "mean": 0.8564456414191151,
+            "pages": 3
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "newspaper": {
+        "page_count": 4,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.007670143200483732,
+            "pages": 4
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.005434782608695652,
+            "pages": 4
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "note": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.6470296565856843,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.6459183673469389,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.6530562574226272,
+            "pages": 1
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "research_report": {
+        "page_count": 7,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.005695347559300303,
+            "pages": 6
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.30520669806384093,
+            "pages": 7
+          },
+          "table_teds": {
+            "mean": 0.7770050455787646,
+            "pages": 7
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      }
+    },
+    "language": {
+      "en_ch_mixed": {
+        "page_count": 10,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.37858315380550683,
+            "pages": 9
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.4491929499072357,
+            "pages": 10
+          },
+          "table_teds": {
+            "mean": 0.5916448679716703,
+            "pages": 4
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "english": {
+        "page_count": 23,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.09918461002558421,
+            "pages": 22
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.11920064812314339,
+            "pages": 23
+          },
+          "table_teds": {
+            "mean": 0.8099482055068373,
+            "pages": 7
+          },
+          "formula_cdm": {
+            "mean": 0.9878676398566774,
+            "pages": 11
+          }
+        }
+      },
+      "other": {
+        "page_count": 1,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0,
+            "pages": 1
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.0,
+            "pages": 1
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "simplified_chinese": {
+        "page_count": 31,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.11960123671887363,
+            "pages": 30
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.18816429415324293,
+            "pages": 31
+          },
+          "table_teds": {
+            "mean": 0.8241550388101646,
+            "pages": 17
+          },
+          "formula_cdm": {
+            "mean": 0.9469679955461205,
+            "pages": 8
+          }
+        }
+      },
+      "traditional_chinese": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.026708045969492326,
+            "pages": 4
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.25,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.6350352410562271,
+            "pages": 3
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      }
+    },
+    "layout": {
+      "1andmore_column": {
+        "page_count": 4,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0987346699585727,
+            "pages": 4
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.13333333333333333,
+            "pages": 4
+          },
+          "table_teds": {
+            "mean": 0.8103004476584021,
+            "pages": 2
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "double_column": {
+        "page_count": 7,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.23564226795004264,
+            "pages": 6
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.18963619983917093,
+            "pages": 7
+          },
+          "table_teds": {
+            "mean": 0.7791452991452992,
+            "pages": 5
+          },
+          "formula_cdm": {
+            "mean": 0.9559547511312217,
+            "pages": 3
+          }
+        }
+      },
+      "other_layout": {
+        "page_count": 14,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.16652780393982947,
+            "pages": 14
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.12188348840322392,
+            "pages": 14
+          },
+          "table_teds": {
+            "mean": 0.8427276217150799,
+            "pages": 4
+          },
+          "formula_cdm": {
+            "mean": 0.9227500000000001,
+            "pages": 4
+          }
+        }
+      },
+      "single_column": {
+        "page_count": 40,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.13814286107452683,
+            "pages": 37
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.268737048870063,
+            "pages": 40
+          },
+          "table_teds": {
+            "mean": 0.7532360207736202,
+            "pages": 20
+          },
+          "formula_cdm": {
+            "mean": 0.9902853124498958,
+            "pages": 12
+          }
+        }
+      },
+      "three_column": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.006542337561388133,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.0,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      }
+    },
+    "subset": {
+      "equation_hard": {
+        "page_count": 12,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.18175312658539536,
+            "pages": 12
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.05185185185185185,
+            "pages": 12
+          },
+          "table_teds": {
+            "mean": 0.9349206349206349,
+            "pages": 1
+          },
+          "formula_cdm": {
+            "mean": 0.970353521399377,
+            "pages": 11
+          }
+        }
+      },
+      "layout_hard": {
+        "page_count": 12,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.09772659870146294,
+            "pages": 12
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.10010516433502713,
+            "pages": 12
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": 0.9566666666666668,
+            "pages": 2
+          }
+        }
+      },
+      "table_hard": {
+        "page_count": 12,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.004527892524913652,
+            "pages": 9
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.416042291042291,
+            "pages": 12
+          },
+          "table_teds": {
+            "mean": 0.7517279701881763,
+            "pages": 12
+          },
+          "formula_cdm": {
+            "mean": 1.0,
+            "pages": 1
+          }
+        }
+      },
+      "v1.5": {
+        "page_count": 34,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.1784748895178809,
+            "pages": 33
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.2206072305266219,
+            "pages": 34
+          },
+          "table_teds": {
+            "mean": 0.7775723342331817,
+            "pages": 18
+          },
+          "formula_cdm": {
+            "mean": 0.9710131868131867,
+            "pages": 5
+          }
+        }
+      }
+    },
+    "special_issue": {
+      "None": {
+        "page_count": 3,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.01206594554817194,
+            "pages": 3
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.0,
+            "pages": 3
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": 1.0,
+            "pages": 1
+          }
+        }
+      },
+      "colorful_backgroud": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0030592734225621415,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.15,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.7868371212121211,
+            "pages": 3
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "fuzzy_content": {
+        "page_count": 1,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.005970149253731343,
+            "pages": 1
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.0,
+            "pages": 1
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": 0.970375,
+            "pages": 1
+          }
+        }
+      },
+      "fuzzy_scan": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0482736207663314,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.04661319073083779,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.9980429292929293,
+            "pages": 2
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "geometric_deformation": {
+        "page_count": 4,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.05825734329468305,
+            "pages": 4
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.20474504514630398,
+            "pages": 4
+          },
+          "table_teds": {
+            "mean": 0.7142857142857143,
+            "pages": 1
+          },
+          "formula_cdm": {
+            "mean": 0.9726363636363636,
+            "pages": 1
+          }
+        }
+      },
+      "handwriting": {
+        "page_count": 1,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.3411764705882353,
+            "pages": 1
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.3333333333333333,
+            "pages": 1
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": 0.9133333333333334,
+            "pages": 1
+          }
+        }
+      },
+      "table_fewer_line": {
+        "page_count": 6,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.20423908866650126,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.2988095238095238,
+            "pages": 6
+          },
+          "table_teds": {
+            "mean": 0.8181641287136822,
+            "pages": 6
+          },
+          "formula_cdm": {
+            "mean": 0.9880714285714286,
+            "pages": 2
+          }
+        }
+      },
+      "table_full_line": {
+        "page_count": 15,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.10473905887920422,
+            "pages": 14
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.1680414067158367,
+            "pages": 15
+          },
+          "table_teds": {
+            "mean": 0.7618170438380951,
+            "pages": 11
+          },
+          "formula_cdm": {
+            "mean": 0.9394615384615385,
+            "pages": 2
+          }
+        }
+      },
+      "table_horizontal": {
+        "page_count": 21,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.12491092121124976,
+            "pages": 20
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.19905451953625525,
+            "pages": 21
+          },
+          "table_teds": {
+            "mean": 0.784896809339685,
+            "pages": 17
+          },
+          "formula_cdm": {
+            "mean": 0.9637664835164835,
+            "pages": 4
+          }
+        }
+      },
+      "table_omission_line": {
+        "page_count": 1,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.010676156583629894,
+            "pages": 1
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.2,
+            "pages": 1
+          },
+          "table_teds": {
+            "mean": 0.8,
+            "pages": 1
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "table_span": {
+        "page_count": 8,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.09439790029297578,
+            "pages": 7
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.21428571428571427,
+            "pages": 8
+          },
+          "table_teds": {
+            "mean": 0.7000780829456341,
+            "pages": 8
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "table_with_formula": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.09041113369316062,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.26999999999999996,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.7651341664786642,
+            "pages": 5
+          },
+          "formula_cdm": {
+            "mean": 0.9880714285714286,
+            "pages": 2
+          }
+        }
+      },
+      "table_with_img": {
+        "page_count": 5,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.00038173142467620995,
+            "pages": 5
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.05434782608695652,
+            "pages": 5
+          },
+          "table_teds": {
+            "mean": 0.9413074712643679,
+            "pages": 1
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "text_L-shaped_wrap": {
+        "page_count": 2,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.05259026687598116,
+            "pages": 2
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.0,
+            "pages": 2
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": 1.0,
+            "pages": 1
+          }
+        }
+      },
+      "transparent_pages": {
+        "page_count": 4,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.10666220099849696,
+            "pages": 4
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.12414187643020595,
+            "pages": 4
+          },
+          "table_teds": {
+            "mean": null,
+            "pages": 0
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "watermark": {
+        "page_count": 6,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.0367740300397044,
+            "pages": 6
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.07798220298220297,
+            "pages": 6
+          },
+          "table_teds": {
+            "mean": 0.7841758788070458,
+            "pages": 4
+          },
+          "formula_cdm": {
+            "mean": null,
+            "pages": 0
+          }
+        }
+      },
+      "with_watermark": {
+        "page_count": 7,
+        "metrics": {
+          "text_edit_distance": {
+            "mean": 0.05477031583797304,
+            "pages": 6
+          },
+          "reading_order_edit_distance": {
+            "mean": 0.20382441691812678,
+            "pages": 7
+          },
+          "table_teds": {
+            "mean": 0.8868607563460504,
+            "pages": 2
+          },
+          "formula_cdm": {
+            "mean": 0.9851875,
+            "pages": 2
+          }
+        }
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "PPT_linear-algebra primer_page_007",
+      "image": "PPT_linear-algebra primer_page_007.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\PPT_linear-algebra primer_page_007.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\PPT_linear-algebra primer_page_007.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-421661ea26-mu-hybrid\\document.md",
+      "raw_sha256": "369cdfd1f599c8f91e2edec8d1503a1f81e91247ac253ce09455e80d2e6c76ad",
+      "prediction_sha256": "369cdfd1f599c8f91e2edec8d1503a1f81e91247ac253ce09455e80d2e6c76ad",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "None"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.03225806451612903,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.0,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100",
+      "image": "book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\book_en_国外数学教材-数论-Melvyn B. Nathanson—Elementary Methods in Number Theory_0100.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\odbr2\\ob-40b1f2c758-mu-hybrid-short-retry\\document.md",
+      "raw_sha256": "669471f5afb415a464183b564a8c67e3bcc61014b3f00438f9032980a61d73fb",
+      "prediction_sha256": "669471f5afb415a464183b564a8c67e3bcc61014b3f00438f9032980a61d73fb",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_with_formula"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.17588932806324112,
+        "reading_order_edit_distance": 0.7,
+        "table_edit_distance": 0.6222654350996597,
+        "table_teds": 0.9222619047619047,
+        "table_structure_teds": 0.9375,
+        "formula_edit_distance": 0.005917159763313609,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "book_zh_CNASGL082006_extracted_page_50",
+      "image": "book_zh_CNASGL082006_extracted_page_50.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\book_zh_CNASGL082006_extracted_page_50.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\book_zh_CNASGL082006_extracted_page_50.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-238af1788d-mu-hybrid\\document.md",
+      "raw_sha256": "3021dbd7dbd53e7282bc3153a8634a60d66423d4cddcaf6fea4b1bec13b4269b",
+      "prediction_sha256": "3021dbd7dbd53e7282bc3153a8634a60d66423d4cddcaf6fea4b1bec13b4269b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_with_formula"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.26136363636363635,
+        "reading_order_edit_distance": 0.08333333333333333,
+        "table_edit_distance": 0.6739788199697428,
+        "table_teds": 0.7329658605974396,
+        "table_structure_teds": 0.7567567567567568,
+        "formula_edit_distance": 0.026936026936026935,
+        "formula_cdm": 0.9761428571428572
+      }
+    },
+    {
+      "id": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067",
+      "image": "color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\color_textbook_教材全解1+1二年级上册英语上海牛津版_page_067.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-0e6cb89f16-mu-hybrid\\document.md",
+      "raw_sha256": "95ba9403f125cbff7788029a53fac043237d14a62410c1726f9fac27a4d750c9",
+      "prediction_sha256": "95ba9403f125cbff7788029a53fac043237d14a62410c1726f9fac27a4d750c9",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_with_img",
+          "table_horizontal"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185",
+      "image": "docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_dianzishu_zhongwenzaixian-o.O-61520814.pdf_185.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\odbr2\\ob-1c58cfa0d4-mu-hybrid-short-retry\\document.md",
+      "raw_sha256": "2da50af0cce8900b42d78d7effa5aa2dc46ca0acda7c962cfa3022646d4eb651",
+      "prediction_sha256": "2da50af0cce8900b42d78d7effa5aa2dc46ca0acda7c962cfa3022646d4eb651",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_omission_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.010676156583629894,
+        "reading_order_edit_distance": 0.2,
+        "table_edit_distance": 0.625,
+        "table_teds": 0.8,
+        "table_structure_teds": 0.8,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4",
+      "image": "docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_llm-raw-scihub-o.O-bf03175144.pdf_4.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-2914d3b923-mu-hybrid\\document.md",
+      "raw_sha256": "2b0e44d34e36c8de6172f6773fa32567bfb70af9a044cd63dc1519d6074562ac",
+      "prediction_sha256": "2b0e44d34e36c8de6172f6773fa32567bfb70af9a044cd63dc1519d6074562ac",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "1andmore_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_span",
+          "table_with_formula"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0041265474552957355,
+        "reading_order_edit_distance": 0.2,
+        "table_edit_distance": 0.7060445276737412,
+        "table_teds": 0.6206008953168044,
+        "table_structure_teds": 0.8295454545454546,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2",
+      "image": "docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\docstructbench_llm-raw-the-eye-o.O-Character%20Sheet%20-%20Form%20Fillable.pdf_2.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\odbr2\\ob-29a5aa87f7-mu-hybrid-short-retry\\document.md",
+      "raw_sha256": "d3005311ebec6b9b19e3dfdb49dd3baccb6100ead1be9c376dc60b6b62b9eb5f",
+      "prediction_sha256": "d3005311ebec6b9b19e3dfdb49dd3baccb6100ead1be9c376dc60b6b62b9eb5f",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span",
+          "table_fewer_line"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 0.3333333333333333,
+        "table_edit_distance": 0.6410899964144855,
+        "table_teds": 0.7457264957264957,
+        "table_structure_teds": 0.7753739316239315,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocai_71434495.pdf_0",
+      "image": "jiaocai_71434495.pdf_0.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocai_71434495.pdf_0.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocai_71434495.pdf_0.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-f0b904e939-mu-hybrid\\document.md",
+      "raw_sha256": "bcd51ad413fcbf65820d04ed11724694a7a456b2ee27c650be8d53f2bc2b8401",
+      "prediction_sha256": "bcd51ad413fcbf65820d04ed11724694a7a456b2ee27c650be8d53f2bc2b8401",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.2222222222222222,
+        "reading_order_edit_distance": 0.5319148936170213,
+        "table_edit_distance": 0.46153846153846156,
+        "table_teds": 1.0,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": 0.053946053946053944,
+        "formula_cdm": 0.9219230769230768
+      }
+    },
+    {
+      "id": "jiaocaineedrop_42351289.pdf_1",
+      "image": "jiaocaineedrop_42351289.pdf_1.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_42351289.pdf_1.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_42351289.pdf_1.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-90e020f2a2-mu-hybrid\\document.md",
+      "raw_sha256": "8e2483d707f867408ae77fe1de8d66b4e0615c646b58fe3da5e4a6444bf3d164",
+      "prediction_sha256": "8e2483d707f867408ae77fe1de8d66b4e0615c646b58fe3da5e4a6444bf3d164",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.9073219658976931,
+        "reading_order_edit_distance": 0.34782608695652173,
+        "table_edit_distance": 0.8703703703703703,
+        "table_teds": 0.15000000000000002,
+        "table_structure_teds": 0.15000000000000002,
+        "formula_edit_distance": 0.08235294117647059,
+        "formula_cdm": 0.9570000000000001
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_1776",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_1776.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_1776.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_1776.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-d14aabe37f-mu-hybrid\\document.md",
+      "raw_sha256": "d020ffae1e347beeb7a92ab55ffc40855ab1641c623fab44956fd27a9f77ef9d",
+      "prediction_sha256": "d020ffae1e347beeb7a92ab55ffc40855ab1641c623fab44956fd27a9f77ef9d",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "table_with_img",
+          "colorful_backgroud",
+          "fuzzy_scan"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2124",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2124.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_2124.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2124.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-ddf271c268-mu-hybrid\\document.md",
+      "raw_sha256": "90cec436915927abf292cb8775dbd36e9164937c5f9ac16ff6b20f2b374d892b",
+      "prediction_sha256": "90cec436915927abf292cb8775dbd36e9164937c5f9ac16ff6b20f2b374d892b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.07084785133565621,
+        "reading_order_edit_distance": 0.1,
+        "table_edit_distance": 0.5117096018735363,
+        "table_teds": 0.7916666666666666,
+        "table_structure_teds": 0.7916666666666666,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2360",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2360.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_2360.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2360.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-120a915b57-mu-hybrid\\document.md",
+      "raw_sha256": "c773339609140371aeb21f00abb6bc15bf4650d60c21bf2e88f3ea4b6ab5c981",
+      "prediction_sha256": "c773339609140371aeb21f00abb6bc15bf4650d60c21bf2e88f3ea4b6ab5c981",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "fuzzy_scan"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.13473684210526315,
+        "reading_order_edit_distance": 0.058823529411764705,
+        "table_edit_distance": 0.5191740412979351,
+        "table_teds": 1.0,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_2509",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_2509.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_2509.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_2509.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-1d2f8d0a50-mu-hybrid\\document.md",
+      "raw_sha256": "cb17e08cdd3fa48240773180ccbd3be78a576c2353137970376cdd3806b96c4a",
+      "prediction_sha256": "cb17e08cdd3fa48240773180ccbd3be78a576c2353137970376cdd3806b96c4a",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "watermark",
+          "fuzzy_scan"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.09133489461358314,
+        "reading_order_edit_distance": 0.09090909090909091,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_3713",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_3713.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_3713.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_3713.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-eac9816e3f-mu-hybrid\\document.md",
+      "raw_sha256": "c6fb3e1b9daa5d0e1528108b25f2ffa3475cec95dae2db31dd42e8a1c06330aa",
+      "prediction_sha256": "c6fb3e1b9daa5d0e1528108b25f2ffa3475cec95dae2db31dd42e8a1c06330aa",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "watermark"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.10409556313993173,
+        "reading_order_edit_distance": 0.05555555555555555,
+        "table_edit_distance": 0.6552901023890785,
+        "table_teds": 1.0,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_397",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_397.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_397.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_397.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-6ee8ca59a1-mu-hybrid\\document.md",
+      "raw_sha256": "f156795d7ba5a566b84ccc9e5a10c593aa86bd31472dd1308998c136c60a2c8b",
+      "prediction_sha256": "f156795d7ba5a566b84ccc9e5a10c593aa86bd31472dd1308998c136c60a2c8b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_span",
+          "watermark",
+          "table_full_line"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.009917355371900827,
+        "reading_order_edit_distance": 0.07142857142857142,
+        "table_edit_distance": 0.5325520833333334,
+        "table_teds": 0.3907754849251528,
+        "table_structure_teds": 0.5,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_439",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_439.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_439.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_439.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-2d30f2dcc3-mu-hybrid\\document.md",
+      "raw_sha256": "9ef13ee4bb2355e016edd50080003c337dce1204497355c70923315d9e7094ec",
+      "prediction_sha256": "9ef13ee4bb2355e016edd50080003c337dce1204497355c70923315d9e7094ec",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "table_span",
+          "watermark",
+          "table_with_formula",
+          "colorful_backgroud"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.16666666666666666,
+        "table_edit_distance": 0.6604477611940298,
+        "table_teds": 0.7498421717171717,
+        "table_structure_teds": 0.8125,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_673",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_673.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_673.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_673.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-76d394d8e3-mu-hybrid\\document.md",
+      "raw_sha256": "b22b2a62c7610aa12913a6ffff7cb1774d444d19ff2044887725d23c00f9201d",
+      "prediction_sha256": "b22b2a62c7610aa12913a6ffff7cb1774d444d19ff2044887725d23c00f9201d",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.25,
+        "table_edit_distance": 0.47307692307692306,
+        "table_teds": 0.9413074712643679,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_85",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_85.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_85.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_85.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-939d682ba8-mu-hybrid\\document.md",
+      "raw_sha256": "47664bcef36604400d06b463d2a7ca7feedccafe8fc1ba15b1a380c1ead8d25e",
+      "prediction_sha256": "47664bcef36604400d06b463d2a7ca7feedccafe8fc1ba15b1a380c1ead8d25e",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img",
+          "watermark",
+          "fuzzy_scan"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "jiaocaineedrop_jiaocai_needrop_en_854",
+      "image": "jiaocaineedrop_jiaocai_needrop_en_854.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\jiaocaineedrop_jiaocai_needrop_en_854.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\jiaocaineedrop_jiaocai_needrop_en_854.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-6e28c19e0f-mu-hybrid\\document.md",
+      "raw_sha256": "4feb35c15649b692ded37dbb85134e4e7c40c6b56c34cff863111f8af8d9da77",
+      "prediction_sha256": "4feb35c15649b692ded37dbb85134e4e7c40c6b56c34cff863111f8af8d9da77",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_horizontal",
+          "table_full_line",
+          "watermark",
+          "fuzzy_scan",
+          "colorful_backgroud"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.015296367112810707,
+        "reading_order_edit_distance": 0.08333333333333333,
+        "table_edit_distance": 0.4293785310734463,
+        "table_teds": 0.9960858585858585,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.02.24_page_076",
+      "image": "magazine_TheEconomist.2024.02.24_page_076.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\magazine_TheEconomist.2024.02.24_page_076.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.02.24_page_076.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-84a19f4f29-mu-hybrid\\document.md",
+      "raw_sha256": "ddd6124ec5dfb078ac3ba1c86a79eec236dc54316525921f2983fdbf9be7b03c",
+      "prediction_sha256": "ddd6124ec5dfb078ac3ba1c86a79eec236dc54316525921f2983fdbf9be7b03c",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal",
+          "table_span"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.5652173913043478,
+        "reading_order_edit_distance": 0.14285714285714285,
+        "table_edit_distance": 0.6927214493533166,
+        "table_teds": 0.8874296158794482,
+        "table_structure_teds": 0.9315210149755236,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.02_page_028",
+      "image": "magazine_TheEconomist.2024.03.02_page_028.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\magazine_TheEconomist.2024.03.02_page_028.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.03.02_page_028.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-05188803b3-mu-hybrid\\document.md",
+      "raw_sha256": "893581109497d495e889e0667a2321686c1d7f5068c213ca35cc588cbee9cd61",
+      "prediction_sha256": "893581109497d495e889e0667a2321686c1d7f5068c213ca35cc588cbee9cd61",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "None"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0021037868162692847,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "magazine_TheEconomist.2024.03.09_page_029",
+      "image": "magazine_TheEconomist.2024.03.09_page_029.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\magazine_TheEconomist.2024.03.09_page_029.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\magazine_TheEconomist.2024.03.09_page_029.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-dba79716c2-mu-hybrid\\document.md",
+      "raw_sha256": "b25ad55c9879f12c5f1973665ce2f944fd49c3bab692eee56e0bafad7e18b69d",
+      "prediction_sha256": "b25ad55c9879f12c5f1973665ce2f944fd49c3bab692eee56e0bafad7e18b69d",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "english",
+        "layout": "three_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "None"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0018359853121175031,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "newspaper_5e266dfd9c498cab274e12a7b4a75755_1",
+      "image": "newspaper_5e266dfd9c498cab274e12a7b4a75755_1.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\newspaper_5e266dfd9c498cab274e12a7b4a75755_1.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_5e266dfd9c498cab274e12a7b4a75755_1.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-8e51dda78b-mu-hybrid\\document.md",
+      "raw_sha256": "3b400034c3f24fd1992d7672bcfadf2f8463cbb039bd3f58f5b46a2fa64713e3",
+      "prediction_sha256": "3b400034c3f24fd1992d7672bcfadf2f8463cbb039bd3f58f5b46a2fa64713e3",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.01769032001590141,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "newspaper_7d8b25729455f1d061a95ec4269d72dc_1",
+      "image": "newspaper_7d8b25729455f1d061a95ec4269d72dc_1.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\newspaper_7d8b25729455f1d061a95ec4269d72dc_1.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_7d8b25729455f1d061a95ec4269d72dc_1.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-797e6f13e3-mu-hybrid\\document.md",
+      "raw_sha256": "0f113f00914cfbb69fe8b9c3ed008243135e98da57958d9a09e4d69c3eb444bf",
+      "prediction_sha256": "0f113f00914cfbb69fe8b9c3ed008243135e98da57958d9a09e4d69c3eb444bf",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.002689204763734153,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032",
+      "image": "newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_Chicago Tribune_0801@magazinesclubnew_page_032.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-16bd3d9488-mu-hybrid\\document.md",
+      "raw_sha256": "f4fbb9c8a7290e8a19380409874e3cf550623b280a2004614e3bc290896fd621",
+      "prediction_sha256": "f4fbb9c8a7290e8a19380409874e3cf550623b280a2004614e3bc290896fd621",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "other_layout",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_full_line",
+          "table_horizontal",
+          "table_with_img"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0019086571233810498,
+        "reading_order_edit_distance": 0.021739130434782608,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "newspaper_fe5ed29024932fad071afc53807b16ba_1",
+      "image": "newspaper_fe5ed29024932fad071afc53807b16ba_1.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\newspaper_fe5ed29024932fad071afc53807b16ba_1.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\newspaper_fe5ed29024932fad071afc53807b16ba_1.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-a725e88754-mu-hybrid\\document.md",
+      "raw_sha256": "5f9b1b79a8c19c022d65123975d0e09ebd65d85bed9f87185b0af869703961da",
+      "prediction_sha256": "5f9b1b79a8c19c022d65123975d0e09ebd65d85bed9f87185b0af869703961da",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "newspaper",
+        "language": "english",
+        "layout": "three_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.008392390898918314,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "notes_9e951846094758afac08c620144e3a76_9",
+      "image": "notes_9e951846094758afac08c620144e3a76_9.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_9e951846094758afac08c620144e3a76_9.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_9e951846094758afac08c620144e3a76_9.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-53f0221cd2-mu-hybrid\\document.md",
+      "raw_sha256": "92e1b197d9eca7391a0d5185d6cd66e379a3f59608a5d7bc60007532647915d2",
+      "prediction_sha256": "92e1b197d9eca7391a0d5185d6cd66e379a3f59608a5d7bc60007532647915d2",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.2647058823529412,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_50",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_50.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_50.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_50.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-61c795c17f-mu-hybrid\\document.md",
+      "raw_sha256": "8f03082eb3320f8c9618d36a6128882ca831a211361fcdf40f9d078a712423a8",
+      "prediction_sha256": "8f03082eb3320f8c9618d36a6128882ca831a211361fcdf40f9d078a712423a8",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0076045627376425855,
+        "reading_order_edit_distance": 0.25,
+        "table_edit_distance": 0.6802345636426353,
+        "table_teds": 0.6530562574226272,
+        "table_structure_teds": 0.7777777777777778,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_69",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_69.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_69.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_69.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-83ec90f9a9-mu-hybrid\\document.md",
+      "raw_sha256": "c9cbb8338c15c2715a2cd0b22200d179b3971d5831a92b16250c24d5694ef609",
+      "prediction_sha256": "c9cbb8338c15c2715a2cd0b22200d179b3971d5831a92b16250c24d5694ef609",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.9628378378378378,
+        "reading_order_edit_distance": 0.9795918367346939,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_70",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_70.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_70.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_70.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-686dc84a09-mu-hybrid\\document.md",
+      "raw_sha256": "ea82c7a00c254a79b542caa5c2ccb06645f393cba2f8f794653ee54149218131",
+      "prediction_sha256": "ea82c7a00c254a79b542caa5c2ccb06645f393cba2f8f794653ee54149218131",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 1.0,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "notes_f7f010b78016aeebd76e56d9283eb67f_71",
+      "image": "notes_f7f010b78016aeebd76e56d9283eb67f_71.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\notes_f7f010b78016aeebd76e56d9283eb67f_71.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\notes_f7f010b78016aeebd76e56d9283eb67f_71.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-35f85c2553-mu-hybrid\\document.md",
+      "raw_sha256": "535f32fc9432b35d133b607228b164fae4c36ab945aef6ce70fd72af2dbebb22",
+      "prediction_sha256": "535f32fc9432b35d133b607228b164fae4c36ab945aef6ce70fd72af2dbebb22",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "note",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 1.0,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-014dee5d-dfce-406b-925e-4ec8ffe4ac16",
+      "image": "page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-014dee5d-dfce-406b-925e-4ec8ffe4ac16.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-05f8972792-mu-hybrid\\document.md",
+      "raw_sha256": "dcfabd5cf4f27f94c21d53384b45a22aefc5ad4984d6b55f2b2128000c2f37e9",
+      "prediction_sha256": "dcfabd5cf4f27f94c21d53384b45a22aefc5ad4984d6b55f2b2128000c2f37e9",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "layout_hard",
+        "special_issue": [
+          "with_watermark",
+          "geometric_deformation"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.10610932475884244,
+        "reading_order_edit_distance": 0.04878048780487805,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2",
+      "image": "page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-0c1be55c-0b1b-4d62-b17d-ed752f9af9f2.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-d02ee79a7f-mu-hybrid\\document.md",
+      "raw_sha256": "4d7f4089646b73647b5e42669a1f8113dbceeec4c0d8cc9856680e90609bd022",
+      "prediction_sha256": "4d7f4089646b73647b5e42669a1f8113dbceeec4c0d8cc9856680e90609bd022",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": [
+          "geometric_deformation"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.3333333333333333,
+        "table_edit_distance": 0.4227053140096618,
+        "table_teds": 0.7142857142857143,
+        "table_structure_teds": 0.7142857142857143,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95",
+      "image": "page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-15cc8cbe-9ce3-4ad8-8737-9159b061ca95.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-6f05ec5c63-mu-hybrid\\document.md",
+      "raw_sha256": "747c1969a0c0953e181e11a7270616cfd4a37aefaef8a6d22a3e7b2f9d2ea330",
+      "prediction_sha256": "747c1969a0c0953e181e11a7270616cfd4a37aefaef8a6d22a3e7b2f9d2ea330",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "double_column",
+        "subset": "layout_hard",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-19300c18-7995-4099-a94c-b4c61d7622cb",
+      "image": "page-19300c18-7995-4099-a94c-b4c61d7622cb.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-19300c18-7995-4099-a94c-b4c61d7622cb.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-19300c18-7995-4099-a94c-b4c61d7622cb.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-7f435fa2f8-mu-hybrid\\document.md",
+      "raw_sha256": "97b1c7ed88c8c7cf492f833dc8af39a4986487696d29b1528e674442816eb824",
+      "prediction_sha256": "97b1c7ed88c8c7cf492f833dc8af39a4986487696d29b1528e674442816eb824",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "other",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-205e4273-5b94-43e5-bfaf-dc882416b067",
+      "image": "page-205e4273-5b94-43e5-bfaf-dc882416b067.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-205e4273-5b94-43e5-bfaf-dc882416b067.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-205e4273-5b94-43e5-bfaf-dc882416b067.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-43e08ea375-mu-hybrid\\document.md",
+      "raw_sha256": "043f2afe3368d373533d69b76c3d6b3085bb3836686f490d67c3c7f2f3f907d9",
+      "prediction_sha256": "043f2afe3368d373533d69b76c3d6b3085bb3836686f490d67c3c7f2f3f907d9",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "layout_hard",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.10543130990415335,
+        "reading_order_edit_distance": 0.10526315789473684,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-21967f5d-667d-488e-a5b3-76b9d6f53656",
+      "image": "page-21967f5d-667d-488e-a5b3-76b9d6f53656.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-21967f5d-667d-488e-a5b3-76b9d6f53656.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-21967f5d-667d-488e-a5b3-76b9d6f53656.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-02d8f13e9e-mu-hybrid\\document.md",
+      "raw_sha256": "ac440b268ace524a76fba562f5d08ba82af33b2e2795f410d04e707c599a1dd9",
+      "prediction_sha256": "ac440b268ace524a76fba562f5d08ba82af33b2e2795f410d04e707c599a1dd9",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.21029910576626581,
+        "formula_cdm": 0.9995454545454545
+      }
+    },
+    {
+      "id": "page-219a47e5-3b78-4fa4-9066-3b95bb342a87",
+      "image": "page-219a47e5-3b78-4fa4-9066-3b95bb342a87.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-219a47e5-3b78-4fa4-9066-3b95bb342a87.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-219a47e5-3b78-4fa4-9066-3b95bb342a87.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-b996b872e4-mu-hybrid\\document.md",
+      "raw_sha256": "5fc645265a79945dff958418375941cff9f18e43c11986486ace36f918a3afdc",
+      "prediction_sha256": "5fc645265a79945dff958418375941cff9f18e43c11986486ace36f918a3afdc",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.16666666666666666,
+        "table_edit_distance": 0.3808580858085809,
+        "table_teds": 0.9465029486203329,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441",
+      "image": "page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-21ad32ba-fd62-43e5-964a-f5e95c0e0441.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-a9cd927912-mu-hybrid\\document.md",
+      "raw_sha256": "e9f0b733d0b8cdeb88f3db6c24e79432774067b7cae424d8f36837d8d01fe689",
+      "prediction_sha256": "e9f0b733d0b8cdeb88f3db6c24e79432774067b7cae424d8f36837d8d01fe689",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": [
+          "handwriting"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.3411764705882353,
+        "reading_order_edit_distance": 0.3333333333333333,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.08962264150943396,
+        "formula_cdm": 0.9133333333333334
+      }
+    },
+    {
+      "id": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40",
+      "image": "page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-374e9c4b-6fdb-4176-8ac7-519b86d97e40.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-52f242ef70-mu-hybrid\\document.md",
+      "raw_sha256": "eacef0bf88b81e87fdab532723ae87911851a2e8e659055bc59b359776ad4073",
+      "prediction_sha256": "eacef0bf88b81e87fdab532723ae87911851a2e8e659055bc59b359776ad4073",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.3762135922330097,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53",
+      "image": "page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-3ecc67a1-9b19-4fb9-b74d-acbb73db5c53.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-10735c81e8-mu-hybrid\\document.md",
+      "raw_sha256": "95c69d784b6e23e2e635f5120f26e2d8d39986bd9ccecdcb81b4a73c63b8c368",
+      "prediction_sha256": "95c69d784b6e23e2e635f5120f26e2d8d39986bd9ccecdcb81b4a73c63b8c368",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "subset": "layout_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.044642857142857144,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099",
+      "image": "page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-4b8f8a9d-e061-4207-a42e-ebf9b7090099.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-04db66bd76-mu-hybrid\\document.md",
+      "raw_sha256": "954fca99ae1e31ae88bd3eba09fe8690711633756c97916d6b2dd130bcef4ed2",
+      "prediction_sha256": "954fca99ae1e31ae88bd3eba09fe8690711633756c97916d6b2dd130bcef4ed2",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": [
+          "with_watermark",
+          "fuzzy_content"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.005970149253731343,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.14130434782608695,
+        "formula_cdm": 0.970375
+      }
+    },
+    {
+      "id": "page-617783f8-bbd6-4faf-bca6-a05222c29314",
+      "image": "page-617783f8-bbd6-4faf-bca6-a05222c29314.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-617783f8-bbd6-4faf-bca6-a05222c29314.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-617783f8-bbd6-4faf-bca6-a05222c29314.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-276f37c444-mu-hybrid\\document.md",
+      "raw_sha256": "b83b0e2a505e68be790c468d66781dd2a5652604ab1592178680f138373f6a3e",
+      "prediction_sha256": "b83b0e2a505e68be790c468d66781dd2a5652604ab1592178680f138373f6a3e",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.17162872154115585,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.08975834292289989,
+        "formula_cdm": 0.9961499999999999
+      }
+    },
+    {
+      "id": "page-8524b54d-6372-4f9e-a662-5254349cfda3",
+      "image": "page-8524b54d-6372-4f9e-a662-5254349cfda3.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8524b54d-6372-4f9e-a662-5254349cfda3.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8524b54d-6372-4f9e-a662-5254349cfda3.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-f07806590c-mu-hybrid\\document.md",
+      "raw_sha256": "bd4d8368aaf3852d685ff3c98cd1a8aa6309cfc4d2d249ef9004309183347cf2",
+      "prediction_sha256": "bd4d8368aaf3852d685ff3c98cd1a8aa6309cfc4d2d249ef9004309183347cf2",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.2222222222222222,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.10301624129930395,
+        "formula_cdm": 0.9982777777777778
+      }
+    },
+    {
+      "id": "page-8d707810-de48-43ba-81a7-b976918e7be2",
+      "image": "page-8d707810-de48-43ba-81a7-b976918e7be2.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8d707810-de48-43ba-81a7-b976918e7be2.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8d707810-de48-43ba-81a7-b976918e7be2.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-e8a476797e-mu-hybrid\\document.md",
+      "raw_sha256": "d6a33c9026eca4c3d33e604a1293cbad130905302dbca42e88f03f4836763138",
+      "prediction_sha256": "d6a33c9026eca4c3d33e604a1293cbad130905302dbca42e88f03f4836763138",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "en_ch_mixed",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.6175245262733503,
+        "table_teds": 0.5310810628722344,
+        "table_structure_teds": 0.568922305764411,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64",
+      "image": "page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-8e2f7ce3-83c4-4977-b6dc-278394c4bd64.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-ea88fa7b08-mu-hybrid\\document.md",
+      "raw_sha256": "f94100281d2c5e12f873f49e67fe5032ea75806f9ecb83043233d2bacbfc8bdb",
+      "prediction_sha256": "f94100281d2c5e12f873f49e67fe5032ea75806f9ecb83043233d2bacbfc8bdb",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": [
+          "geometric_deformation"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.12094395280235988,
+        "reading_order_edit_distance": 0.3225806451612903,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-92062914-ea02-4640-8f54-24623dba4388",
+      "image": "page-92062914-ea02-4640-8f54-24623dba4388.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-92062914-ea02-4640-8f54-24623dba4388.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-92062914-ea02-4640-8f54-24623dba4388.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-bceb5e89c9-mu-hybrid\\document.md",
+      "raw_sha256": "5e5768e49e855934c833302486aea7f7ed8fab70dc482cae4002fadb61787bfd",
+      "prediction_sha256": "5e5768e49e855934c833302486aea7f7ed8fab70dc482cae4002fadb61787bfd",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "magazine",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": [
+          "with_watermark"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.6724460855139937,
+        "table_teds": 0.8819073083778967,
+        "table_structure_teds": 0.8912655971479501,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-942ac90d-4704-43f3-9286-719c7be9e655",
+      "image": "page-942ac90d-4704-43f3-9286-719c7be9e655.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-942ac90d-4704-43f3-9286-719c7be9e655.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-942ac90d-4704-43f3-9286-719c7be9e655.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-93a0605512-mu-hybrid\\document.md",
+      "raw_sha256": "0006df045ae60c3f5a332dbcd05600f672cda2ba1b413c000d9d87a87216a047",
+      "prediction_sha256": "0006df045ae60c3f5a332dbcd05600f672cda2ba1b413c000d9d87a87216a047",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "historical_document",
+        "language": "traditional_chinese",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.028017241379310345,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77",
+      "image": "page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-9f6bc620-1983-4503-bb0f-f9c7949ccb77.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-21242019c8-mu-hybrid\\document.md",
+      "raw_sha256": "b0d371515177f5a8a7ade659194151dba4175e3438707ab024594d191a60a952",
+      "prediction_sha256": "b0d371515177f5a8a7ade659194151dba4175e3438707ab024594d191a60a952",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "table_hard",
+        "special_issue": [
+          "with_watermark"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.2727272727272727,
+        "table_edit_distance": 0.5976877821863456,
+        "table_teds": 0.8918142043142043,
+        "table_structure_teds": 0.9717948717948718,
+        "formula_edit_distance": 0.0,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "page-a6d06208-475c-4c6e-9d84-858f7e2ecf72",
+      "image": "page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-a6d06208-475c-4c6e-9d84-858f7e2ecf72.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-b742d983b5-mu-hybrid\\document.md",
+      "raw_sha256": "6aa994894f9f6f8a57ebcea86b29b63abb83745e2c02c2ffc57193b9f56272bc",
+      "prediction_sha256": "6aa994894f9f6f8a57ebcea86b29b63abb83745e2c02c2ffc57193b9f56272bc",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.15320910973084886,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.06167904054825814,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd",
+      "image": "page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-a70b2ec9-379a-4e83-9f64-852c343ec8cd.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-ae1ddd0f90-mu-hybrid\\document.md",
+      "raw_sha256": "a24009d4ce1469c952f1ddb24527d0cb3c107edfab2f8dea719d7285f8126b52",
+      "prediction_sha256": "a24009d4ce1469c952f1ddb24527d0cb3c107edfab2f8dea719d7285f8126b52",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "colorful_textbook",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-b3394f89-fe60-4f69-a0ee-aca79889950d",
+      "image": "page-b3394f89-fe60-4f69-a0ee-aca79889950d.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-b3394f89-fe60-4f69-a0ee-aca79889950d.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b3394f89-fe60-4f69-a0ee-aca79889950d.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-ad98a053ea-mu-hybrid\\document.md",
+      "raw_sha256": "bf7fedec9bc623d0db38d26f3d7c487255f6566422edb3bb54b4415c9b1504a1",
+      "prediction_sha256": "bf7fedec9bc623d0db38d26f3d7c487255f6566422edb3bb54b4415c9b1504a1",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.0,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8",
+      "image": "page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b342f5e6-cc5a-4920-b1b5-83f96bc476d8.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-5ad61adbfe-mu-hybrid\\document.md",
+      "raw_sha256": "4465d5ef60b391a9a024c87743da32437423f473a6bf71063ac501a8bd7176ff",
+      "prediction_sha256": "4465d5ef60b391a9a024c87743da32437423f473a6bf71063ac501a8bd7176ff",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "layout_hard",
+        "special_issue": [
+          "with_watermark",
+          "transparent_pages"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.1111111111111111,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9",
+      "image": "page-b9d507e7-1239-42de-b70a-d7ca65393dc9.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-b9d507e7-1239-42de-b70a-d7ca65393dc9.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-b9d507e7-1239-42de-b70a-d7ca65393dc9.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-7d8d365702-mu-hybrid\\document.md",
+      "raw_sha256": "85ae03609347a0b72c06044e67c0199788e9108672dfd50b8f3a63e9c3dc29f5",
+      "prediction_sha256": "85ae03609347a0b72c06044e67c0199788e9108672dfd50b8f3a63e9c3dc29f5",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.03212290502793296,
+        "reading_order_edit_distance": 0.125,
+        "table_edit_distance": 0.5430978613091381,
+        "table_teds": 0.6513157894736842,
+        "table_structure_teds": 0.6527777777777778,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd",
+      "image": "page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-ba4443e6-f432-435f-89e7-ddf0a571d2cd.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-258f8ee14c-mu-hybrid\\document.md",
+      "raw_sha256": "4faef94dd469a93ef3a8df801f5a70e3df142493f88faea4034cb3670f5d8f84",
+      "prediction_sha256": "4faef94dd469a93ef3a8df801f5a70e3df142493f88faea4034cb3670f5d8f84",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.9960861056751468,
+        "reading_order_edit_distance": 0.2222222222222222,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.4827586206896552,
+        "formula_cdm": 0.7776666666666667
+      }
+    },
+    {
+      "id": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b",
+      "image": "page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-c7792da7-4167-4f5c-a7ca-ec0f8833f83b.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-995dfc94e9-mu-hybrid\\document.md",
+      "raw_sha256": "cae732d120ba83b3bf70952ebd9962e538c7b704a5158d76ab46488cf00a956b",
+      "prediction_sha256": "cae732d120ba83b3bf70952ebd9962e538c7b704a5158d76ab46488cf00a956b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": null,
+        "reading_order_edit_distance": 1.0,
+        "table_edit_distance": 0.7169179229480737,
+        "table_teds": 0.49367088607594933,
+        "table_structure_teds": 0.7215189873417722,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834",
+      "image": "page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-cdb92c2f-f43f-45ef-ace7-91d4664a7834.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-49b2a8b560-mu-hybrid\\document.md",
+      "raw_sha256": "194e22f6037d3f6a7b029f8a30e5decc7acca250ef3d1e0f2e0904cad827be9b",
+      "prediction_sha256": "194e22f6037d3f6a7b029f8a30e5decc7acca250ef3d1e0f2e0904cad827be9b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.2033898305084746,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.0908542106851796,
+        "formula_cdm": 0.9872962962962963
+      }
+    },
+    {
+      "id": "page-d271a2ab-4523-44c4-94b5-303bf54b69e9",
+      "image": "page-d271a2ab-4523-44c4-94b5-303bf54b69e9.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-d271a2ab-4523-44c4-94b5-303bf54b69e9.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d271a2ab-4523-44c4-94b5-303bf54b69e9.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-9aee48d44e-mu-hybrid\\document.md",
+      "raw_sha256": "a4ea74a7c53301dea56edf888198b070c940607600829e1b5a2831b81d43e714",
+      "prediction_sha256": "a4ea74a7c53301dea56edf888198b070c940607600829e1b5a2831b81d43e714",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "exam_paper",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "layout_hard",
+        "special_issue": [
+          "transparent_pages"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.21010638297872342,
+        "reading_order_edit_distance": 0.391304347826087,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16",
+      "image": "page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d29fe4d2-832a-4ad6-ac80-dc01cf8b0e16.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-28b3797405-mu-hybrid\\document.md",
+      "raw_sha256": "bad6fc0e3171f11c624072bb9303ab6d361edb39ec5a9f6290fed7c2476d8ae6",
+      "prediction_sha256": "bad6fc0e3171f11c624072bb9303ab6d361edb39ec5a9f6290fed7c2476d8ae6",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.5,
+        "table_edit_distance": 0.7899090157154673,
+        "table_teds": 0.775,
+        "table_structure_teds": 0.8,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-d8376ede-3935-4a80-8acb-525b14796774",
+      "image": "page-d8376ede-3935-4a80-8acb-525b14796774.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-d8376ede-3935-4a80-8acb-525b14796774.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-d8376ede-3935-4a80-8acb-525b14796774.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-681df55391-mu-hybrid\\document.md",
+      "raw_sha256": "1647af8551598be17ee1814e4ad846441a338fbadf9cb02e7c2e2c2aa4982245",
+      "prediction_sha256": "1647af8551598be17ee1814e4ad846441a338fbadf9cb02e7c2e2c2aa4982245",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.07692307692307693,
+        "table_edit_distance": 0.5758136094674556,
+        "table_teds": 0.9504357298474946,
+        "table_structure_teds": 0.9583333333333334,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89",
+      "image": "page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-e2fbf592-51f5-431a-8ae6-0c62e3349e89.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-05f77239d5-mu-hybrid\\document.md",
+      "raw_sha256": "c22f15487e70a26e97626ecfa4586b718b7c6a3b40a613c8d3788fc3c241c9a6",
+      "prediction_sha256": "c22f15487e70a26e97626ecfa4586b718b7c6a3b40a613c8d3788fc3c241c9a6",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": [
+          "geometric_deformation"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.00597609561752988,
+        "reading_order_edit_distance": 0.11428571428571428,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.10714285714285714,
+        "formula_cdm": 0.9726363636363636
+      }
+    },
+    {
+      "id": "page-e6c5454d-90ad-495c-85db-a416b7cd6452",
+      "image": "page-e6c5454d-90ad-495c-85db-a416b7cd6452.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-e6c5454d-90ad-495c-85db-a416b7cd6452.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-e6c5454d-90ad-495c-85db-a416b7cd6452.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-0f8fc8b879-mu-hybrid\\document.md",
+      "raw_sha256": "ac3f3bf958690d240e1b38e323bc058d464495e37cb47b580348bb4ee5621678",
+      "prediction_sha256": "ac3f3bf958690d240e1b38e323bc058d464495e37cb47b580348bb4ee5621678",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.14285714285714285,
+        "table_edit_distance": 0.5954769597007312,
+        "table_teds": 0.8619909174148431,
+        "table_structure_teds": 0.8653116531165311,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309",
+      "image": "page-f108020f-edc5-4a27-85d9-d9d9c5d67309.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f108020f-edc5-4a27-85d9-d9d9c5d67309.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f108020f-edc5-4a27-85d9-d9d9c5d67309.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-db93b6ba28-mu-hybrid\\document.md",
+      "raw_sha256": "bc463ca0bddf53141c57df5227abd516a72f47ea04320da95536063e24738ac7",
+      "prediction_sha256": "bc463ca0bddf53141c57df5227abd516a72f47ea04320da95536063e24738ac7",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "double_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.045477014335145824,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.060762766645119586,
+        "formula_cdm": 0.9889411764705883
+      }
+    },
+    {
+      "id": "page-f8c08102-a96d-4533-b3a1-dac6020513b5",
+      "image": "page-f8c08102-a96d-4533-b3a1-dac6020513b5.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f8c08102-a96d-4533-b3a1-dac6020513b5.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-dc942bfa03-mu-hybrid\\document.md",
+      "raw_sha256": "38fe27c5f84f19469ec3146bf6ff082a0d5bcfc69b413e2d38015335209a58d2",
+      "prediction_sha256": "38fe27c5f84f19469ec3146bf6ff082a0d5bcfc69b413e2d38015335209a58d2",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.006578947368421052,
+        "reading_order_edit_distance": 0.25,
+        "table_edit_distance": 0.7383968093965027,
+        "table_teds": 0.5626120333567142,
+        "table_structure_teds": 0.5638297872340425,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "page-f9583127-1277-4424-be9d-35430e0aedd6",
+      "image": "page-f9583127-1277-4424-be9d-35430e0aedd6.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-f9583127-1277-4424-be9d-35430e0aedd6.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-f9583127-1277-4424-be9d-35430e0aedd6.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-dd277c6935-mu-hybrid\\document.md",
+      "raw_sha256": "de555435105bac5b7516cd1ba06ffc6880acda952f3b71221b99b6c3c5659abf",
+      "prediction_sha256": "de555435105bac5b7516cd1ba06ffc6880acda952f3b71221b99b6c3c5659abf",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "academic_literature",
+        "language": "english",
+        "layout": "single_column",
+        "subset": "equation_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0008646779074794639,
+        "reading_order_edit_distance": 0.2857142857142857,
+        "table_edit_distance": 0.6205389657683904,
+        "table_teds": 0.9349206349206349,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": 0.03968253968253968,
+        "formula_cdm": 0.983
+      }
+    },
+    {
+      "id": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97",
+      "image": "page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-fbfad23e-60e1-40d5-ba55-e7a1bcb26c97.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-22bc565606-mu-hybrid\\document.md",
+      "raw_sha256": "5a2ce3fad025212bda7b2c6f6d3ee7c402ea451e762f6ee5d58685cecad9343e",
+      "prediction_sha256": "5a2ce3fad025212bda7b2c6f6d3ee7c402ea451e762f6ee5d58685cecad9343e",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "book",
+        "language": "simplified_chinese",
+        "layout": "other_layout",
+        "subset": "layout_hard",
+        "special_issue": [
+          "text_L-shaped_wrap"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.10518053375196232,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": 0.05128205128205128,
+        "formula_cdm": 1.0
+      }
+    },
+    {
+      "id": "page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474",
+      "image": "page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.png",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\page-fd7003ba-9af2-4b60-8c45-1e2ac1c7f474.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-096410a976-mu-hybrid\\document.md",
+      "raw_sha256": "1b658f43068d205fa43ffb320eaab39037547bb93bf814959966742b9a3b130c",
+      "prediction_sha256": "1b658f43068d205fa43ffb320eaab39037547bb93bf814959966742b9a3b130c",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "research_report",
+        "language": "traditional_chinese",
+        "layout": "single_column",
+        "subset": "table_hard",
+        "special_issue": []
+      },
+      "metrics": {
+        "text_edit_distance": 0.0020491803278688526,
+        "reading_order_edit_distance": 0.125,
+        "table_edit_distance": 0.5847198641765704,
+        "table_teds": 0.7601190476190476,
+        "table_structure_teds": 0.8442307692307692,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "yanbaopptmerge_yanbaoPPT_1695",
+      "image": "yanbaopptmerge_yanbaoPPT_1695.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaopptmerge_yanbaoPPT_1695.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaopptmerge_yanbaoPPT_1695.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-115174ad87-mu-hybrid\\document.md",
+      "raw_sha256": "9a855b126c021384c86ae7b93184a56577f68b49c04f107e6ddfa322c4cfed28",
+      "prediction_sha256": "9a855b126c021384c86ae7b93184a56577f68b49c04f107e6ddfa322c4cfed28",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "single_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "colorful_backgroud",
+          "table_full_line",
+          "table_horizontal",
+          "table_span"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.5,
+        "table_edit_distance": 0.4863013698630137,
+        "table_teds": 0.6145833333333334,
+        "table_structure_teds": 0.625,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65",
+      "image": "yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaor2_7c46e933c6b7fa7ceab9503da9546f676d1175f4499cd8b1f90a58b1c33f4498.pdf_65.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\odbr2\\ob-7b6bc01e77-mu-hybrid-short-retry\\document.md",
+      "raw_sha256": "6391310e3ea68291fd40675c6c16f84ea540bc3f34df980e00920b6d6c623e8b",
+      "prediction_sha256": "6391310e3ea68291fd40675c6c16f84ea540bc3f34df980e00920b6d6c623e8b",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "colorful_backgroud"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.0,
+        "reading_order_edit_distance": 0.0,
+        "table_edit_distance": null,
+        "table_teds": null,
+        "table_structure_teds": null,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    },
+    {
+      "id": "yanbaor2_yanbaoPPT_916",
+      "image": "yanbaor2_yanbaoPPT_916.jpg",
+      "source_pdf": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\pdf_pages\\yanbaor2_yanbaoPPT_916.pdf",
+      "prediction": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\outputs\\yanbaor2_yanbaoPPT_916.md",
+      "raw_markdown": "D:\\workspace\\ai_workspace\\falconest-data\\b\\omnidocbench-dev-20260730\\mu-hybrid\\runs\\ob-86246839c8-mu-hybrid\\document.md",
+      "raw_sha256": "dbab63e9d04c7ada08e255220bfced99969ee907cf38d11e1a80cceca46ce867",
+      "prediction_sha256": "dbab63e9d04c7ada08e255220bfced99969ee907cf38d11e1a80cceca46ce867",
+      "raw_normalized_identical": true,
+      "attributes": {
+        "data_source": "PPT2PDF",
+        "language": "simplified_chinese",
+        "layout": "1andmore_column",
+        "subset": "v1.5",
+        "special_issue": [
+          "table_fewer_line",
+          "table_horizontal"
+        ]
+      },
+      "metrics": {
+        "text_edit_distance": 0.014598540145985401,
+        "reading_order_edit_distance": 0.3333333333333333,
+        "table_edit_distance": 0.5371312309257376,
+        "table_teds": 1.0,
+        "table_structure_teds": 1.0,
+        "formula_edit_distance": null,
+        "formula_cdm": null
+      }
+    }
+  ],
+  "inputs": {
+    "evaluator_root": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\official-eval-recovery-20260803",
+    "ground_truth": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\external\\omnidocbench-v1.7\\dev-70.json",
+    "ground_truth_sha256": "7cfb429de003e42754917af3cda731ca70299e3f1b4dc1686e7800a13e3b559a",
+    "merged_experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\omnidocbench-dev-20260730\\mineru-hybrid-high\\merged-experiment-short-root.json",
+    "merged_experiment_sha256": "3b928d8b92c8c480f6534f54338ede9526e21e9b851fa3c8ea5e68abb6c84dd7"
+  },
+  "claim_boundary": "This is a post-hoc analysis of the fixed development split. It does not change official metrics, select holdout behavior, or prove that a proposed repair generalizes.",
+  "created_at": "2026-08-03T07:44:08.933156+00:00"
+}

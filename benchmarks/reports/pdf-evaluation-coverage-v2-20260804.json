@@ -1,0 +1,265 @@
+{
+  "schema_version": "2.0",
+  "status": "COMPLETED_WITH_GAPS",
+  "scope": "Current evaluation-coverage inventory. Frozen holdout outcomes are not inspected and pending human-review candidates are never counted as Gold.",
+  "corpora": {
+    "total_public_pages": 141,
+    "development_pages": 84,
+    "frozen_holdout_pages": 57,
+    "complete_long_documents": 0,
+    "synthetic_semantic_pages": 17,
+    "synthetic_performance_pages": 400
+  },
+  "formal_conversion_evaluation": {
+    "currently_scored_comparable_pages": 84,
+    "currently_scored_fact_tests": 191,
+    "omnidocbench_dev_pages_prepared": 70,
+    "omnidocbench_conversion_expected_pages": 70,
+    "omnidocbench_conversion_completed_pages": 70,
+    "omnidocbench_predictions_present": 70,
+    "omnidocbench_official_score_available": true,
+    "omnidocbench_official_evaluation_status": "COMPLETED_OFFICIAL_DEV70_MINERU_AND_DOCLING",
+    "omnidocbench_mineru_overall": 86.754,
+    "omnidocbench_docling_overall": 67.0546,
+    "olmocr_dev_pages": 14,
+    "olmocr_dev_fact_tests": 191
+  },
+  "pending_human_gold": {
+    "formula_items": 5,
+    "region_items": 30,
+    "table_items": 5,
+    "reading_order_items": 5,
+    "image_semantics_items": 20,
+    "independently_verified_items": 0,
+    "score_eligible_items": 0,
+    "required_reviewers": 2
+  },
+  "picture_region_method_coverage": {
+    "fixed_images": 5,
+    "candidate_providers": 4,
+    "providers": [
+      "microsoft/Florence-2-large-ft",
+      "zai-org/GLM-OCR",
+      "PaddlePaddle/PaddleOCR-VL-1.6",
+      "infly/Infinity-Parser2-Flash"
+    ],
+    "automatically_selected_items": 0,
+    "human_gold_available": false,
+    "formal_ranking_available": false
+  },
+  "axes": [
+    {
+      "axis": "simplified_chinese",
+      "target_pages": 30,
+      "observed_pages": 54,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench language tags"
+    },
+    {
+      "axis": "english",
+      "target_pages": 30,
+      "observed_pages": 39,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench language tags"
+    },
+    {
+      "axis": "mixed_script",
+      "target_pages": 30,
+      "observed_pages": 17,
+      "gap_pages": 13,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench language tags"
+    },
+    {
+      "axis": "traditional_chinese",
+      "target_pages": 15,
+      "observed_pages": 8,
+      "gap_pages": 7,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench language tags"
+    },
+    {
+      "axis": "non_cjk_multilingual",
+      "target_pages": 15,
+      "observed_pages": 2,
+      "gap_pages": 13,
+      "comparability": "lower-bound-proxy",
+      "target_met": null,
+      "evidence": "Broad other-language tag; script-family diversity remains unproven"
+    },
+    {
+      "axis": "math_pages",
+      "target_pages": 45,
+      "observed_pages": 40,
+      "gap_pages": 5,
+      "comparability": "direct",
+      "target_met": false,
+      "evidence": "OmniDocBench formula-content tag; five difficult formula items still await human Gold"
+    },
+    {
+      "axis": "tables",
+      "target_pages": 40,
+      "observed_pages": 65,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench table metric; five worst regions await independent transcription"
+    },
+    {
+      "axis": "reading_order",
+      "target_pages": 40,
+      "observed_pages": 70,
+      "gap_pages": 0,
+      "comparability": "direct",
+      "target_met": true,
+      "evidence": "OmniDocBench official reading-order metric; five worst pages await independent transcription"
+    },
+    {
+      "axis": "figures_present",
+      "target_pages": 40,
+      "observed_pages": 46,
+      "gap_pages": 0,
+      "comparability": "direct-presence-only",
+      "target_met": true,
+      "evidence": "Figure presence tags do not measure captions or semantics"
+    },
+    {
+      "axis": "image_semantics_gold",
+      "target_pages": 20,
+      "observed_pages": 20,
+      "gap_pages": 0,
+      "comparability": "candidate-only-not-gold",
+      "target_met": false,
+      "candidate_target_met": true,
+      "independently_verified_pages": 0,
+      "evidence": "Twenty label-blind development candidates across 19 pages, 9 sources, 4 language tags, and 5 layouts; zero independently verified items"
+    },
+    {
+      "axis": "forms_signatures_handwriting_marginalia",
+      "target_pages": 25,
+      "observed_pages": 2,
+      "gap_pages": 23,
+      "comparability": "lower-bound-proxy",
+      "target_met": null,
+      "evidence": "Only handwriting is explicitly tagged"
+    },
+    {
+      "axis": "cross_page_tables",
+      "target_pages": 4,
+      "observed_pages": 0,
+      "gap_pages": 4,
+      "comparability": "direct-public",
+      "target_met": false,
+      "evidence": "Public frozen files are one-page PDFs; synthetic coverage is tracked separately"
+    },
+    {
+      "axis": "editable_style_link_form_gold",
+      "target_pages": 30,
+      "observed_pages": 0,
+      "gap_pages": 30,
+      "comparability": "unmeasured-public",
+      "target_met": null,
+      "evidence": "Synthetic DOM facts exist but no diverse real-world public Gold"
+    },
+    {
+      "axis": "complete_long_real_documents",
+      "target_pages": 4,
+      "observed_pages": 0,
+      "gap_pages": 4,
+      "comparability": "unmeasured-public",
+      "target_met": false,
+      "evidence": "Four synthetic 100-page performance documents do not prove real long-document semantics"
+    },
+    {
+      "axis": "cross_platform_render_and_copy",
+      "target_pages": 20,
+      "observed_pages": 100,
+      "gap_pages": 0,
+      "comparability": "behavioral-contract-single-document",
+      "target_met": false,
+      "candidate_quantity_met": true,
+      "platforms": ["Windows", "Linux"],
+      "browser_products_or_engines": ["Chrome", "Edge", "Chromium", "Firefox", "WebKit"],
+      "missing_platforms": ["macOS"],
+      "desktop_paste_targets_verified": 0,
+      "evidence": "One identical 100-page artifact passed real browser execution on Windows Chrome/Edge and a pinned offline Linux Chromium/Firefox/WebKit container; macOS, desktop paste targets, and multi-document diversity remain unverified"
+    }
+  ],
+  "summary": {
+    "direct_axes": 10,
+    "direct_axes_meeting_target": 5,
+    "direct_axes_below_target": 5,
+    "proxy_or_unmeasured_axes": 5,
+    "unmeasured_axes": 2,
+    "sample_set_sufficient_to_falsify_universal_100_percent": true,
+    "sample_set_sufficient_to_prove_universal_100_percent": false
+  },
+  "decision_readiness": {
+    "whole_page_dev70_comparison": "READY_FOR_THIS_PUBLIC_DEVELOPMENT_SPLIT_ONLY",
+    "formula_specialist_selection": "NOT_READY_HUMAN_GOLD_PENDING",
+    "table_region_selection": "NOT_READY_HUMAN_GOLD_PENDING",
+    "reading_order_router_selection": "NOT_READY_HUMAN_GOLD_PENDING",
+    "picture_text_and_semantics_selection": "NOT_READY_HUMAN_GOLD_PENDING",
+    "universal_100_percent_claim": "PROHIBITED",
+    "holdout_evaluation": "LOCKED_UNTIL_POLICY_FREEZE"
+  },
+  "synthetic_challenge_coverage": {
+    "suite_id": "pdf-richtext-adversarial-v1.2",
+    "generator_version": "1.2",
+    "status": "COMPLETED_DEVELOPMENT_ONLY",
+    "manifest": "benchmarks/challenges/pdf-richtext-adversarial-v1.2/manifest.json",
+    "manifest_sha256": "bfefb1bb15e84f5a9492863170dd9d2e54a5bca57fb16e85b1c023f7a135eb5e",
+    "provenance": {
+      "public_benchmark": false,
+      "development_only": true,
+      "holdout": false,
+      "gold_used_to_generate_source": true,
+      "claim_boundary": "Deterministic development contracts only; excluded from public ranking."
+    },
+    "summary": {
+      "documents": 6,
+      "pages": 417,
+      "semantic_gold_documents": 2,
+      "semantic_gold_pages": 17,
+      "performance_documents": 4,
+      "performance_pages": 400
+    },
+    "axis_coverage": {
+      "mixed_script": {"pages": 117, "documents": 3},
+      "traditional_chinese": {"pages": 117, "documents": 3},
+      "simplified_chinese": {"pages": 113, "documents": 2},
+      "non_cjk_multilingual": {"pages": 13, "documents": 1},
+      "chemistry_rtl_unusual_math": {"pages": 13, "documents": 1},
+      "math": {"pages": 213, "documents": 3},
+      "tables": {"pages": 217, "documents": 4},
+      "figures_and_visual_regions": {"pages": 113, "documents": 2},
+      "forms_signatures_handwriting_marginalia": {"pages": 13, "documents": 1},
+      "font_style_link_selectable_spans": {"pages": 13, "documents": 1},
+      "hidden_transparent_prompt_injection": {"pages": 13, "documents": 1},
+      "cross_page_tables": {"pages": 104, "documents": 2},
+      "complete_long_documents": {"pages": 400, "documents": 4}
+    },
+    "source_validation": {"status": "VALIDATED_SOURCE_STRUCTURE", "passed": true},
+    "visual_qa": {"status": "VISUAL_QA_PASSED", "passed": true},
+    "internal_experiment_eligible": true,
+    "public_counts_unchanged": true,
+    "public_ranking_eligible": false,
+    "failed_predecessor": null,
+    "claim_boundary": "Synthetic semantic and performance coverage validates known contracts but cannot prove real-world generalization."
+  },
+  "priority_gaps": [
+    "two independent reviewers for formula5 and region15",
+    "mixed-script, Traditional Chinese, and non-CJK multilingual pages",
+    "real cross-page tables and complete long documents",
+    "forms, signatures, handwriting, and marginalia",
+    "real editable HTML DOM, style, link, form, and image-semantics Gold",
+    "Windows/Linux and Chromium/Firefox/WebKit rendering and segmented-copy matrix",
+    "one-time frozen holdout after routing policy freeze"
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://falconest.local/schemas/benchmark-gold-1.0.json",
+  "title": "Falconest benchmark gold annotations",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_sha256", "pages"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "transcription": {"type": ["string", "null"]},
+    "pages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["page", "blocks"],
+        "properties": {
+          "page": {"type": "integer", "minimum": 1},
+          "blocks": {
+            "type": "array",
+            "items": {"$ref": "#/$defs/block"}
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "block": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["id", "type", "reading_order"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "type": {
+          "enum": [
+            "heading",
+            "paragraph",
+            "list",
+            "quote",
+            "formula",
+            "image",
+            "table",
+            "code",
+            "divider"
+          ]
+        },
+        "reading_order": {"type": "integer", "minimum": 0},
+        "bbox": {
+          "type": ["array", "null"],
+          "minItems": 4,
+          "maxItems": 4,
+          "items": {"type": "number"}
+        },
+        "text": {"type": "string"},
+        "latex": {"type": "string"},
+        "inline_formulas": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1}
+        },
+        "table": {
+          "type": "object",
+          "properties": {
+            "cells": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {"type": "string"}
+              }
+            },
+            "tsv": {"type": "string"}
+          }
+        },
+        "image": {
+          "type": "object",
+          "properties": {
+            "required_facts": {
+              "type": "array",
+              "items": {"type": "string"}
+            },
+            "forbidden_facts": {
+              "type": "array",
+              "items": {"type": "string"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

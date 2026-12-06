@@ -1,0 +1,171 @@
+{
+    "schema_version":  "1.0",
+    "frameworks":  {
+                       "mineru":  {
+                                      "current":  "3.4.4",
+                                      "versions":  {
+                                                       "3.4.4":  {
+                                                                     "manifest":  "pipeline/frameworks/mineru/versions/3.4.4/manifest.json",
+                                                                     "adapter":  "pipeline.adapters.mineru:MinerUAdapter"
+                                                                 }
+                                                   }
+                                  },
+                       "docling":  {
+                                       "current":  "2.114.0",
+                                       "versions":  {
+                                                        "2.114.0":  {
+                                                                        "manifest":  "pipeline/frameworks/docling/versions/2.114.0/manifest.json",
+                                                                        "adapter":  "pipeline.adapters.docling:DoclingAdapter"
+                                                                    },
+                                                        "2.115.0":  {
+                                                                        "manifest":  "pipeline/frameworks/docling/versions/2.115.0/manifest.json",
+                                                                        "adapter":  "pipeline.adapters.docling:DoclingAdapter"
+                                                                    }
+                                                    }
+                                   },
+                       "paddleocr-vl":  {
+                                            "current":  "3.4.0",
+                                            "versions":  {
+                                                             "3.4.0":  {
+                                                                           "manifest":  "pipeline/frameworks/paddleocr-vl/versions/3.4.0/manifest.json",
+                                                                           "adapter":  "pipeline.adapters.paddleocr_vl:PaddleOCRVLAdapter"
+                                                                       },
+                                                             "3.7.0":  {
+                                                                           "manifest":  "pipeline/frameworks/paddleocr-vl/versions/3.7.0/manifest.json",
+                                                                           "adapter":  "pipeline.adapters.paddleocr_vl:PaddleOCRVLAdapter"
+                                                                       }
+                                                         }
+                                        },
+                       "opendataloader-pdf":  {
+                                                  "current":  "2.5.0",
+                                                  "versions":  {
+                                                                   "2.5.0":  {
+                                                                                 "manifest":  "pipeline/frameworks/opendataloader-pdf/versions/2.5.0/manifest.json",
+                                                                                 "adapter":  "pipeline.adapters.opendataloader:OpenDataLoaderAdapter"
+                                                                             }
+                                                               }
+                                              },
+                       "native-pdf-object":  {
+                                                 "current":  "1.0.0",
+                                                 "versions":  {
+                                                                  "1.0.0":  {
+                                                                                "manifest":  "pipeline/frameworks/native-pdf-object/versions/1.0.0/manifest.json",
+                                                                                "adapter":  "pipeline.adapters.native_pdf_object:NativePdfObjectAdapter"
+                                                                            }
+                                                              }
+                                             },
+                       "native-pdf-layout":  {
+                                                 "current":  "1.0.0",
+                                                 "versions":  {
+                                                                  "1.0.0":  {
+                                                                                "manifest":  "pipeline/frameworks/native-pdf-layout/versions/1.0.0/manifest.json",
+                                                                                "adapter":  "pipeline.adapters.native_pdf_layout:NativePdfLayoutAdapter"
+                                                                            }
+                                                              }
+                                             },
+                       "rapidocr":  {
+                                        "current":  "3.9.2",
+                                        "versions":  {
+                                                         "3.9.2":  {
+                                                                       "manifest":  "pipeline/frameworks/rapidocr/versions/3.9.2/manifest.json",
+                                                                       "adapter":  "pipeline.adapters.rapidocr:RapidOCRAdapter"
+                                                                   }
+                                                     }
+                                    },
+                       "native-ocr-hybrid":  {
+                                                 "current":  "1.0.0",
+                                                 "versions":  {
+                                                                  "1.0.0":  {
+                                                                                "manifest":  "pipeline/frameworks/native-ocr-hybrid/versions/1.0.0/manifest.json",
+                                                                                "adapter":  "pipeline.adapters.native_ocr_hybrid:NativeOcrHybridAdapter"
+                                                                            }
+                                                              }
+                                             },
+                       "resilient-local-pdf":  {
+                                                   "current":  "1.1.0",
+                                                   "versions":  {
+                                                                    "1.0.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.0.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.1.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.1.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.2.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.2.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.3.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.3.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.4.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.4.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.5.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.5.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.6.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.6.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.7.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.7.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              },
+                                                                    "1.8.0":  {
+                                                                                  "manifest":  "pipeline/frameworks/resilient-local-pdf/versions/1.8.0/manifest.json",
+                                                                                  "adapter":  "pipeline.adapters.resilient_local_pdf:ResilientLocalPdfAdapter"
+                                                                              }
+                                                                }
+                                               },
+                       "florence-2":  {
+                                          "current":  "7c0fd5647b7d9dc0670820f053197167946cc26f",
+                                          "versions":  {
+                                                           "7c0fd5647b7d9dc0670820f053197167946cc26f":  {
+                                                                                                            "manifest":  "pipeline/frameworks/florence-2/versions/7c0fd5647b7d9dc0670820f053197167946cc26f/manifest.json",
+                                                                                                            "adapter":  "pipeline.adapters.unavailable:UnavailableAdapter"
+                                                                                                        }
+                                                       }
+                                      },
+                       "glm-ocr":  {
+                                       "current":  "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+                                       "versions":  {
+                                                        "ca5d8b3e287e52589e37c28385d9655ee4372f9d":  {
+                                                                                                         "manifest":  "pipeline/frameworks/glm-ocr/versions/ca5d8b3e287e52589e37c28385d9655ee4372f9d/manifest.json",
+                                                                                                         "adapter":  "pipeline.adapters.unavailable:UnavailableAdapter"
+                                                                                                     }
+                                                    }
+                                   },
+                       "infinity-parser2-flash":  {
+                                                      "current":  "cfddc4106b0a",
+                                                      "versions":  {
+                                                                       "cfddc4106b0a":  {
+                                                                                            "manifest":  "pipeline/frameworks/infinity-parser2-flash/versions/cfddc4106b0a/manifest.json",
+                                                                                            "adapter":  "pipeline.adapters.unavailable:UnavailableAdapter"
+                                                                                        }
+                                                                   }
+                                                  },
+                       "composite-agent":  {
+                                               "current":  "1.0.0",
+                                               "versions":  {
+                                                                "1.0.0":  {
+                                                                              "manifest":  "pipeline/frameworks/composite-agent/versions/1.0.0/manifest.json",
+                                                                              "adapter":  "pipeline.adapters.composite:CompositeAdapter"
+                                                                          }
+                                                            }
+                                           },
+                       "hybrid-workflow":  {
+                                             "current":  "1.0.0",
+                                             "versions":  {
+                                                              "1.0.0":  {
+                                                                            "manifest":  "pipeline/frameworks/hybrid-workflow/versions/1.0.0/manifest.json",
+                                                                            "adapter":  "pipeline.adapters.hybrid_workflow:HybridWorkflowAdapter"
+                                                                        }
+                                                          }
+                                         }
+                   }
+}

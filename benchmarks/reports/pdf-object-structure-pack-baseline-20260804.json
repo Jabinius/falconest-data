@@ -1,0 +1,500 @@
+{
+  "schema_version": "pdf-object-structure-baseline-v1",
+  "status": "BASELINE_MEASURED_NOT_PROMOTED",
+  "summary": {
+    "documents": 16,
+    "completed": 16,
+    "truth_annotations": 284,
+    "truth_non_widget_annotations": 12,
+    "observed_generic_annotations": 12,
+    "generic_annotation_recall": 1.0,
+    "truth_canonical_fields": 280,
+    "observed_widget_fields": 272,
+    "field_count_ratio": 0.9714285714285714,
+    "truth_xfa_documents": 4,
+    "observed_xfa_documents": 4,
+    "truth_structure_tree_documents": 9,
+    "observed_structure_tree_documents": 9
+  },
+  "documents": [
+    {
+      "filename": "annotation-tx.pdf",
+      "catalog_features": [
+        "annotation",
+        "text-annotation"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 1,
+        "annotation_subtypes": {
+          "/Widget": 1
+        },
+        "widgets": 1,
+        "canonical_fields": 1,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 1,
+        "generic_annotations": 0,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "annotation-highlight.pdf",
+      "catalog_features": [
+        "annotation",
+        "highlight"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 2,
+        "annotation_subtypes": {
+          "/Highlight": 1,
+          "/Popup": 1
+        },
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 2,
+        "structure_tree_preserved": true,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "annotation-fileattachment.pdf",
+      "catalog_features": [
+        "annotation",
+        "file-attachment"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 1,
+        "annotation_subtypes": {
+          "/FileAttachment": 1
+        },
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 1,
+        "structure_tree_preserved": true,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "annotation-text-widget.pdf",
+      "catalog_features": [
+        "form",
+        "widget",
+        "text-field"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 7,
+        "annotation_subtypes": {
+          "/Widget": 7
+        },
+        "widgets": 7,
+        "canonical_fields": 9,
+        "has_acroform": true,
+        "has_xfa": true,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 7,
+        "generic_annotations": 0,
+        "structure_tree_preserved": true,
+        "xfa_preserved": true
+      },
+      "error": null
+    },
+    {
+      "filename": "annotation-choice-widget.pdf",
+      "catalog_features": [
+        "form",
+        "widget",
+        "choice-field"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 5,
+        "annotation_subtypes": {
+          "/Widget": 5
+        },
+        "widgets": 5,
+        "canonical_fields": 7,
+        "has_acroform": true,
+        "has_xfa": true,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 5,
+        "generic_annotations": 0,
+        "structure_tree_preserved": true,
+        "xfa_preserved": true
+      },
+      "error": null
+    },
+    {
+      "filename": "annotation-button-widget.pdf",
+      "catalog_features": [
+        "form",
+        "widget",
+        "button-field"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 9,
+        "annotation_subtypes": {
+          "/Widget": 9
+        },
+        "widgets": 9,
+        "canonical_fields": 8,
+        "has_acroform": true,
+        "has_xfa": true,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 9,
+        "generic_annotations": 0,
+        "structure_tree_preserved": true,
+        "xfa_preserved": true
+      },
+      "error": null
+    },
+    {
+      "filename": "prefilled_f1040.pdf",
+      "catalog_features": [
+        "form",
+        "prefilled",
+        "tax-form"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 2,
+        "annotations": 242,
+        "annotation_subtypes": {
+          "/Widget": 242
+        },
+        "widgets": 242,
+        "canonical_fields": 246,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 2,
+        "links": 0,
+        "form_fields": 242,
+        "generic_annotations": 0,
+        "structure_tree_preserved": true,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "xfa_filled_imm1344e.pdf",
+      "catalog_features": [
+        "form",
+        "xfa",
+        "prefilled"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 1,
+        "annotation_subtypes": {
+          "/Widget": 1
+        },
+        "widgets": 1,
+        "canonical_fields": 2,
+        "has_acroform": true,
+        "has_xfa": true,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 1,
+        "generic_annotations": 0,
+        "structure_tree_preserved": true,
+        "xfa_preserved": true
+      },
+      "error": null
+    },
+    {
+      "filename": "fields_order.pdf",
+      "catalog_features": [
+        "form",
+        "field-order"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 6,
+        "annotation_subtypes": {
+          "/Widget": 6
+        },
+        "widgets": 6,
+        "canonical_fields": 6,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 6,
+        "generic_annotations": 0,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "tagged_stamp.pdf",
+      "catalog_features": [
+        "tagged-pdf",
+        "annotation",
+        "stamp"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 2,
+        "annotation_subtypes": {
+          "/Popup": 1,
+          "/Stamp": 1
+        },
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 2,
+        "structure_tree_preserved": true,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "file_pdfjs_form.pdf",
+      "catalog_features": [
+        "form",
+        "field-actions"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 2,
+        "annotation_subtypes": {
+          "/Link": 1,
+          "/Widget": 1
+        },
+        "widgets": 1,
+        "canonical_fields": 1,
+        "has_acroform": true,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 1,
+        "form_fields": 1,
+        "generic_annotations": 1,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "copy_paste_ligatures.pdf",
+      "catalog_features": [
+        "text",
+        "copy-paste",
+        "ligature"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 0,
+        "annotation_subtypes": {},
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 0,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "ArabicCIDTrueType.pdf",
+      "catalog_features": [
+        "text",
+        "arabic",
+        "rtl"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 0,
+        "annotation_subtypes": {},
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 0,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "vertical.pdf",
+      "catalog_features": [
+        "text",
+        "vertical-writing"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 3,
+        "annotations": 0,
+        "annotation_subtypes": {},
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 3,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 0,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "rotated_ink.pdf",
+      "catalog_features": [
+        "annotation",
+        "ink",
+        "rotation"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 1,
+        "annotations": 2,
+        "annotation_subtypes": {
+          "/Ink": 1,
+          "/Popup": 1
+        },
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": false
+      },
+      "observed": {
+        "pages": 1,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 2,
+        "structure_tree_preserved": false,
+        "xfa_preserved": false
+      },
+      "error": null
+    },
+    {
+      "filename": "tracemonkey_with_annotations.pdf",
+      "catalog_features": [
+        "annotation",
+        "longer-document"
+      ],
+      "status": "COMPLETED",
+      "truth": {
+        "pages": 14,
+        "annotations": 4,
+        "annotation_subtypes": {
+          "/FreeText": 1,
+          "/Highlight": 1,
+          "/Ink": 1,
+          "/Stamp": 1
+        },
+        "widgets": 0,
+        "canonical_fields": 0,
+        "has_acroform": false,
+        "has_xfa": false,
+        "has_structure_tree": true
+      },
+      "observed": {
+        "pages": 14,
+        "links": 0,
+        "form_fields": 0,
+        "generic_annotations": 4,
+        "structure_tree_preserved": true,
+        "xfa_preserved": false
+      },
+      "error": null
+    }
+  ],
+  "metric_limits": [
+    "Canonical fields and page widgets are different representations, so field_count_ratio is diagnostic only.",
+    "Object presence is not visual, semantic, interaction, or copy/paste correctness.",
+    "This compatibility pack is non-scoring and adds no semantic Gold."
+  ]
+}

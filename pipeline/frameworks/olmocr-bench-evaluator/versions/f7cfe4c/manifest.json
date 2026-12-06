@@ -1,0 +1,42 @@
+{
+    "schema_version":  "1.0",
+    "framework":  "olmocr-bench-evaluator",
+    "status":  "active",
+    "source":  {
+                   "repository":  "https://github.com/allenai/olmocr",
+                   "commit":  "f7cfe4c22098b154c76b6ec950d1c0a464eecf8d",
+                   "checkout":  "runtime/upstream",
+                   "method":  "blob-filtered sparse checkout"
+               },
+    "official_source_sha256":  {
+                                   "olmocr/bench/tests.py":  "d39d4baabf5fef51aed993d6eebc83fa839f555d111920fbde2a10f21a1b858f",
+                                   "olmocr/bench/table_parsing.py":  "a87b60797cdca3f6493f683f8d9e8b037321d43de63ca415346beffc61651e9c",
+                                   "olmocr/bench/katex/render.py":  "c6059a45b7237403d6a90f736d2aaf677f73ac8deffd127ea5bf86ac5ee164f6",
+                                   "olmocr/bench/katex/katex.min.js":  "863811e2baa0849c77bc92d26d44f4d0a4843c2a8ab52c462017dea57316e4d8",
+                                   "olmocr/bench/katex/katex.min.css":  "d4eb1694aea544a492523955aa8d5ed465b87fa64a121ba040c89a3fb156f206",
+                                   "olmocr/repeatdetect.py":  "b2912f9fe5fc9044666996ef1d4bafeeafe1c3f51753d66ae7bcddc69874585f"
+                               },
+    "runtime":  {
+                    "python":  ".venv/Scripts/python.exe",
+                    "requirements_lock":  "requirements-lock.txt",
+                    "playwright":  "1.61.0",
+                    "browser_policy":  "Reuse a locally installed Chromium-family browser through Playwright executable_path; do not download a second browser.",
+                    "verified_browser":  {
+                                             "name":  "Google Chrome",
+                                             "version":  "150.0.7871.187",
+                                             "platform":  "Windows x86_64"
+                                         }
+                },
+    "semantics":  {
+                      "test_classes":  [
+                                           "present",
+                                           "absent",
+                                           "order",
+                                           "table",
+                                           "math"
+                                       ],
+                      "missing_output":  "fail closed",
+                      "invalid_utf8":  "fail closed",
+                      "holdout":  "locked unless explicitly unlocked after policy freeze"
+                  }
+}

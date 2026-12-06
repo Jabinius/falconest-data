@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-07-29T10:18:34.940378+00:00",
+  "candidate": {
+    "framework": "paddleocr-vl",
+    "package_version": "3.4.0",
+    "model": "PaddleOCR-VL-1.5-0.9B",
+    "image": "ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddleocr-vl:paddleocr3.4-nvidia-gpu-offline",
+    "image_digest": "sha256:75dae26c0c2596819e93564d58817554dc64dbdaa3b6d021e42a87daec84fbc5",
+    "network": "none",
+    "device": "NVIDIA GeForce RTX 4080 SUPER"
+  },
+  "experiments": [
+    {
+      "run_id": "mixed-content-born-digital-paddleocr-vl15-20260729",
+      "source_sha256": "0f2a512bad2db3174ea2e2afa7fa2f5a6e3f4a26804aed295198b2274da13f56",
+      "input_pages": 3,
+      "backend": "paddle_dynamic",
+      "status": "FAILED",
+      "elapsed_seconds": 427.871,
+      "reason": "The fixed-digest, network-disabled container initialized both layout and VLM weights but produced no page output before the run was explicitly stopped. It exited with code 143 and no Gold metrics were generated.",
+      "metrics_available": false,
+      "output_file_count": 0
+    }
+  ]
+}

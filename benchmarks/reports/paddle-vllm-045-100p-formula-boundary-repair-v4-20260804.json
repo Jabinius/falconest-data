@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "updated_at": "2026-08-04T04:10:00+08:00",
+  "gold_used_for_repairs": false,
+  "holdout_used": false,
+  "promoted": false,
+  "source": {
+    "sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "pages": 100
+  },
+  "inputs": {
+    "baseline_run": "benchmarks/runs/paddle-vllm-045-100p-20260803/linear-algebra-strang-100p",
+    "candidate_run": "benchmarks/runs/paddle-vllm-045-100p-formula-boundary-repair-v4-20260804/linear-algebra-strang-100p",
+    "experiment": "benchmarks/runs/paddle-vllm-045-100p-formula-boundary-repair-v4-20260804/linear-algebra-strang-100p/formula-repair-experiment.json"
+  },
+  "baseline": {
+    "formulas": 3734,
+    "formula_structural_failures": 6,
+    "katex_failures": 5,
+    "katex_pass_rate": 0.9986609534011783
+  },
+  "previous_v3": {
+    "formulas": 3735,
+    "formula_structural_failures": 4,
+    "katex_failures": 2,
+    "katex_pass_rate": 0.9994645247657296
+  },
+  "candidate": {
+    "formulas": 3735,
+    "formula_structural_failures": 3,
+    "katex_failures": 2,
+    "katex_pass_rate": 0.9994645247657296,
+    "selected_repairs": 4,
+    "selected_environment_repairs": 2,
+    "selected_inline_delimiter_repairs": 2,
+    "new_character_order_preserving_boundary_repairs": 1,
+    "rejected_repairs": 1,
+    "validation": {
+      "pass": 17,
+      "warn": 4,
+      "fail": 0
+    }
+  },
+  "new_boundary_repair": {
+    "block_id": "p89-b2",
+    "page": 89,
+    "transform": "move-matched-parenthesis-outside-inline-math",
+    "original": "$ (-w^{2} $ would control wolves)",
+    "replacement": " ($-w^{2} $ would control wolves)",
+    "non_delimiter_character_order_preserved": true,
+    "recognized_characters_added": 0,
+    "recognized_characters_deleted": 0,
+    "payload_katex_renderable": true,
+    "requires_review": true
+  },
+  "zero_regression_probes": {
+    "public_dev": {
+      "artifacts_scanned": 28,
+      "new_rule_triggers": 0,
+      "existing_score": "134/191",
+      "evaluation_errors": 0,
+      "interpretation": "The new delimiter-only rule cannot change the frozen public-dev outputs because it has zero triggers."
+    },
+    "synthetic_v1_2": {
+      "documents_scanned": 2,
+      "facts": 720,
+      "new_rule_triggers": 0,
+      "existing_score": "720/720",
+      "interpretation": "The new delimiter-only rule cannot change the frozen synthetic outputs because it has zero triggers."
+    }
+  },
+  "blocking_gaps": [
+    "three_remaining_formula_structure_failures",
+    "two_remaining_katex_failures",
+    "no_exact_formula_gold_for_actual_100_page_case",
+    "complex_2d_formula_recognition_still_unsafe"
+  ],
+  "claim_boundary": "This candidate removes one structural false boundary without changing recognized character order. It does not prove mathematical correctness and is not promoted."
+}

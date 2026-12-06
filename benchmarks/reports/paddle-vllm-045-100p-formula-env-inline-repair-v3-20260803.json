@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "status": "EXPERIMENTAL_NOT_PROMOTED",
+  "updated_at": "2026-08-03T05:38:48.421355+00:00",
+  "gold_used_for_repairs": false,
+  "holdout_used": false,
+  "promoted": false,
+  "same_source_sha256": true,
+  "source": {
+    "sha256": "5b3b79755d991e113b29cd56f369f76e9e28885207f877533d90136acc53b7cf",
+    "pages": 100
+  },
+  "baseline": {
+    "run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-20260803\\linear-algebra-strang-100p",
+    "formulas": 3734,
+    "formula_structural_failures": 6,
+    "katex_failures": 5,
+    "katex_pass_rate": 0.9986609534011783
+  },
+  "candidate": {
+    "run": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\paddle-vllm-045-100p-formula-env-inline-repair-v3-20260803\\linear-algebra-strang-100p",
+    "formulas": 3735,
+    "formula_structural_failures": 4,
+    "katex_failures": 2,
+    "katex_pass_rate": 0.9994645247657296,
+    "selected_repairs": 3,
+    "rejected_repairs": 1,
+    "validation": {
+      "pass": 17,
+      "warn": 4,
+      "fail": 0
+    }
+  },
+  "public_dev": {
+    "pages": 14,
+    "passed": 134,
+    "total": 191,
+    "evaluation_errors": 0,
+    "repair_triggers": 0,
+    "summary_regressions": 0
+  },
+  "blocking_gaps": [
+    "remaining_formula_structure_failures",
+    "remaining_katex_failures",
+    "no_transcription_gold_for_actual_100_page_case",
+    "public_dev_has_zero_repair_triggers"
+  ],
+  "claim_boundary": "KaTeX renderability and structural checks do not establish semantic formula correctness; this candidate is not promoted."
+}

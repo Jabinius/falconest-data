@@ -1,0 +1,46 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.7.0",
+    "status":  "development-adaptive-document-route-not-promoted",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "disabled-during-measured-inference"
+                },
+    "hardware":  {
+                     "gpu":  "NVIDIA CUDA for Docling/Paddle semantic paths; portable CPU object fallback remains available"
+                 },
+    "modes":  [
+                  "adaptive-document-type-route"
+              ],
+    "default_mode":  "adaptive-document-type-route",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "pdf-object-layer"
+                ],
+    "offline":  true,
+    "selection_contract":  {
+                               "probe":  "pypdf native non-space character count per page",
+                               "scan_candidate_threshold_characters":  20,
+                               "scan_or_mixed_route":  "docling@2.115.0/standard-accurate for the complete document, then budget-gated Paddle fallback only on Docling image-only/empty scan pages",
+                               "born_digital_route":  "opendataloader-pdf@2.5.0/local-fast plus paddleocr-vl@3.7.0 on Gold-free risk pages",
+                               "probe_failure_route":  "docling@2.115.0/standard-accurate",
+                               "docling_editable_failure_threshold_characters":  20,
+                               "hard_budget_seconds_per_page":  18.0,
+                               "budget_reserve_ratio":  0.1,
+                               "conservative_paddle_seconds_per_page":  4.0,
+                               "all_pages_remain_in_scope":  true,
+                               "specialist_replaces_primary_automatically":  false,
+                               "gold_used_at_runtime":  false
+                           },
+    "compatibility_note":  "Development candidate derived only from development evidence after the opened OmniDocBench round-1. It is not promoted and must be frozen before evaluation on a new unseen holdout. Mixed documents currently use whole-document Docling until measured region-level Docling execution exists."
+}

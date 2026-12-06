@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "richtext_manifest": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-dev-20260730\\formula-syntax-repair-v2\\richtext-facsimile-v1\\manifest.json",
+  "experiment": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\runs\\olmocr-dev-20260730\\formula-syntax-repair-v2\\experiment.json",
+  "policy": {
+    "source_pdf_hash_verified": true,
+    "pixel_hash_recorded": true,
+    "independent_same_renderer_rerender": true,
+    "facsimile_affects_semantic_score": false,
+    "frozen_holdout_used": false
+  },
+  "totals": {
+    "documents": 14,
+    "blocks": 383,
+    "copy_controls": 383,
+    "formulas": 47,
+    "formula_annotations": 47,
+    "region_images": 12,
+    "embedded_region_images": 12,
+    "facsimile_pages": 14,
+    "embedded_facsimile_pages": 14,
+    "pixel_hash_matches": 14,
+    "independent_rerender_hash_matches": 14,
+    "remote_references": 0,
+    "invalid_unicode_documents": 0
+  },
+  "failures": [],
+  "records": [
+    {
+      "document_id": "009fd5fc925eee086690",
+      "source_pdf_sha256_verified": true,
+      "blocks": 21,
+      "copy_controls": 21,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "74bf7b4ba00128bef2421318fa6113fdf63ac78c2e3ad4933811f91c457be406",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "01436299d1e3ecd71a4b",
+      "source_pdf_sha256_verified": true,
+      "blocks": 23,
+      "copy_controls": 23,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 5,
+      "embedded_region_images": 5,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "38f7307cbb4440fe5cf73e4656b67c9106a38021226d418121d412fb2aebe8f8",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "02d91637c82946f0d90c",
+      "source_pdf_sha256_verified": true,
+      "blocks": 21,
+      "copy_controls": 21,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 3,
+      "embedded_region_images": 3,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "11347b0b7d8479c0df0176524cf8e28877a56313a26bccab55ae1aaf17874a4a",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "047cfd6baa745ccc1170",
+      "source_pdf_sha256_verified": true,
+      "blocks": 17,
+      "copy_controls": 17,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "bc318bf3e6f326621ed07e2fcbe059e4bc9dfcc266b9a5f65a76e182fa49c606",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "24ef28f26e5e96568639",
+      "source_pdf_sha256_verified": true,
+      "blocks": 119,
+      "copy_controls": 119,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "cac98cbbb16bcf5e9602b2157831a8c4a37c2576aa0a95e5fe755c0431e85d22",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "2a2a24c81037bbed7850",
+      "source_pdf_sha256_verified": true,
+      "blocks": 19,
+      "copy_controls": 19,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 1,
+      "embedded_region_images": 1,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "161c2b8adb2be7de2da8d0c56888d2edab68273fc70ad9ed68678670440463e1",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "38d1b8039baa0d4f1a0c",
+      "source_pdf_sha256_verified": true,
+      "blocks": 12,
+      "copy_controls": 12,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 2,
+      "embedded_region_images": 2,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "344936a5dd486226c840166cb3ee73113a1383020c067f3cb12c0cc3d5d100cd",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "5a217f1d2a479db574ee",
+      "source_pdf_sha256_verified": true,
+      "blocks": 36,
+      "copy_controls": 36,
+      "formulas": 28,
+      "formula_annotations": 28,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "0808b7b5288efc7b84557b32d08c98a90f820c4b21d748741570d3239f87828e",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "7ee3309b11394179f511",
+      "source_pdf_sha256_verified": true,
+      "blocks": 7,
+      "copy_controls": 7,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "2c6a853cc05f4508d113fae219ac69d2e526dea08f85e1e4c6de6fd0f9aa688a",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "b70e4d45edd48adba927",
+      "source_pdf_sha256_verified": true,
+      "blocks": 26,
+      "copy_controls": 26,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "52c6e418be9506cd7c3871db36a6e399b727af1b05ee859beec9deb1025d3eb8",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "bbdd7a3e4bad0a6afced",
+      "source_pdf_sha256_verified": true,
+      "blocks": 26,
+      "copy_controls": 26,
+      "formulas": 9,
+      "formula_annotations": 9,
+      "region_images": 1,
+      "embedded_region_images": 1,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "5d19529df097f47dba7ecbd811e8e661b562329984619c160d3e643a1732150f",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "dd70da3a28a44803921f",
+      "source_pdf_sha256_verified": true,
+      "blocks": 24,
+      "copy_controls": 24,
+      "formulas": 10,
+      "formula_annotations": 10,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "21a1dda29ab87ca2d1536dbc6d4a37e2896ead9b7c7f3ba6e4d5fa58eaaae43e",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "e0213670c53e5dad0bd4",
+      "source_pdf_sha256_verified": true,
+      "blocks": 6,
+      "copy_controls": 6,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "9afa1dc0075d8275024d4046ac5b5f8fe74d9bb3a3ddd8e77fc46a2454eefbde",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    },
+    {
+      "document_id": "ea5308b1dbbedf35b57d",
+      "source_pdf_sha256_verified": true,
+      "blocks": 26,
+      "copy_controls": 26,
+      "formulas": 0,
+      "formula_annotations": 0,
+      "region_images": 0,
+      "embedded_region_images": 0,
+      "facsimile_pages": [
+        {
+          "page": 1,
+          "recorded_png_sha256": "6c1e4b5cbf8e1a212dde475f68f5202e7711a5c9d06bf3d9ae0c8bdb787030a4",
+          "asset_hash_match": true,
+          "independent_rerender_hash_match": true
+        }
+      ],
+      "status": "VALIDATED"
+    }
+  ],
+  "interpretation": {
+    "proves": "Every declared facsimile asset is byte-identical to an independent PDFium rerender under the pinned local settings.",
+    "does_not_prove": "Semantic transcription accuracy, editable layout fidelity, font identity, or equivalence across different PDF renderers."
+  }
+}

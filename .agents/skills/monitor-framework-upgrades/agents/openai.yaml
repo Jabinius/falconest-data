@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monitor Framework Upgrades"
+  short_description: "Compare local document framework upgrades"
+  default_prompt: "Use $monitor-framework-upgrades to check document framework updates and prepare an isolated compatibility report."

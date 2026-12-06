@@ -1,0 +1,34 @@
+{
+    "framework":  "resilient-local-pdf",
+    "version":  "1.2.0",
+    "status":  "experimental-formula-specialist",
+    "runtime":  {
+                    "kind":  "offline-composite",
+                    "network":  "internal-docker-only"
+                },
+    "hardware":  {
+                     "gpu":  "optional for safe fallback; NVIDIA GPU required for formula specialist"
+                 },
+    "modes":  [
+                  "semantic-first-safe-fallback",
+                  "semantic-first-formula-specialist"
+              ],
+    "default_mode":  "semantic-first-safe-fallback",
+    "inputs":  [
+                   "pdf"
+               ],
+    "outputs":  [
+                    "document-json",
+                    "markdown",
+                    "html",
+                    "text",
+                    "raw",
+                    "conversion-route",
+                    "facsimile",
+                    "semantic-risk-probes",
+                    "native-text-coverage-supplements",
+                    "formula-specialist-supplements"
+                ],
+    "offline":  true,
+    "compatibility_note":  "The formula-specialist mode preserves OpenDataLoader as primary, appends PaddleOCR-VL formula candidates with review provenance, and records specialist failure without replacing primary content."
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "status": "DIAGNOSTIC_CANDIDATES_NOT_SELECTED",
+  "created_at": "2026-08-04T07:21:42.538424+00:00",
+  "framework": "paddleocr-vl",
+  "version": "1.6",
+  "model": "PaddlePaddle/PaddleOCR-VL-1.6",
+  "mode": "isolated-vllm-residual-elements",
+  "endpoint": "http://paddle-vllm:8118/v1",
+  "input_count": 2,
+  "inputs": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v2-20260804/crops/p0027-residual-image-semantics-003.png",
+      "sha256": "980357b564551aca980fc1a7661dda402ab91ed7c9b925e38f876548c30b6c37"
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "block_id": "p47-b21",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "path": "/workspace/benchmarks/diagnostics/linear-algebra-strang-100p-residual-regions-v2-20260804/crops/p0047-residual-image-semantics-012.png",
+      "sha256": "879c376c5244011ab76f8cb3a4698cb6ace4eaaf3883f37e0fc7bc38ab52eae0"
+    }
+  ],
+  "gold_used": false,
+  "holdout": false,
+  "score_eligible": false,
+  "automatic_replacement_performed": false,
+  "results": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "block_id": "p27-b3",
+      "page": 27,
+      "role": "residual-image-semantics",
+      "sha256": "980357b564551aca980fc1a7661dda402ab91ed7c9b925e38f876548c30b6c37",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 6.3629669369984185,
+          "content": "D | 1 | 2 | 3 | 1 | 2\n1 | 1 | 1 | 1 | 1 | 1\n4 | 5 | 6 | 4 | 5 | 5\n7 | 8 | 9 | 7 | 8 | 8\n- | - | - | + | + | +",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 667,
+            "completion_tokens": 80,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 2.3684837219989276,
+          "content": "D = \\(\\begin{cases} 1 & 2 \\\\ 4 & 5 \\\\ 7 & 8 \\end{cases}\\)  \n\\(\\begin{cases} 3 & 1 \\\\ 6 & 4 \\\\ 9 & 7 \\end{cases}\\)  \n\\(\\begin{cases} 2 & 5 \\\\ 8 & \\end{cases}\\)  \n\\(\\begin{cases} + & + \\end{cases}\\)",
+          "usage": {
+            "prompt_tokens": 587,
+            "total_tokens": 690,
+            "completion_tokens": 103,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "block_id": "p47-b21",
+      "page": 47,
+      "role": "residual-image-semantics",
+      "sha256": "879c376c5244011ab76f8cb3a4698cb6ace4eaaf3883f37e0fc7bc38ab52eae0",
+      "tasks": [
+        {
+          "prompt": "Chart Recognition:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 2.2609771200004616,
+          "content": "Parameter | Value\nRx₁ | x₁\nRx₂ | x₂\nRx₁ = x₁ |  \nRx₂ = -x₂ |  ",
+          "usage": {
+            "prompt_tokens": 338,
+            "total_tokens": 389,
+            "completion_tokens": 51,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        },
+        {
+          "prompt": "OCR:",
+          "status": "COMPLETED",
+          "elapsed_seconds": 1.0560065280005801,
+          "content": "\\(x_2\\)\n\n\\(Rx_1 = x_1\\)\n\n\\(Rx_2 = -x_2\\)",
+          "usage": {
+            "prompt_tokens": 338,
+            "total_tokens": 368,
+            "completion_tokens": 30,
+            "prompt_tokens_details": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "claim_boundary": "Element outputs are independent review candidates. OCR/chart/formula syntax does not prove semantic equivalence and cannot automatically replace rich text.",
+  "elapsed_seconds": 12.053110056003788,
+  "output_health": {
+    "tasks": 4,
+    "completed": 4,
+    "failed": 0,
+    "empty": 0,
+    "replacement_characters": 0,
+    "quality_interpretation": "NONE_WITHOUT_ADJUDICATION"
+  }
+}

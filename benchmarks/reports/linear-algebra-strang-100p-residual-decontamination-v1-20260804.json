@@ -1,0 +1,67 @@
+{
+  "schema_version": "falconest-residual-decontamination-1.0",
+  "status": "DIAGNOSTIC_INPUT_DECONTAMINATION_NOT_SEMANTIC_ACCEPTANCE",
+  "records": [
+    {
+      "job_id": "p0027-residual-image-semantics-003",
+      "page": 27,
+      "block_id": "p27-b3",
+      "excluded_block_ids": [
+        "p27-b4"
+      ],
+      "before": {
+        "ocr": "Explain without determinants why this particular matrix is or is not invertible.",
+        "text_leak": true,
+        "similarity": 1.0,
+        "token_f1": 1.0,
+        "containment": true
+      },
+      "after": {
+        "ocr": "D = \\(\\begin{cases} 1 & 2 \\\\ 4 & 5 \\\\ 7 & 8 \\end{cases}\\)  \n\\(\\begin{cases} 3 & 1 \\\\ 6 & 4 \\\\ 9 & 7 \\end{cases}\\)  \n\\(\\begin{cases} 2 & 5 \\\\ 8 & \\end{cases}\\)  \n\\(\\begin{cases} + & + \\end{cases}\\)",
+        "text_leak": false,
+        "similarity": 0.20512820512820512,
+        "token_f1": 0.0,
+        "containment": false,
+        "chart_candidate": "D | 1 | 2 | 3 | 1 | 2\n1 | 1 | 1 | 1 | 1 | 1\n4 | 5 | 6 | 4 | 5 | 5\n7 | 8 | 9 | 7 | 8 | 8\n- | - | - | + | + | +",
+        "chart_selected": false
+      }
+    },
+    {
+      "job_id": "p0047-residual-image-semantics-012",
+      "page": 47,
+      "block_id": "p47-b21",
+      "excluded_block_ids": [
+        "p47-b22"
+      ],
+      "before": {
+        "ocr": "\\(x_{2}\\) \\(Rx_{1}=x_{1}\\)\nReflection across line \\(\\cdot Rx_{2}=-x_{2}\\)",
+        "text_leak": true,
+        "similarity": 0.7142857142857143,
+        "token_f1": 0.35294117647058826,
+        "containment": true
+      },
+      "after": {
+        "ocr": "\\(x_2\\)\n\n\\(Rx_1 = x_1\\)\n\n\\(Rx_2 = -x_2\\)",
+        "text_leak": false,
+        "similarity": 0.125,
+        "token_f1": 0.0,
+        "containment": false,
+        "chart_candidate": "Parameter | Value\nRx₁ | x₁\nRx₂ | x₂\nRx₁ = x₁ |  \nRx₂ = -x₂ |",
+        "chart_selected": false
+      }
+    }
+  ],
+  "summary": {
+    "changed_jobs": 2,
+    "before_text_leaks": 2,
+    "after_text_leaks": 0,
+    "eliminated_text_leaks": 2,
+    "chart_candidates": 2,
+    "chart_fields_selected": 0,
+    "changed_jobs_elapsed_seconds": 12.053110056003788,
+    "gold_used": false,
+    "holdout": false,
+    "promoted": false
+  },
+  "claim_boundary": "This same-model before/after diagnostic proves removal of OCR text duplicated by overlapping main-parser blocks. It does not prove chart or image semantic accuracy."
+}

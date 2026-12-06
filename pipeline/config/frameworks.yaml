@@ -1,0 +1,24 @@
+schema_version: "1.0"
+offline_environment:
+  HF_HUB_OFFLINE: "1"
+  TRANSFORMERS_OFFLINE: "1"
+  DOCLING_ENABLE_REMOTE_SERVICES: "0"
+defaults:
+  output_root: pipeline/data/runs
+  framework: mineru
+  modes:
+    mineru: hybrid-high
+    docling: standard-accurate
+    paddleocr-vl: paddle-vl
+mineru:
+  cuda_device: "0"
+  processing_window: 4
+  render_threads: 4
+  config_path: pipeline/frameworks/mineru/versions/3.4.4/config/mineru.json
+docling:
+  artifacts_path: pipeline/models/docling/2.114.0
+  device: cuda
+  page_batch_size: 1
+paddleocr-vl:
+  request_timeout_seconds: 3600
+  image: ccr-2vdh3abv-pub.cnc.bj.baidubce.com/paddlepaddle/paddleocr-vl:paddleocr3.4-nvidia-gpu-offline

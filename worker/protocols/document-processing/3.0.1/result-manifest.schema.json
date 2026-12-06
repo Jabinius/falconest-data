@@ -1,0 +1,193 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://falconest.cn/protocols/document-processing/3.0.1/result-manifest.schema.json",
+  "title": "Falconest Result Manifest 3.0.1",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "contract",
+    "job_id",
+    "tenant_id",
+    "attempt_no",
+    "input",
+    "profile",
+    "entrypoints",
+    "artifacts",
+    "result",
+    "runtime"
+  ],
+  "properties": {
+    "schema_version": {"const": "3.0.1"},
+    "contract": {"const": "falconest-unified-document"},
+    "job_id": {"type": "string", "format": "uuid"},
+    "tenant_id": {"type": "string", "minLength": 1, "maxLength": 64},
+    "attempt_no": {"type": "integer", "minimum": 1},
+    "input": {
+      "type": "object",
+      "required": ["bucket", "key", "sha256"],
+      "properties": {
+        "bucket": {"type": "string", "minLength": 1},
+        "key": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "profile": {
+      "type": "object",
+      "required": [
+        "profile_id",
+        "profile_revision",
+        "framework",
+        "framework_version",
+        "mode",
+        "output_protocol_version"
+      ],
+      "properties": {
+        "output_protocol_version": {"const": "3.0.1"}
+      }
+    },
+    "entrypoints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "preview_html",
+        "plain_text",
+        "markdown",
+        "structured",
+        "validation"
+      ],
+      "properties": {
+        "preview_html": {"type": "string", "minLength": 1},
+        "plain_text": {"type": "string", "minLength": 1},
+        "markdown": {"type": "string", "minLength": 1},
+        "structured": {"type": "string", "minLength": 1},
+        "validation": {"type": "string", "minLength": 1}
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "role",
+          "name",
+          "key",
+          "media_type",
+          "size_bytes",
+          "sha256"
+        ],
+        "properties": {
+          "role": {
+            "enum": [
+              "preview_html",
+              "plain_text",
+              "markdown",
+              "structured",
+              "validation",
+              "debug"
+            ]
+          },
+          "name": {"type": "string", "minLength": 1},
+          "key": {"type": "string", "minLength": 1},
+          "media_type": {"type": "string", "minLength": 1},
+          "size_bytes": {"type": "integer", "minimum": 0},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      },
+      "allOf": [
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "structured"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "markdown"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "plain_text"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "preview_html"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "validation"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        },
+        {
+          "contains": {
+            "type": "object",
+            "required": ["role"],
+            "properties": {"role": {"const": "debug"}}
+          },
+          "minContains": 1,
+          "maxContains": 1
+        }
+      ]
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["status", "page_count", "validation"],
+      "properties": {
+        "status": {"enum": ["SUCCEEDED", "NEEDS_REVIEW"]},
+        "page_count": {"type": "integer", "minimum": 1},
+        "validation": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["pass", "warn", "fail"],
+          "properties": {
+            "pass": {"type": "integer", "minimum": 0},
+            "warn": {"type": "integer", "minimum": 0},
+            "fail": {"type": "integer", "minimum": 0}
+          }
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "worker_id",
+        "worker_version",
+        "elapsed_seconds",
+        "finished_at"
+      ],
+      "properties": {
+        "worker_id": {"type": "string", "minLength": 1},
+        "worker_version": {"type": "string", "minLength": 1},
+        "elapsed_seconds": {"type": "number", "minimum": 0},
+        "finished_at": {"type": "string", "format": "date-time"}
+      }
+    }
+  }
+}

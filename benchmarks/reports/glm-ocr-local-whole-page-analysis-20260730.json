@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "status": "INFERENCE_COMPLETE_EVALUATION_INCOMPLETE",
+  "candidate": {
+    "framework": "glm-ocr",
+    "sdk_version": "0.1.5",
+    "model_id": "zai-org/GLM-OCR",
+    "model_revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+    "weight_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+    "weight_size_bytes": 2650579464,
+    "model_files_verified": 11,
+    "mode": "transformers-whole-page-text-recognition",
+    "official_sdk_layout_stage_used": false
+  },
+  "inference": {
+    "experiment": "benchmarks/runs/olmocr-dev-20260730/glm-ocr-transformers-whole-page-dev-14/experiment.json",
+    "status": "COMPLETED",
+    "expected_pages": 14,
+    "completed_pages": 14,
+    "failed_pages": 0,
+    "missing_outputs": 0,
+    "invalid_utf8_outputs": 0,
+    "elapsed_seconds": 543.4291120999987,
+    "mean_seconds_per_page": 38.81636515,
+    "model_load_seconds": 1.6550436999968952,
+    "peak_vram_bytes": 8591519744,
+    "runtime": {
+      "python": "3.12.13",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.14.1",
+      "cuda": "12.8",
+      "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+      "dtype": "torch.bfloat16",
+      "dpi": 300,
+      "max_new_tokens": 8192,
+      "render_engine": "PDFium",
+      "offline": true
+    }
+  },
+  "evaluation": {
+    "report": "benchmarks/reports/olmocr-dev-glm-ocr-ca5d8b3e287e-transformers-whole-page-20260730.json",
+    "status": "INCOMPLETE_EVALUATOR_ERRORS",
+    "expected_pages": 14,
+    "present_pages": 14,
+    "missing_pages": 0,
+    "invalid_utf8_pages": 0,
+    "total_tests": 191,
+    "failure_closed_passed": 103,
+    "failure_closed_failed": 88,
+    "failure_closed_score": 0.5392670157068062,
+    "evaluation_error_count": 48,
+    "evaluation_errors_by_type": {
+      "math": 48
+    },
+    "non_error_tests": 143,
+    "non_error_passed": 103,
+    "comparable_to_clean_reports": false,
+    "blocker": "Playwright's Node driver cannot lstat the sandbox parent path D:\\workspace\\ai_workspace, so 48 math evaluations fail before a content verdict."
+  },
+  "complementarity": {
+    "reference_profile": "falconest-infinity-table-structure-repair-v2",
+    "non_error_unique_pass_count": 1,
+    "non_error_unique_passes": [
+      {
+        "id": "96ac3eb8ba2ef41058e3865ff248301e3101f595_page_1_header_06",
+        "type": "absent",
+        "useful_for_source_perfect_transcription": false,
+        "reason": "The benchmark rewards omitting a visible journal header, while the project objective requires preserving all visible source content."
+      }
+    ],
+    "useful_unique_pass_count": 0
+  },
+  "observed_capability": {
+    "strengths": [
+      "All 14 pages complete offline with no UTF-8 failures.",
+      "The 0.9B model loads quickly and fits on the 16 GB GPU.",
+      "Long tiny text and old scan prose are promising in the non-error fact tests."
+    ],
+    "limitations": [
+      "Whole-page Text Recognition produces mostly flat text, not HTML table structure.",
+      "The model-only path is not equivalent to the official SDK's PP-DocLayout-V3 plus region-specific formula/table prompts.",
+      "Math and table quality cannot be inferred from the model card's API results or from this evaluator-error run.",
+      "The only confirmed non-error unique pass is an objective mismatch and is not useful for source-perfect transcription."
+    ]
+  },
+  "next_experiment": {
+    "name": "layout-guided region recognition",
+    "design": "Use Gold-free layout boxes from a pinned local detector, crop every detected formula/table/text region, call GLM-OCR with the documented Formula Recognition, Table Recognition, or Text Recognition prompt, then rebuild reading order and retain all candidates and provenance.",
+    "acceptance": "Run the full 14-page development set; require zero missing/invalid/evaluator errors and no loss of any current-best passing fact before considering adoption.",
+    "blocked_component": "PP-DocLayout-V3 weights and a clean evaluator runtime are not yet available locally."
+  },
+  "claim_boundary": "The 103/191 value is a failure-closed lower bound with 48 evaluator errors, not a comparable GLM-OCR score. The official model card's API and OmniDocBench claims use a different pipeline and dataset configuration and are not substituted for local evidence. Frozen holdout was not used."
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "falconest-human-gold-readiness-1.1",
+  "status": "INFRASTRUCTURE_READY_HUMAN_REVIEWS_PENDING",
+  "created_at": "2026-08-05T13:59:19.848991+00:00",
+  "queues": 3,
+  "unique_items": 73,
+  "axis_counts": {
+    "formula": 13,
+    "table": 20,
+    "reading_order": 20,
+    "image_semantics": 20
+  },
+  "duplicate_image_items_removed_from_total": 0,
+  "review_policy": {
+    "independent_reviewers_required": 2,
+    "distinct_adjudicator_required_on_disagreement": true,
+    "model_vote_can_replace_human_gold": false,
+    "whole_queue_score_eligible_if_any_unresolved": false
+  },
+  "progress": {
+    "human_verified_items": 0,
+    "score_eligible_items": 0,
+    "remaining_items": 73
+  },
+  "infrastructure_ready": true,
+  "human_action_required": true,
+  "holdout": false,
+  "all_inputs_non_scoreable": true,
+  "all_inputs_not_holdout": true,
+  "manifests": [
+    {
+      "path": "benchmarks/gold-candidates/composite-dev100-formula-blind-review-v1-20260804/manifest.json",
+      "sha256": "b194ec2795ca0e91bbbee895e684321afe9ae035c030a30f4a3cbbac4eb56296"
+    },
+    {
+      "path": "benchmarks/gold-candidates/structure-candidates-40-20260805.json",
+      "sha256": "73432a5fb8d84c429b51c7221eee5891cd2d5bb42a5ae9decef6ff44b44f68bc"
+    },
+    {
+      "path": "benchmarks/gold-candidates/image-semantics-candidates-20-20260804.json",
+      "sha256": "15a4113a59fb2f0ca309148ac627915f2e6864be9cc674cfab680c69ac470419"
+    }
+  ],
+  "evidence": {
+    "formula_review_workbench": {
+      "path": "benchmarks/gold-candidates/composite-dev100-formula-blind-review-v1-20260804/review.html",
+      "exists": true,
+      "sha256": "c23c951c4425e769b133f6a5f42b7ca87f06cd53aa7fa87a7d67136606280a6b"
+    },
+    "region_review_workbench": {
+      "path": "benchmarks/gold-candidates/structure-review-40-20260805.html",
+      "exists": true,
+      "sha256": "2f4b1164296e4808bc9c6f9ac5d1bbc33582d0dcba3eb82cf35f5901fc2f22a4"
+    },
+    "image_review_workbench": {
+      "path": "benchmarks/gold-candidates/image-semantics-review-20-20260804.html",
+      "exists": true,
+      "sha256": "871aeae6e4d3ddb8d45793d5dcf5233aaf97840336e1e03c1c122f6de1a74188"
+    },
+    "formula_adjudicator": {
+      "path": "scripts/adjudicate_formula_multi_expert_reviews.py",
+      "exists": true,
+      "sha256": "a3954e830f845121b2d5348628c953fe671558fe9c5935c56ded9c703d7a069c"
+    },
+    "region_adjudicator": {
+      "path": "scripts/adjudicate_region_gold_reviews.py",
+      "exists": true,
+      "sha256": "7039fdd0570f8fe020176e9e4abd88c6a245131f727df0825a6df16ee649393d"
+    },
+    "picture_post_gold_diagnostic": {
+      "path": "scripts/score_picture_candidate_bundle_after_gold.py",
+      "exists": true,
+      "sha256": "7c9ef5e532c16256d7aa37250c053eb8e42d06bef91cd9f56456a79391347518"
+    }
+  },
+  "claim_boundary": "The review and third-reviewer adjudication infrastructure is executable, but no human item is verified yet. These are development queues, not a frozen holdout; zero items are score-eligible and model agreement cannot create Gold."
+}

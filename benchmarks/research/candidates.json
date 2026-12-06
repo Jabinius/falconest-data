@@ -1,0 +1,393 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-30",
+  "hardware_profile": {
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "vram_mib": 16376,
+    "logical_cpu_count": 20,
+    "ram_gib": 15.8,
+    "workspace_free_gib": 142.5,
+    "docker_daemon": true
+  },
+  "selection_rules": {
+    "local_inference_required": true,
+    "network_disabled_during_measured_inference": true,
+    "preferred_max_vram_mib": 15000,
+    "preferred_single_page_seconds": 60,
+    "required_outputs": ["structured-json", "markdown", "html-or-renderable-ir"],
+    "accuracy_claim_requires_gold": true
+  },
+  "candidates": [
+    {
+      "id": "mineru-3.4.4-hybrid",
+      "family": "modular-vlm",
+      "status": "baseline-tested",
+      "priority": "p0",
+      "params": null,
+      "license": "Apache-2.0",
+      "platform": ["windows-cuda"],
+      "role": ["layout", "formula", "table", "asset"],
+      "source": "https://github.com/opendatalab/MinerU"
+    },
+    {
+      "id": "docling-2.114.0",
+      "family": "modular",
+      "status": "baseline-tested",
+      "priority": "p0",
+      "params": null,
+      "license": "MIT",
+      "platform": ["windows-cuda", "cpu"],
+      "role": ["native-text", "layout", "table"],
+      "source": "https://github.com/docling-project/docling"
+    },
+    {
+      "id": "docling-2.115.0",
+      "family": "modular",
+      "status": "tested-no-quality-gain",
+      "priority": "p0",
+      "params": null,
+      "license": "MIT",
+      "platform": ["windows-cuda", "cpu"],
+      "role": ["native-text", "layout", "table"],
+      "source": "https://pypi.org/project/docling/2.115.0/"
+    },
+    {
+      "id": "paddleocr-3.7.0-vl-1.6",
+      "family": "layout-plus-vlm",
+      "status": "development-tested-fast-lower-quality",
+      "priority": "p0",
+      "params": "0.9B VLM plus layout model",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda", "cpu", "apple-silicon", "other-accelerators"],
+      "role": ["layout", "multilingual-text", "formula", "table", "chart", "seal"],
+      "tested_backend": "vLLM 0.12.0 via isolated Linux CUDA container",
+      "measured_pages": 14,
+      "elapsed_seconds": 166.6,
+      "mean_seconds_per_page": 11.9,
+      "official_fact_score": {
+        "passed": 134,
+        "total": 191,
+        "rate": 0.70157
+      },
+      "unique_passes_beyond_existing_profiles": 0,
+      "finding": "The upstream native paddle_dynamic path exceeded the fixed single-page runtime budget, but the isolated vLLM backend completed all 14 development pages offline with 0 missing pages, invalid UTF-8 files, or evaluator errors. It scored 134/191 (70.16%): math 35/61, table 19/31, order 14/17, present 41/51, absent 25/31, in 166.6 seconds total (11.9 seconds/page). It added no unique official fact passes beyond the existing tested profiles, so it is retained as a fast candidate and is not promoted over Infinity-Parser2-Flash. The adapter uses a pinned overlay that avoids the optional python-docx dependency while preserving JSON and Markdown outputs.",
+      "source": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "id": "paddleocr-3.4.0-vl-1.5",
+      "family": "layout-plus-vlm",
+      "status": "smoke-passed-full-gold-run-no-output",
+      "priority": "p0",
+      "params": "0.9B VLM plus layout model",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda-container"],
+      "role": ["layout", "multilingual-text", "formula", "table", "chart"],
+      "measured_case": "mixed-content-born-digital",
+      "elapsed_seconds": 427.871,
+      "output_file_count": 0,
+      "finding": "A previous smoke page completed, but the strict three-page Gold run initialized successfully and then produced no page output before being stopped. It is not accepted as a scalable baseline on this host.",
+      "source": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "id": "glm-ocr-0.9b",
+      "family": "compact-document-vlm-plus-layout",
+      "status": "planned-immediate-local-candidate",
+      "priority": "p0",
+      "params": "0.9B BF16",
+      "license": "MIT model; Apache-2.0 code and PP-DocLayoutV3 dependency",
+      "platform": ["linux-cuda-vllm", "linux-cuda-sglang", "ollama", "apple-silicon-mlx"],
+      "role": ["layout", "multilingual-text", "formula", "table", "code", "seal", "kie"],
+      "model_revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+      "weight": {
+        "file": "model.safetensors",
+        "size_bytes": 2650579464,
+        "sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815"
+      },
+      "upstream_omnidocbench_v1_6": {
+        "overall": 95.22,
+        "text_edit_distance": 0.044,
+        "formula_cdm": 97.18,
+        "table_teds": 92.83,
+        "reading_order_edit_distance": 0.133,
+        "not_comparable_to_local_olmocr_score": true
+      },
+      "source_commit": "cef4d0ea120d1741f5cefe8985eee45f6c8eff1d",
+      "finding": "The official project describes a 0.9B model with vLLM, SGLang, Ollama, and MLX deployment paths. The pinned source commit confirms a BF16 model, vLLM 0.19.0 deployment, MIT model licensing, Apache-2.0 code, and an Apache-2.0 PP-DocLayoutV3 dependency. The public model is ungated; its pinned 2,650,579,464-byte safetensors blob has upstream SHA-256 a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815. Its official OmniDocBench v1.6 full-set metrics make it a higher-priority local candidate than older planned parsers, but it still requires the same local olmOCR dev and 70-page OmniDocBench dev runs before any promotion.",
+      "source": "https://github.com/zai-org/GLM-OCR"
+    },
+    {
+      "id": "mineru2.5-pro-2605-1.2b",
+      "family": "decoupled-document-vlm",
+      "status": "planned-upstream-upgrade-candidate",
+      "priority": "p0",
+      "params": "1.2B BF16",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda-vllm", "linux-cuda-lmdeploy"],
+      "role": ["page-parsing", "multilingual-text", "formula", "table", "reading-order"],
+      "upstream_omnidocbench_v1_6": {
+        "overall": 95.75,
+        "text_edit_distance": 0.036,
+        "formula_cdm": 97.45,
+        "table_teds": 93.42,
+        "reading_order_edit_distance": 0.12,
+        "not_comparable_to_local_olmocr_score": true
+      },
+      "local_baseline_model": "MinerU2.5-2509-1.2B",
+      "finding": "The currently running local MinerU OpenAI-compatible service reports MinerU2.5-2509-1.2B, not the newer Pro model. The official MinerU project has moved its primary VLM to MinerU2.5-Pro; the upgrade must be isolated and compared against the existing service with identical dev inputs before changing the stable registry.",
+      "source": "https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B"
+    },
+    {
+      "id": "qianfan-ocr-4b",
+      "family": "document-vlm-layout-as-thought",
+      "status": "planned-hardware-feasibility-required",
+      "priority": "p1",
+      "params": "4B; W8A8 path available upstream",
+      "license": "verify code and model-weight terms before production",
+      "platform": ["linux-cuda-vllm", "transformers"],
+      "role": ["layout", "multilingual-text", "formula", "table", "chart", "kie"],
+      "upstream_omnidocbench_v1_6": {
+        "overall": 93.9,
+        "text_edit_distance": 0.04,
+        "formula_cdm": 95.08,
+        "table_teds": 90.53,
+        "reading_order_edit_distance": 0.13,
+        "not_comparable_to_local_olmocr_score": true
+      },
+      "finding": "A capable end-to-end candidate with explicit layout reasoning, but the 4B model needs a measured 16 GB VRAM feasibility run and license review before a full benchmark.",
+      "source": "https://github.com/baidubce/Qianfan-VL"
+    },
+    {
+      "id": "youtu-parsing-2.5b",
+      "family": "parallel-region-document-vlm",
+      "status": "planned-hardware-feasibility-required",
+      "priority": "p1",
+      "params": "2.5B",
+      "license": "verify code and model-weight terms before production",
+      "platform": ["linux-cuda"],
+      "role": ["layout", "text", "formula", "table", "chart", "seal", "hierarchy"],
+      "upstream_omnidocbench_v1_6": {
+        "overall": 93.74,
+        "text_edit_distance": 0.044,
+        "formula_cdm": 93.63,
+        "table_teds": 92.02,
+        "reading_order_edit_distance": 0.116,
+        "not_comparable_to_local_olmocr_score": true
+      },
+      "finding": "The region-prompted high-parallelism design is relevant to the current block-level fusion direction, but it still needs local packaging, license verification, and identical dev-set evaluation.",
+      "source": "https://arxiv.org/abs/2601.20430"
+    },
+    {
+      "id": "monkeyocrv2-b-parsing",
+      "family": "document-vlm",
+      "status": "planned",
+      "priority": "p0",
+      "params": "0.7B",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda-vllm"],
+      "role": ["multilingual-page-parsing", "photo-document", "formula", "table"],
+      "source": "https://github.com/Yuliang-Liu/MonkeyOCRv2"
+    },
+    {
+      "id": "infinity-parser2-flash",
+      "family": "document-vlm",
+      "status": "development-tested-best-current-candidate",
+      "priority": "p0",
+      "params": "2B BF16",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda-vllm", "transformers"],
+      "role": ["page-parsing", "formula", "table", "chart", "chemistry"],
+      "known_limits": ["English/Chinese focus", "fine-grained text styling", "rotated complex elements"],
+      "finding": "Pinned model revision cfddc4106b0a and source commit 06e7a8b88037; the 4,426,558,832-byte weight passed official SHA-256 761cb9295e05047bc8628effd7381023458f193955b804098dd332c464f26150. At 300 DPI and the official 16.8M pixel cap, 12/14 pages completed and two old-scan pages failed CUDA OOM, so that mode is rejected on this 16 GB host. A separately named 8.4M-pixel mode completed all 14/14 pages offline with valid JSON, 0 missing/invalid/evaluator errors, 1,398.76 seconds total, 10.74 GB peak PyTorch VRAM, and 169/191 official fact tests (88.48%). Its scores were math 50/61, table 28/31, order 14/17, present 48/51, absent 29/31. The four-tool Gold oracle is 178/191 (93.19%) and is not deployable. Holdout remains locked; the candidate is not promoted to stable.",
+      "source": "https://huggingface.co/infly/Infinity-Parser2-Flash"
+    },
+    {
+      "id": "falconest-infinity-syntax-repair",
+      "comparison_group": "local_pipeline",
+      "family": "document-vlm-plus-deterministic-validation",
+      "status": "development-tested-accepted-predecessor",
+      "priority": "p0",
+      "params": "Infinity-Parser2-Flash 2B BF16 plus pinned KaTeX 0.18.1",
+      "license": "Apache-2.0 components; preserve upstream notices",
+      "platform": ["windows-cuda-plus-node", "linux-cuda-plus-node"],
+      "role": ["page-parsing", "formula", "table", "image-region", "html", "validation"],
+      "required_inference_profiles": ["infinity-parser2-flash"],
+      "auxiliary_inference_required_for_repair": false,
+      "measured_pages": 14,
+      "elapsed_seconds": 1398.989781,
+      "mean_seconds_per_page": 99.9278415,
+      "official_fact_score": {
+        "passed": 173,
+        "total": 191,
+        "rate": 0.9057591623036649
+      },
+      "finding": "A Gold-free conservative syntax repair scans display-math fragments with pinned strict local KaTeX. It changes only illegal alignment markers outside alignment environments when the original is unrenderable and the repaired fragment renders successfully; it does not replace recognized alphanumeric or LaTeX command tokens. Two fragments were repaired. The full 14-page development run improved from 169/191 to 173/191, including math 54/61, with four gained verified tests, zero lost tests, zero missing pages, zero invalid UTF-8 files, and zero evaluator errors. A separate auxiliary-candidate replacement rule scored 168/191 and remains rejected evidence. The rich-text export now separates a source-hash-verified 144 DPI PDFium facsimile from editable semantics: 14/14 page images, recorded PNG hashes, and 14/14 independently repeated same-renderer hashes match; 383/383 block copy controls, 47/47 LaTeX annotations, and 12/12 region images remain present. The facsimile is explicitly excluded from semantic scoring and does not establish editable or universal 100% fidelity. Holdout remains locked.",
+      "source": "local://scripts/run_formula_syntax_repair.py"
+    },
+    {
+      "id": "falconest-infinity-table-structure-repair-v2",
+      "comparison_group": "local_pipeline",
+      "family": "document-vlm-plus-deterministic-validation",
+      "status": "development-tested-best-current-pipeline",
+      "priority": "p0",
+      "params": "Infinity-Parser2-Flash 2B BF16 plus pinned KaTeX 0.18.1 plus deterministic HTML table semantics",
+      "license": "Apache-2.0 components; preserve upstream notices",
+      "platform": ["windows-cuda-plus-node", "linux-cuda-plus-node"],
+      "role": ["page-parsing", "formula", "table", "image-region", "html", "validation"],
+      "required_inference_profiles": ["infinity-parser2-flash"],
+      "auxiliary_inference_required_for_repair": false,
+      "measured_pages": 14,
+      "elapsed_seconds": 1398.989781,
+      "mean_seconds_per_page": 99.9278415,
+      "official_fact_score": {
+        "passed": 176,
+        "total": 191,
+        "rate": 0.9214659685863874
+      },
+      "finding": "Starting from the accepted 173/191 conservative formula output, Gold-free table rules promote structurally supported column and column-group headers, normalize a full-span group row to the inferred canonical column count, and remove only unambiguous extra empty cells. The rules preserve all visible text and record recognized_text_changed=false. V1 scored 175/191 with table 30/31. V2 triggered 21 structural operations and scored 176/191 with table 31/31, one gained test versus V1, zero lost tests, 14/14 pages, zero missing or invalid UTF-8 outputs, and zero evaluator errors. Manual 300 DPI source review of the 15 official failures classifies 8 as Gold errors, 2 as objective mismatches, 1 as mixed Gold/model error, and 4 as model errors; this review does not rewrite the official score or use the frozen holdout.",
+      "source": "local://scripts/run_table_structure_repair.py"
+    },
+    {
+      "id": "glm-ocr-local",
+      "family": "document-vlm",
+      "status": "development-tested-model-only-evaluator-incomplete",
+      "priority": "p0",
+      "params": "0.9B BF16",
+      "license": "MIT model; Apache-2.0 SDK and PP-DocLayout-V3 components",
+      "platform": ["windows-cuda-transformers", "linux-cuda-vllm", "apple-silicon-mlx", "ollama"],
+      "role": ["text-recognition", "formula-recognition", "table-recognition", "layout-guided-candidate"],
+      "tested_revision": "ca5d8b3e287e52589e37c28385d9655ee4372f9d",
+      "weight_sha256": "a16eb0de98d199293371c560f95f83130d2a2c9612449df16839f08ff9498815",
+      "measured_pages": 14,
+      "elapsed_seconds": 543.4291120999987,
+      "mean_seconds_per_page": 38.81636515,
+      "peak_vram_bytes": 8591519744,
+      "local_inference": {
+        "status": "COMPLETED",
+        "completed_pages": 14,
+        "failed_pages": 0,
+        "invalid_utf8_pages": 0
+      },
+      "fact_evaluation": {
+        "status": "INCOMPLETE_EVALUATOR_ERRORS",
+        "failure_closed_passed": 103,
+        "total": 191,
+        "evaluation_error_count": 48,
+        "comparable": false
+      },
+      "finding": "All 11 pinned model files, including the 2,650,579,464-byte weight, passed SHA-256 verification. Direct offline whole-page Text Recognition completed 14/14 pages in 543.43 seconds at 300 DPI with 8.59 GB peak VRAM and no UTF-8 failures. The output is mostly flat text rather than structured HTML. The fact run contains 48 Playwright/Node evaluator errors, all math, because the sandbox blocks lstat of its parent path; therefore the failure-closed 103/191 result is retained but is not comparable and is excluded from rankings and oracle calculations. Among 143 tests without evaluator errors, its only unique pass versus the current best is omission of a visible header, which conflicts with source-perfect transcription. The next valid route is a Gold-free layout-guided pipeline using region-specific text/formula/table prompts; the official API/model-card claims are not substituted for local results. Holdout remains locked.",
+      "source": "https://huggingface.co/zai-org/GLM-OCR"
+    },
+    {
+      "id": "surya-2",
+      "family": "document-vlm",
+      "status": "planned",
+      "priority": "p0",
+      "params": "0.65B plus line detector",
+      "license": "code GPL-3.0; verify model terms before production",
+      "platform": ["linux-cuda-vllm", "cpu-llama.cpp", "apple-silicon"],
+      "role": ["html-page-parsing", "layout", "multilingual-text", "table"],
+      "source": "https://github.com/datalab-to/surya"
+    },
+    {
+      "id": "opendataloader-pdf",
+      "family": "deterministic-plus-optional-hybrid",
+      "status": "baseline-tested-strength-table-bbox-formula-gap",
+      "priority": "p0",
+      "params": "none in deterministic mode",
+      "license": "Apache-2.0",
+      "platform": ["java-11-plus", "python", "node"],
+      "role": ["tagged-pdf", "native-text", "font-style", "bbox", "reading-order", "asset"],
+      "tested_version": "2.5.0",
+      "runtime": "Python 3.12.13 plus Temurin JRE 21.0.11+10",
+      "measured_case": "mixed-content-born-digital",
+      "failure_boundary": {
+        "mixed-content-scanned": {
+          "elapsed_seconds": 8.656,
+          "cer": 0.9585296889726673,
+          "wer": 0.9845360824742269,
+          "formula_exact_rate": 0.0,
+          "table_cell_exact_rate": 0.0,
+          "image_required_fact_recall": 0.0
+        },
+        "mixed-content-degraded": {
+          "elapsed_seconds": 8.734,
+          "cer": 0.9585296889726673,
+          "wer": 0.9845360824742269,
+          "formula_exact_rate": 0.0,
+          "table_cell_exact_rate": 0.0,
+          "image_required_fact_recall": 0.0
+        }
+      },
+      "measured_modes": {
+        "local-fast": {
+          "elapsed_seconds": 8.829,
+          "cer": 0.24222431668237512,
+          "wer": 0.26804123711340205,
+          "block_type_sequence_error_rate": 0.6,
+          "formula_exact_rate": 0.0,
+          "inline_formula_exact_rate": 0.0,
+          "table_cell_exact_rate": 1.0,
+          "image_required_fact_recall": 0.8888888888888888,
+          "bbox_coverage": 1.0
+        },
+        "local-cluster": {
+          "elapsed_seconds": 8.813,
+          "cer": 0.24222431668237512,
+          "wer": 0.26804123711340205,
+          "block_type_sequence_error_rate": 0.6,
+          "formula_exact_rate": 0.0,
+          "inline_formula_exact_rate": 0.0,
+          "table_cell_exact_rate": 1.0,
+          "image_required_fact_recall": 0.8888888888888888,
+          "bbox_coverage": 1.0
+        }
+      },
+      "finding": "Useful deterministic branch for native text, complete bounding boxes, tables, fonts, colors, and assets. It rasterized both display formulas in the tested document and did not recover inline math, so it cannot be the sole converter.",
+      "source": "https://github.com/opendataloader-project/opendataloader-pdf"
+    },
+    {
+      "id": "olmocr-2-7b-1025-fp8",
+      "family": "anchored-document-vlm",
+      "status": "planned-upper-bound",
+      "priority": "p1",
+      "params": "7B FP8",
+      "license": "Apache-2.0",
+      "platform": ["linux-cuda-vllm"],
+      "role": ["page-linearization", "formula", "table", "handwriting"],
+      "source": "https://github.com/allenai/olmocr"
+    },
+    {
+      "id": "dots-mocr",
+      "family": "document-vlm",
+      "status": "planned",
+      "priority": "p1",
+      "params": "3B",
+      "license": "verify code and weight terms",
+      "platform": ["linux-cuda-vllm", "transformers"],
+      "role": ["multilingual-page-parsing", "chart-to-svg", "scientific-figure-to-svg"],
+      "source": "https://github.com/studio-dots-ai/dots.mocr"
+    },
+    {
+      "id": "marker",
+      "family": "modular-hybrid",
+      "status": "deprioritized-license-overlap",
+      "priority": "p2",
+      "params": "uses Surya and specialist models",
+      "license": "Apache-2.0 code; restricted model-weight commercial terms",
+      "platform": ["linux-cuda-vllm", "cpu-llama.cpp", "apple-silicon"],
+      "role": ["routing-reference", "formula", "table", "html"],
+      "source": "https://github.com/datalab-to/marker"
+    },
+    {
+      "id": "infinity-parser2-pro",
+      "family": "document-vlm",
+      "status": "excluded-local-hardware",
+      "priority": "reference-only",
+      "params": "35B BF16",
+      "license": "Apache-2.0",
+      "platform": ["multi-gpu"],
+      "role": ["quality-ceiling-reference"],
+      "source": "https://huggingface.co/infly/Infinity-Parser2-Pro"
+    }
+  ]
+}

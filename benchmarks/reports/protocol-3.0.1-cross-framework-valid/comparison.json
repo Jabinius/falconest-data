@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "source_sha256": "cc8902c23e2791bbe72d7192e21b2b67555b05db4a67e64bc37237c0b2a68cf7",
+  "runs": [
+    {
+      "run_id": "protocol-3.0.1-mineru-hybrid-real-2",
+      "framework": "mineru",
+      "version": "3.4.4",
+      "mode": "hybrid-high",
+      "status": "COMPLETED",
+      "metrics": {
+        "markdown_characters": 131333,
+        "word_count": 4068,
+        "sentence_count": 359,
+        "short_sentence_count": 26,
+        "long_sentence_count": 0,
+        "repeated_word_count": 15,
+        "formula_count": 453,
+        "formula_structural_failures": 7,
+        "katex_available": true,
+        "katex_pass_rate": 0.9801324503311258,
+        "katex_failures": 9
+      },
+      "summary": {
+        "pass": 15,
+        "warn": 1,
+        "fail": 0
+      }
+    },
+    {
+      "run_id": "protocol-3.0.1-docling-accurate-real-2",
+      "framework": "docling",
+      "version": "2.114.0",
+      "mode": "standard-accurate",
+      "status": "COMPLETED",
+      "metrics": {
+        "markdown_characters": 257000,
+        "word_count": 4872,
+        "sentence_count": 418,
+        "short_sentence_count": 38,
+        "long_sentence_count": 0,
+        "repeated_word_count": 0,
+        "formula_count": 51,
+        "formula_structural_failures": 6,
+        "katex_available": true,
+        "katex_pass_rate": 0.7450980392156863,
+        "katex_failures": 13
+      },
+      "summary": {
+        "pass": 14,
+        "warn": 2,
+        "fail": 0
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "left": "protocol-3.0.1-mineru-hybrid-real-2",
+      "right": "protocol-3.0.1-docling-accurate-real-2",
+      "markdown_similarity": 0.26553,
+      "word_count_delta": 804,
+      "formula_count_delta": -402,
+      "elapsed_ratio": 2.222
+    }
+  ],
+  "caveat": "CER/WER is omitted unless the benchmark case supplies human-verified gold text."
+}

@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "status": "COMPLETED",
+  "created_at": "2026-08-03T19:52:12.951490+00:00",
+  "framework": "mineru-mfr",
+  "framework_version": "3.4.4",
+  "backend": "pp_formulanet_plus_m",
+  "mode": "formula-failure-region-candidate-diagnostic",
+  "model": {
+    "weight_dir": "D:\\workspace\\ai_workspace\\falconest-data\\frameworks\\mineru\\versions\\3.4.4\\runtime\\models\\modelscope\\models\\OpenDataLab--PDF-Extract-Kit-1.0\\snapshots\\master\\models\\MFR\\pp_formulanet_plus_m",
+    "integrity_manifest": "D:\\workspace\\ai_workspace\\falconest-data\\frameworks\\mineru\\versions\\3.4.4\\model-integrity.json",
+    "integrity_manifest_sha256": "78df2fd1ff78c41653d4c8d7cc0031d554b9c0cb97c8d9a176db112afb6d4700",
+    "files": [
+      {
+        "path": "models/MFR/pp_formulanet_plus_m/PP-FormulaNet_plus-M.pth",
+        "bytes": 617338934,
+        "sha256": "034efee70ef56d8ab7cf3b9b945865cdaf22461ad03b0f6e68bf9234f167f035"
+      },
+      {
+        "path": "models/MFR/pp_formulanet_plus_m/PP-FormulaNet_plus-M_inference.yml",
+        "bytes": 2244564,
+        "sha256": "87b5f3d7f2b2fe553627d77b37f496608ca150ebd0ef62d362591edca47b5538"
+      }
+    ]
+  },
+  "inputs": {
+    "audit": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\formula-failure-region-audit.json",
+    "audit_sha256": "08cc8168e421bc3b1070454ab6346646b45e2ba3adb87693434f2736f2b0977d",
+    "selection": "all mapped residual structural or strict-KaTeX failures"
+  },
+  "policy": {
+    "offline": true,
+    "gold_used_for_selection": false,
+    "candidate_replacement_performed": false,
+    "holdout_used": false,
+    "current_framework_pointer_changed": false,
+    "claim_boundary": "Specialist MFR outputs are crop-level candidates only. Nonempty or renderable output is not exact formula correctness."
+  },
+  "runtime": {
+    "python": "3.12.13",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "cuda": "12.8",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "model_load_seconds": 8.446280299998762,
+    "peak_vram_bytes": 712814592
+  },
+  "expected_items": 5,
+  "completed_items": 5,
+  "failed_or_empty_items": 0,
+  "elapsed_seconds": 13.518182100000558,
+  "records": [
+    {
+      "formula_id": "f28",
+      "block_id": "p8-b7",
+      "page": 8,
+      "display": true,
+      "status": "COMPLETED",
+      "crop": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\f28-p8-p8-b7.png",
+      "crop_sha256": "f9f865e0fa570c66701022e4a330528604d0e3a309376629b43785f060f26b95",
+      "primary_candidate": "|A||B|=(ad-b c)(\\pmb{p}-qr)=(ap+b r)\\pmb{c}q+ds)-(aq+bs)(cp+dr)=|AB|.",
+      "mfr_candidate": "\\left| { A } \\right| \\left| { B } \\right| = ( a d - b \\enspace c ) ( \\mathit { p } - q r ) = ( a p + b \\enspace r ) ( q + d s ) - ( a q + b s ) ( c p + d r ) = | A B | .",
+      "elapsed_seconds": 0.9984144999980344,
+      "error": null
+    },
+    {
+      "formula_id": "f65",
+      "block_id": "p17-b2",
+      "page": 17,
+      "display": true,
+      "status": "COMPLETED",
+      "crop": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\f65-p17-p17-b2.png",
+      "crop_sha256": "8b25ec8c1646dee6abca9cb1e53d209aa3d555a0f4761e90a851fe5e949576c0",
+      "primary_candidate": "\\begin{array}{c|c|c|c|c|c|c|c}{a_{11}}&{a_{12}}&{a_{13}}&{}\\\\ {a_{21}}&{a_{22}}&{a_{23}}&{=}&{\\left|\\begin{array}{l}{a_{11}}\\\\ {a_{22}}\\\\ {a_{33}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{12}}\\\\ {a_{23}}\\\\ {a_{31}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{13}}\\\\ {a_{21}}\\\\ {a_{32}}\\\\ \\end{array}\\right|\\\\a_{31}&a_{32}&a_{33}&\\\\&&&\\\\&&&\\\\\\end{array}\\right.\\\\&Six~terms&\\quad+\\left|\\begin{array}{c|c}{a_{11}}&{a_{12}}\\\\ {a_{23}}&{a_{21}}\\\\ {a_{32}}&{a_{33}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{12}}\\\\ {a_{22}}\\\\ {a_{31}}\\\\ \\end{array}\\right|+\\left|\\begin{array}{c}{a_{13}}\\\\ {a_{22}}\\\\ {a_{31}}\\\\ \\end{array}\\right|.\\\\\\end{array}",
+      "mfr_candidate": "\\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\end{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\end{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}{c}A = \\end{\\begin{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}A = \\end{c}A = \\end{array}{c}A = \\end{c}A = \\end{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}{c}A = \\begin{array}{c}A = \\begin{array}{c}{c}A = \\end{c}A = \\end{array}{c}A = \\end{array}{c}A = \\begin{array}{c}A = \\begin{array}{c}{c}A = \\end{array}{c}A = \\end{array}{c}A = \\end{array}{c}A = \\begin{array}{c}A = \\end{array}{c}A = \\end{array}{c}A = \\end{array}{c}A = \\end{array}A = \\end{array}{c}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = \\end{array}A = A = \\begin{array}{array}{c} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array} \\end{array}",
+      "elapsed_seconds": 7.646212799998466,
+      "error": null
+    },
+    {
+      "formula_id": "f118",
+      "block_id": "p30-b17",
+      "page": 30,
+      "display": true,
+      "status": "COMPLETED",
+      "crop": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\f118-p30-p30-b17.png",
+      "crop_sha256": "708df73862051e9bc5f0b461eb62bbfb9d5c388cebb69519d37c9f4453944979",
+      "primary_candidate": "\\begin{array}{l}{{{B^{\\prime}s\\quad\\left|\\begin{array}{l l l}1}}}&{{{a_{12}}}}&{{{a_{13}}}} \\\\{{{0}}}&{{{a_{22}}}}&{{{a_{23}}}} \\\\{{{0}}}&{{{a_{32}}}}&{{{a_{33}}}}\\end{array}\\right|\\quad\\left|\\begin{array}{l l l}{{{a_{11}}}}&{{{1}}}&{{{a_{13}}}} \\\\{{{a_{21}}}}&{{{0}}}&{{{a_{23}}}} \\\\{{{a_{31}}}}&{{{0}}}&{{{a_{33}}}}\\end{array}\\right|\\quad\\left|\\begin{array}{l l l}{{{a_{11}}}}&{{{a_{12}}}}&{{{1}}} \\\\{{{a_{21}}}}&{{{a_{22}}}}&{{{0}}} \\\\{{{a_{31}}}}&{{{a_{32}}}}&{{{0}}}\\end{array}\\right.\\end{array}",
+      "mfr_candidate": "\\begin{array} { | c | c c | c c | c c | c c | c c } { \\mathbf { d } \\; B ^ { \\prime } \\mathbf { s } } & { \\mathbf { 1 } } & { a _ { 1 2 } } & { a _ { 1 3 } } & { } & { a _ { 1 1 } } & { \\mathbf { 1 } } & { a _ { 1 3 } } & { } & { a _ { 1 1 } } & { a _ { 1 2 } } & { \\mathbf { 1 } } \\\\ { A } & { \\mathbf { 0 } } & { a _ { 2 2 } } & { a _ { 2 3 } } & { a _ { 3 3 } } & { } & { a _ { 2 1 } } & { \\mathbf { 0 } } & { a _ { 2 3 } } & { } & { a _ { 2 1 } } & { a _ { 2 2 } } & { a _ { 2 2 } } & { \\mathbf { 0 } } \\\\ \\end{array}",
+      "elapsed_seconds": 2.238597800002026,
+      "error": null
+    },
+    {
+      "formula_id": "f2477",
+      "block_id": "p70-b12",
+      "page": 70,
+      "display": false,
+      "status": "COMPLETED",
+      "crop": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\f2477-p70-p70-b12.png",
+      "crop_sha256": "6ef34e64c5886f62740c65b503794987494f2d38f26dac933cf0246acc098382",
+      "primary_candidate": "A + 2I)?",
+      "mfr_candidate": "\\begin{array} { r l } { \\mathbf { 3 } \\quad } & { \\mathrm { S u p p o s e ~ } A \\quad = \\quad X \\Lambda X ^ { - 1 } . \\quad \\mathrm { W h a t ~ i s ~ t h e ~ e i g e n v a l u e ~ m a t r i x ~ f o r ~ } A \\quad + \\quad 2 I ? \\quad \\mathrm { W h a t ~ i s ~ t h e ~ } } \\\\ & { \\mathrm { e i g e n v e c t o r ~ m a t r i x ? ~ C h e c k ~ t h a t ~ } A + 2 I = ( \\quad ) ( \\quad ) ( \\quad ) ^ { - 1 } . } \\end{array}",
+      "elapsed_seconds": 1.3484014999994542,
+      "error": null
+    },
+    {
+      "formula_id": "f3231",
+      "block_id": "p89-b2",
+      "page": 89,
+      "display": false,
+      "status": "COMPLETED",
+      "crop": "D:\\workspace\\ai_workspace\\falconest-data\\benchmarks\\diagnostics\\paddle-100p-formula-residual-audit-20260804\\f3231-p89-p89-b2.png",
+      "crop_sha256": "98053460c0d24cc2859813b82fc92228e7a9594cd0028592232b786beb4aac27",
+      "primary_candidate": "(-w^{2}",
+      "mfr_candidate": "8 \\qquad { \\mathrm { T h e ~ r a b b i t ~ p o p u l a i o n ~ s h o w s ~ f a s t ~ g r o w h ~ ( f r o m ~ 6 7 ) ~ b u t ~ l o s s ~ t o ~ w o l v e s ~ ( f r o m ~ - 2 } } w ) . \\qquad { \\mathrm { T h e ~ w o l f ~ p o p u l a i o n ~ a l w a y s ~ g r o w s ~ i n ~ t h i s ~ m o d e l ~ ( - } } w ^ { 2 } { \\mathrm { ~ w o u l d ~ c o n t r o l ~ w o l v e s ) } } .",
+      "elapsed_seconds": 1.2850546999979997,
+      "error": null
+    }
+  ]
+}

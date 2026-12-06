@@ -1,0 +1,54 @@
+{
+  "schema_version": "falconest-native-ocr-hybrid-overlay-sparse-probe-1.0",
+  "status": "COMPLETED_ENGINEERING_PROBE_CANDIDATE_ONLY",
+  "created_at": "2026-08-07T03:38:00+00:00",
+  "framework": "native-ocr-hybrid",
+  "version": "1.0.0",
+  "mode": "native-first-cpu-ocr-fallback-with-native-overlays",
+  "offline": true,
+  "source": {
+    "path": "tmp/sparse-overlay-probe-20260807/sparse-overlay.pdf",
+    "sha256": "c3e742b84c0d17bf2b6004b67b007bfe94210ba317619da859e6c1097baa0312",
+    "pages": 1,
+    "provenance": "isolated synthetic engineering fixture: large embedded raster plus native footer"
+  },
+  "runtime": {
+    "elapsed_seconds": 3.235,
+    "seconds_per_100_pages_equivalent": 323.5,
+    "route_counts": {
+      "native_pdf_layout": 0,
+      "rapidocr_cpu": 1
+    },
+    "route_reason": "sparse_text_layer_with_large_raster",
+    "native_probe": {
+      "usable": true,
+      "visible_characters": 22,
+      "visible_fragments": 1,
+      "text_area_ratio": 0.0031944,
+      "image_area_ratio": 0.85,
+      "image_blocks": 1,
+      "sparse_text_layer": true
+    },
+    "native_overlay": {
+      "enabled": true,
+      "retained_blocks": 0,
+      "rejected_inside_raster": 0,
+      "rejected_duplicate": 1,
+      "candidate_only": true,
+      "overlay_path_exercised": true,
+      "coordinate_transform": {
+        "source_width": 600.0,
+        "source_height": 800.0,
+        "target_width": 1200.0,
+        "target_height": 1600.0
+      }
+    }
+  },
+  "validation": {
+    "route_gate": "PASS",
+    "overlay_path_exercised": true,
+    "ocr_duplicate_suppression": "PASS",
+    "score_eligible": false
+  },
+  "claim_boundary": "Synthetic engineering probe only. The sparse-page router selected CPU OCR and the overlay path exercised coordinate conversion plus duplicate suppression; no retained native overlay was needed because OCR recovered the footer. This does not prove semantic accuracy, generalization, public/Gold/holdout performance, or universal 100% conversion."
+}
