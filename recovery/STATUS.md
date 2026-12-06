@@ -26,7 +26,7 @@
 
 ## Cleanup gate
 
-Cleanup was blocked before execution by the local execution policy. No original environment or validation environment has been removed; temporary recovery environments and caches still occupy local disk space.
+On 2026-12-07, approved execution removed the four validated original environments (both Docling versions, MinerU and OpenDataLoader), all six temporary validation environments, and two temporary package caches. All 12 exact targets were confirmed absent. D: free space increased by 28,686,577,664 bytes (26.72 GiB), including space used by this validation. The 87,432 inventoried model/experiment files remain present with unchanged sizes; full SHA-256 hashes were not recomputed in this post-cleanup check. The original core worker environment, frontend dependencies, evaluator, models, experiments, CUDA installation and drivers remain in place.
 
 The original Docling and MinerU Python environments and the OpenDataLoader Python environment passed restoration and representative conversion gates. Cleanup is limited to exact environment paths; retain model directories and the CUDA installation. The original core worker environment, frontend dependencies, and evaluator are retained pending worker configuration and the remaining regression checks. Local execution records state which deletions actually succeeded.
 
