@@ -4,7 +4,8 @@ param(
     [string]$Component = 'core',
     [string]$UvExe,
     [string]$PythonExe,
-    [string]$ArtifactsRoot
+    [string]$ArtifactsRoot,
+    [switch]$Resume
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path -Parent $PSScriptRoot
@@ -39,13 +40,23 @@ if ($Component -eq 'opendataloader') {
     $wheel = Join-Path $ArtifactsRoot $artifact.filename
     if (-not (Test-Path -LiteralPath $wheel) -or (Get-FileHash -LiteralPath $wheel -Algorithm SHA256).Hash -ne $artifact.sha256) { throw 'Original opendataloader wheel is missing or hash does not match' }
 }
-if (Test-Path -LiteralPath $envRoot) { throw "Refusing to overwrite an existing environment: $envRoot" }
-& $UvExe venv $envRoot --python $PythonExe
-if ($LASTEXITCODE -ne 0) { throw 'venv creation failed' }
+if (Test-Path -LiteralPath $envRoot) {
+    if (-not $Resume) { throw "Refusing to overwrite an existing environment: $envRoot. Use -Resume only for an interrupted recovery environment." }
+} else {
+    & $UvExe venv $envRoot --python $PythonExe
+    if ($LASTEXITCODE -ne 0) { throw 'venv creation failed' }
+}
 $targetPython = Join-Path $envRoot 'Scripts/python.exe'
 $arguments = @('pip','install','--python',$targetPython,'--requirements',(Join-Path $PSScriptRoot "locks/$Component.txt"))
 if ($Component -in @('docling-2.114.0','docling-2.115.0','mineru-3.4.4')) {
-    $arguments += @('--extra-index-url','https://download.pytorch.org/whl/cu128')
+    # Limit the PyTorch index to CUDA packages. Its mirrored generic packages may
+    # lag PyPI and must not shadow the exact versions in the captured lock.
+    $cudaPackages = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot "locks/$Component.txt") | Where-Object { $_ -match '^(torch|torchvision|torchaudio)==' })
+    & $UvExe pip install --python $targetPython --no-deps --index-url 'https://download.pytorch.org/whl/cu128' @cudaPackages
+    if ($LASTEXITCODE -ne 0) { throw 'CUDA wheel installation failed' }
+    # The captured file includes all installed distributions; pip check below
+    # validates completeness instead of silently selecting new transitive versions.
+    $arguments += '--no-deps'
 }
 & $UvExe @arguments
 if ($LASTEXITCODE -ne 0) { throw "Dependency restore failed for $Component; keep the original environment" }
