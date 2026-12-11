@@ -42,8 +42,7 @@ OmniDocBench v1.7 固定开发集已完成 MinerU 3.4.4 `hybrid-high`
 不变的短输入名和短工作根恢复 4/4；预测工件缺失 0、非法 UTF-8 0。官方
 评测镜像已锁定并通过 48/48 个自检，但当前沙箱无 Docker API 权限，因此
 官方文本、公式、表格和阅读顺序分数尚未生成。70/70 是运行完整性，不是
-准确率。审计见
-`benchmarks/reports/omnidocbench-dev-mineru-baseline-analysis-20260730.md`。
+准确率。该审计报告已归档；需查看时先按 `recovery/RECOVERY.md` 恢复 benchmark 数据。
 
 ## 安装与数据恢复
 
