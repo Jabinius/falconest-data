@@ -77,3 +77,22 @@ operations/web-admin/.openai/*
 /benchmarks/research/
 /benchmarks/runs/
 /benchmarks/validation/
+# Local compatibility junctions and private runtime state under operations/
+/operations/.work/
+/operations/benchmarks/
+/operations/config/platform-preflight/
+/operations/data/
+/operations/frameworks/
+/operations/models/
+/operations/output/
+/operations/pipeline/adapters/
+/operations/pipeline/export/
+/operations/pipeline/fusion/
+/operations/pipeline/normalize/
+/operations/pipeline/schema/
+/operations/pipeline/validation/
+/operations/scripts/
+/operations/worker/
+*.partial
+*.incomplete
+*.part
