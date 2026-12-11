@@ -31,3 +31,17 @@ pwsh -ExecutionPolicy Bypass -File .\recovery\restore-data.ps1 -ArchiveRoot <H�
 ## 本机配置
 
 `.env`、`config/worker.local.yaml`、`worker/config/worker.local.yaml` 和管理凭据不进 GitHub。它们保留在本机；在新机器上按 `*.example` 模板重建。`recovery/STATUS.md` 记载的是 2026-12-06 清理前的历史验证结果，不代表本机仍保留这些环境。
+## H 盘中的额外缓存与第三方语料
+
+`archive/2026-12-11/payload/benchmarks/tools/MMLongBench-Doc` 保存原有第三方 Git checkout（包括本地暂存删除状态）；`restore-data.ps1` 会按归档清单恢复它。`metadata/external-model-cache/huggingface-hub` 保存清理前 Hugging Face Hub 缓存，不含认证令牌。需要复用该缓存时，可将目录内容复制到 `%USERPROFILE%\.cache\huggingface\hub`，或把 `HF_HUB_CACHE` 指向该目录。`MODEL-SHA256.csv` 包含归档模型文件校验值。
+
+## CUDA 与 GPU 驱动
+
+保留 NVIDIA 显卡驱动；它是 GPU 硬件驱动，不属于可删除的项目缓存。Python 的 PyTorch cu128 轮子提供 CUDA 12.8 运行时。已验证的 MinerU hybrid-engine 流程使用过 CUDA Toolkit 12.8.93；若要复现该模式，需要安装 CUDA Toolkit 12.8.x，并让 CUDA_PATH 和 PATH 指向安装目录。Toolkit 可从 NVIDIA CUDA Toolkit Archive 下载：https://developer.nvidia.com/cuda-toolkit-archive 。仅使用 PyTorch cu128 推理时通常不需单独安装 Toolkit；需要本机编译 CUDA 扩展或复现上述 hybrid 流程时再安装。
+
+## 手动恢复 Infinity-Parser2 上游源码
+
+框架版本清单 pipeline/frameworks/infinity-parser2-flash/versions/cfddc4106b0a/manifest.json 固定了 infly-ai/INF-MLLM 的 commit 06e7a8b880379c5087fbc311048161007a832806。需要本地上游源码时，在项目根目录执行：
+
+git clone https://github.com/infly-ai/INF-MLLM.git .\pipeline\frameworks\infinity-parser2-flash\runtime\upstream
+git -C .\pipeline\frameworks\infinity-parser2-flash\runtime\upstream checkout --detach 06e7a8b880379c5087fbc311048161007a832806
