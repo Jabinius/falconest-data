@@ -43,5 +43,16 @@ pwsh -ExecutionPolicy Bypass -File .\recovery\restore-data.ps1 -ArchiveRoot <H�
 
 框架版本清单 pipeline/frameworks/infinity-parser2-flash/versions/cfddc4106b0a/manifest.json 固定了 infly-ai/INF-MLLM 的 commit 06e7a8b880379c5087fbc311048161007a832806。需要本地上游源码时，在项目根目录执行：
 
+New-Item -ItemType Directory -Force .\pipeline\frameworks\infinity-parser2-flash\runtime | Out-Null
 git clone https://github.com/infly-ai/INF-MLLM.git .\pipeline\frameworks\infinity-parser2-flash\runtime\upstream
 git -C .\pipeline\frameworks\infinity-parser2-flash\runtime\upstream checkout --detach 06e7a8b880379c5087fbc311048161007a832806
+
+## 手动恢复 olmOCR evaluator 上游源码
+
+版本清单 pipeline/frameworks/olmocr-bench-evaluator/versions/f7cfe4c/manifest.json 固定了 allenai/olmocr 的 commit f7cfe4c22098b154c76b6ec950d1c0a464eecf8d，并记录官方源文件 SHA-256。需要重建本地上游目录时，在项目根目录执行：
+
+    New-Item -ItemType Directory -Force .\pipeline\frameworks\olmocr-bench-evaluator\runtime | Out-Null
+    git clone --filter=blob:none --no-checkout https://github.com/allenai/olmocr.git .\pipeline\frameworks\olmocr-bench-evaluator\runtime\upstream
+    git -C .\pipeline\frameworks\olmocr-bench-evaluator\runtime\upstream sparse-checkout init --no-cone
+    git -C .\pipeline\frameworks\olmocr-bench-evaluator\runtime\upstream sparse-checkout set 'olmocr/bench/**' 'olmocr/repeatdetect.py' 'pyproject.toml'
+    git -C .\pipeline\frameworks\olmocr-bench-evaluator\runtime\upstream checkout --detach f7cfe4c22098b154c76b6ec950d1c0a464eecf8d
