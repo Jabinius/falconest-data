@@ -5,7 +5,7 @@ import urllib.parse
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "benchmarks" / "reports" / "pdf-public-sample-gap-acquisition-20260807.json"
 ACQUIRED = ROOT / "benchmarks" / "reports" / "pdf-public-sample-gap-acquired-20260807.json"
 OUTPUT_AUDIT = ROOT / "benchmarks" / "reports" / "pdf-public-sample-gap-opendataloader-output-audit-20260807.json"

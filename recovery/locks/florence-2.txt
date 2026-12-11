@@ -1,0 +1,2 @@
+# Florence-2 revision-scoped overlay; torch/transformers come from the pinned MinerU base.
+timm==0.9.16

@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / "benchmarks" / "reports" / "pdf-public-sample-gap-direct-ocr-20260807.json"
 RAPID_REPORT = ROOT / "benchmarks" / "runs" / "public-sample-gap-rapidocr-v2-20260807" / "run.json"
 RAPID_OFFICIAL = ROOT / "benchmarks" / "reports" / "pdf-public-sample-gap-rapidocr-official-20260807.json"

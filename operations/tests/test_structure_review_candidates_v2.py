@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "build_structure_review_candidates_v2.py"
 SPEC = importlib.util.spec_from_file_location("structure_review_v2", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

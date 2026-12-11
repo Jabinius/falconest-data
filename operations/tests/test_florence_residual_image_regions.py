@@ -6,7 +6,7 @@ from pathlib import Path
 from pipeline.util import sha256_file
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "run_florence_residual_image_regions.py"
 SPEC = importlib.util.spec_from_file_location("florence_residual_regions", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

@@ -1,7 +1,14 @@
 {
   "opendataloader": {
+    "package": "opendataloader-pdf==2.5.0",
+    "pypi_json": "https://pypi.org/pypi/opendataloader-pdf/2.5.0/json",
     "filename": "opendataloader_pdf-2.5.0-py3-none-any.whl",
-    "sha256": "0f415c75bafe824393276ac7814d53858190690e2ab1fce69944ff42f63535b0",
-    "note": "Exact original wheel preserved in the private local archive; external backup still required."
+    "sha256": "0f415c75bafe824393276ac7814d53858190690e2ab1fce69944ff42f63535b0"
+  },
+  "java": {
+    "version": "21.0.11+10",
+    "filename": "OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip",
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.11%2B10/OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip",
+    "sha256": "be26677aaa20b39a62edcaab4c8857a8b76673b0f45abc0b6143b142b62717e4"
   }
 }

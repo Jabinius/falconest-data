@@ -8,7 +8,7 @@ from pipeline.normalize.document import normalize_document
 from pipeline.registry import load_adapter
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "benchmarks" / "challenges" / "pdf-richtext-adversarial-v1.2" / "pdfs" / "mixed-script-adversarial-13.pdf"
 
 

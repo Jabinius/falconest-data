@@ -6,7 +6,7 @@ from pathlib import Path
 from pipeline.adapters.docling import DoclingAdapter
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def _adapter(version: str = "2.114.0") -> DoclingAdapter:

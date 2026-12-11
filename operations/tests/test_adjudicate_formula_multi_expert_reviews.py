@@ -10,7 +10,7 @@ import pytest
 
 SCRIPT = (
     Path(__file__).resolve().parents[1]
-    / "tools"
+    / "scripts"
     / "adjudicate_formula_multi_expert_reviews.py"
 )
 SPEC = importlib.util.spec_from_file_location("formula_review_adjudicator", SCRIPT)

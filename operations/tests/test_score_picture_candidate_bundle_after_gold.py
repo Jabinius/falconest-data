@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "score_picture_candidate_bundle_after_gold.py"
 SPEC = importlib.util.spec_from_file_location("score_picture_after_gold", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

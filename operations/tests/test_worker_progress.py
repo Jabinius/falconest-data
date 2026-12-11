@@ -6,7 +6,7 @@ from pathlib import Path
 from worker.service import ComputeWorker
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_pdf_page_count_uses_actual_document() -> None:

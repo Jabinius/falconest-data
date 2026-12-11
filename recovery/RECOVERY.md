@@ -1,42 +1,33 @@
-# Recovery status
+# 恢复说明
 
-This source snapshot was prepared on 2026-12-06 from the local Falconest document compute project. The original project remains the authoritative copy until upload and restoration are verified.
+源码和锁文件保存在 GitHub 仓库。Python 虚拟环境、Node 包、CUDA Python 轮子、Java 运行时不随源码保存，按本目录的固定版本重新下载。
 
-## Install a component from an empty clone on Windows
+## 重建运行环境
 
-Run `powershell -ExecutionPolicy Bypass -File recovery/restore.ps1 -Component core` from the repository. PowerShell 7 is also supported. The script obtains uv 0.11.31 and CPython 3.12.13 independently of the original MinerU installation. Optional `-UvExe` and `-PythonExe` arguments support explicitly supplied tools of these versions. It refuses to overwrite any existing environment; `-Resume` is only for resuming an interrupted recovery environment.
+从仓库根目录运行：
 
-Components: core, docling-2.114.0, docling-2.115.0, mineru-3.4.4, olmocr-evaluator, opendataloader. Locks capture installed package metadata, not proof of reproducibility. GPU package installation and representative inference must succeed before removing originals. Models, private configurations, input documents and evaluation datasets are intentionally not embedded in this snapshot.
+```powershell
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component core
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component docling-2.114.0
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component mineru-3.4.4
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component olmocr-evaluator
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component opendataloader
+```
 
-## Important preservation rules
+`restore.ps1` 固定使用 uv 0.11.31 和 CPython 3.12.13。每个组件的精确 Python 包版本在 `recovery/locks/`；核心项目声明在 `pyproject.toml`。CUDA 组件按锁文件安装 PyTorch cu128 轮子，显卡驱动需由系统保留。Web 后台依赖 `operations/web-admin/package.json` 和 `pnpm-lock.yaml`，恢复时使用 Node 24.14.0、pnpm 11.25.0，并运行 `pnpm install --frozen-lockfile`。Infinity-Parser2-Flash 与 Florence-2 的版本覆盖层先恢复 MinerU 基础环境，再运行 `recovery/restore-overlays.ps1 -Component infinity-parser2-flash` 或 `-Component florence-2`；对应锁文件在 `recovery/locks/`。
 
-- MinerU `runtime/models` contains model weights, not disposable runtime libraries.
-- Model revisions recorded as `master` are not immutable. Preserve the existing file hashes and a verified external copy before deleting those model files.
-- Docling 2.114.0 and 2.115.0 are both referenced by the project.
-- Experiments cited by reports, frozen holdout, human gold, source inputs and original predictions are evidence, not generic caches.
-- Windows junctions are not stored in Git. `initialize-layout.ps1`, called by the restore script, recreates checked project-local compatibility aliases. Canonical source remains under `pipeline`, `operations` and `worker`. Relocated test project-root references were corrected in this snapshot.
-- Existing `operations/tools/install-local.ps1` is legacy and depends on the original runtime. Use the recovery entry point while migration is in progress.
-- Third-party source snapshots require preserving their licenses, revisions and local patches.
-- The opendataloader component requires `-ArtifactsRoot` containing the exact original wheel described in `required-artifacts.json`. A JRE and representative PDF conversion must be validated separately.
-- The front end was restored with Node 24.14.0 and pnpm 11.25.0. Its project-local `.npmrc` uses `https://registry.npmjs.org/` because the old user-configured Taobao registry certificate had expired. Use `pnpm install --frozen-lockfile` followed by `pnpm test` in `operations/web-admin`.
-- This directory is not a full data backup. Refer to the private archive inventory for excluded paths.
+OpenDataLoader 的 Python 轮子从固定版本的 PyPI JSON 元数据下载，并按 SHA-256 校验；Java 21.0.11+10 从 Adoptium 下载到被 Git 忽略的 `.recovery-tools`，同样校验哈希。也可以向 `restore.ps1` 传入已有 Java 根目录：`-JavaHome <包含 bin\java.exe 的目录>`。
 
-## Models, CUDA and Java
+## 从 H 盘恢复模型和数据
 
-The six Python components were independently rebuilt and passed dependency checks. See `STATUS.md` for the precise test scope and remaining failures. Downloads require working HTTPS access to GitHub, PyPI and the PyTorch CUDA wheel index. CUDA wheels are installed separately so that the PyTorch index cannot shadow generic package versions.
+H 盘归档采用原项目相对路径存放在 `payload/` 下。恢复到项目根目录：
 
-Docling conversion was verified offline using each version's preserved models. Supply their actual directory with `--artifacts-path`, and set `HF_HUB_OFFLINE=1` and `TRANSFORMERS_OFFLINE=1` when testing without network model downloads. Git does not contain these models.
+```powershell
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore-data.ps1 -ArchiveRoot <H盘归档根目录>
+```
 
-MinerU requires a local JSON configuration selected by `MINERU_TOOLS_CONFIG_JSON`. Set `models-dir.pipeline` to the preserved `runtime/models/modelscope/models/OpenDataLab--PDF-Extract-Kit-1.0/snapshots/master` and `models-dir.vlm` to `runtime/models/modelscope/models/OpenDataLab--MinerU2.5-Pro-2605-1.2B/snapshots/master`, relative to the MinerU version directory (use absolute paths in JSON). Use `MINERU_MODEL_SOURCE=local` and `MINERU_DEVICE_MODE=cuda`. Legacy configuration still contains obsolete pre-migration paths. Hybrid inference loaded DLLs from the existing CUDA installation; retain that installation unless its removal is separately validated. GPU drivers must also remain installed.
+归档根目录中有 `ARCHIVE-MANIFEST.json`，记录所含目录、文件总量以及排除项。模型来源、revision、版本和完整性文件见各框架 `manifest.json` / `model-integrity.json`。若 H 盘归档不可用，可按这些固定来源重新获取模型并核验哈希。
 
-OpenDataLoader additionally needs Java on `PATH`. Validation used the preserved `OpenJDK21U-jre_x64_windows_hotspot_21.0.11_10.zip`, SHA-256 `be26677aaa20b39a62edcaab4c8857a8b76673b0f45abc0b6143b142b62717e4`. Extract it to a chosen tools directory and prepend its `bin` directory to the process PATH. This Java step is manual and is not performed by `restore.ps1`.
+## 本机配置
 
-The original scheduled worker task also contains an obsolete configuration path. Its environment is retained; review the task and migrate its argument to the actual `worker/config/worker.local.yaml` before enabling a restored worker. Local worker configuration and credentials are excluded from Git.
-
-## Validation gates
-
-1. Upload to the repository authorized by the owner and compare commit/file hashes after cloning. The owner authorized public publication to `Jabinius/falconest-data` on 2026-12-06.
-2. Restore each selected environment without using the original project's Python or site-packages.
-3. Run dependency checks, project tests, front-end build, and inference on representative samples.
-4. Verify independent copies of all non-reconstructible data.
-5. Delete only the exact environment or asset group that has passed its gate; do not recursively remove a framework's whole runtime directory.
+`.env`、`config/worker.local.yaml`、`worker/config/worker.local.yaml` 和管理凭据不进 GitHub。它们保留在本机；在新机器上按 `*.example` 模板重建。`recovery/STATUS.md` 记载的是 2026-12-06 清理前的历史验证结果，不代表本机仍保留这些环境。

@@ -6,7 +6,7 @@ from pathlib import Path
 from pipeline.adapters.paddleocr_vl import PaddleOCRVLAdapter
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "frameworks" / "paddleocr-vl" / "versions" / "3.7.0" / "manifest.json"
 
 

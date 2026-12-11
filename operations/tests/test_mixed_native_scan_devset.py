@@ -7,7 +7,7 @@ from pathlib import Path
 from pypdf import PdfReader
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / "benchmarks" / "cases" / "mixed-native-scan-dev20"
 
 

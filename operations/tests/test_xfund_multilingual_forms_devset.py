@@ -5,7 +5,7 @@ from pathlib import Path
 import pypdf
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CASE = ROOT / "benchmarks" / "cases" / "xfund-v1.0-multilingual-forms-dev20"
 
 

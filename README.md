@@ -45,30 +45,18 @@ OmniDocBench v1.7 固定开发集已完成 MinerU 3.4.4 `hybrid-high`
 准确率。审计见
 `benchmarks/reports/omnidocbench-dev-mineru-baseline-analysis-20260730.md`。
 
-## 安装
+## 安装与数据恢复
+
+新机器按锁文件恢复环境，不必保留本机虚拟环境：
 
 ```powershell
-.\scripts\install-local.ps1 -DownloadDoclingModels
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component core
+pwsh -ExecutionPolicy Bypass -File .\recovery\restore.ps1 -Component mineru-3.4.4
 ```
 
-Docker Desktop 启动后再拉取约 10 GB 的 PaddleOCR-VL 离线镜像：
+Docling、OpenDataLoader 和评测器分别按 `recovery/RECOVERY.md` 里的组件名恢复。Python 依赖版本在 `pyproject.toml` 和 `recovery/locks/`；前端依赖由 `operations/web-admin/package.json` 与 `pnpm-lock.yaml` 固定。
 
-```powershell
-.\scripts\install-local.ps1 -PullPaddleImage
-```
-
-检查环境：
-
-```powershell
-.\scripts\doctor.ps1
-```
-
-重新核验本地模型文件并生成逐文件 SHA-256：
-
-```powershell
-.\scripts\model-integrity.ps1 -Framework mineru -Version 3.4.4
-```
-
+实验结果与模型权重不在源码克隆内。连接存档盘后，用 `recovery/restore-data.ps1 -ArchiveRoot <归档根目录>` 恢复模型、评测数据和运行结果。模型版本与 SHA-256 清单见各框架的 `manifest.json` / `model-integrity.json`。私有 `.env`、Worker 配置和管理凭据不会上传到 GitHub。
 ## 转换
 
 ```powershell

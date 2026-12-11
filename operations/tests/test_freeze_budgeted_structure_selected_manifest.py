@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "freeze_budgeted_structure_selected_manifest.py"
 SPEC = importlib.util.spec_from_file_location("freeze_budgeted_structure", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

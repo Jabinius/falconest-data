@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "evaluate_budgeted_structure_prerouter_v1.py"
 SPEC = importlib.util.spec_from_file_location("budgeted_structure_prerouter", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

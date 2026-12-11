@@ -4,7 +4,7 @@ import importlib.util
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "run_paddle_vllm_residual_elements.py"
 SPEC = importlib.util.spec_from_file_location("paddle_residual_elements", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

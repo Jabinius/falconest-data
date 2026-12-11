@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "build_picture_region_candidate_bundle.py"
 SPEC = importlib.util.spec_from_file_location("picture_candidate_bundle", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)

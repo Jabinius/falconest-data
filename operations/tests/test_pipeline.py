@@ -26,7 +26,7 @@ from pipeline.validation.report import extract_formulas, formula_errors
 from pipeline.validation.gold import evaluate_document_against_gold
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_registry_loads_mineru() -> None:

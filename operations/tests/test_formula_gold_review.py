@@ -10,7 +10,7 @@ from scripts.compile_formula_gold_reviews import compile_reviews
 from scripts.render_formula_gold_review import build_payload, render
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 CANDIDATES = ROOT / "benchmarks" / "gold-candidates" / "linear-algebra-formula-failures-5p-20260803.json"
 
 

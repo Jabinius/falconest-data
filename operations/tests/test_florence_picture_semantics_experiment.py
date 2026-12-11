@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 SCRIPT = ROOT / "scripts" / "run_florence_picture_semantics_experiment.py"
 SPEC = importlib.util.spec_from_file_location("florence_picture_semantics", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
